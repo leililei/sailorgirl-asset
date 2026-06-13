@@ -1,0 +1,187 @@
+{
+"skeleton": {
+	"hash": "59ZG65M+SOQ",
+	"spine": "4.0.64",
+	"x": -131.5,
+	"y": -370.5,
+	"width": 263,
+	"height": 741,
+	"images": "",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "baipian", "parent": "root" },
+	{ "name": "juqi", "parent": "root" },
+	{ "name": "shizi", "parent": "root" }
+],
+"slots": [
+	{ "name": "完整的给过钊", "bone": "root" },
+	{ "name": "z", "bone": "root" },
+	{ "name": "res/baipian", "bone": "baipian", "blend": "additive" },
+	{ "name": "res/juqi01", "bone": "juqi", "blend": "additive" },
+	{ "name": "res/shizi", "bone": "shizi", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"res/baipian": {
+				"res/baipian": {
+					"type": "mesh",
+					"uvs": [ 1, 0.25133, 1, 0.499, 1, 0.73695, 1, 1, 0.75447, 1, 0.49781, 1, 0.25925, 1, 0, 1, 0, 0.73695, 0, 0.499, 0, 0.24971, 0, 0, 0.25267, 0, 0.49945, 0, 0.75118, 0, 1, 0, 0.49616, 0.50223 ],
+					"triangles": [ 16, 10, 11, 16, 14, 15, 16, 9, 10, 0, 16, 15, 16, 12, 13, 12, 16, 11, 16, 13, 14, 1, 16, 0, 8, 9, 16, 16, 1, 2, 7, 8, 16, 6, 7, 16, 5, 6, 16, 16, 4, 5, 16, 3, 4, 3, 16, 2 ],
+					"vertices": [ 92, 46.25, 92, 0.19, 92, -44.07, 92, -93, 47.07, -93, 0.1, -93, -43.56, -93, -91, -93, -91, -44.07, -91, 0.19, -91, 46.55, -91, 93, -44.76, 93, 0.4, 93, 46.47, 93, 92, 93, -0.2, -0.42 ],
+					"hull": 16,
+					"edges": [ 32, 22, 32, 26, 32, 30, 2, 32, 32, 6, 18, 32, 32, 10, 32, 14, 22, 24, 24, 26, 24, 32, 26, 28, 28, 30, 32, 28, 2, 0, 0, 30, 0, 32, 2, 4, 4, 6, 32, 4, 6, 8, 8, 10, 8, 32, 10, 12, 12, 14, 32, 12, 18, 20, 20, 22, 20, 32, 14, 16, 16, 18, 32, 16 ],
+					"width": 183,
+					"height": 186
+				}
+			},
+			"res/juqi01": {
+				"res/juqi01": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi02": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi03": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi04": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi05": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi06": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi07": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi08": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi09": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi10": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi11": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi12": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi13": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi14": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi15": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi16": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi17": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi18": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi19": { "y": 0.5, "width": 324, "height": 309 },
+				"res/juqi20": { "y": 0.5, "width": 324, "height": 309 }
+			},
+			"res/shizi": {
+				"res/shizi": { "width": 256, "height": 256 }
+			}
+		}
+	}
+],
+"animations": {
+	"appear": {
+		"slots": {
+			"res/baipian": {
+				"rgba": [
+					{ "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/baipian" },
+					{ "time": 1.6667, "name": "res/baipian" }
+				]
+			},
+			"res/juqi01": {
+				"rgba": [
+					{ "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.8333, "color": "ffffffff" },
+					{ "time": 1.1667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/juqi01" },
+					{ "time": 0.0333, "name": "res/juqi02" },
+					{ "time": 0.0667, "name": "res/juqi03" },
+					{ "time": 0.1, "name": "res/juqi04" },
+					{ "time": 0.1333, "name": "res/juqi05" },
+					{ "time": 0.1667, "name": "res/juqi06" },
+					{ "time": 0.2, "name": "res/juqi07" },
+					{ "time": 0.2333, "name": "res/juqi08" },
+					{ "time": 0.2667, "name": "res/juqi09" },
+					{ "time": 0.3, "name": "res/juqi10" },
+					{ "time": 0.3333, "name": "res/juqi11" },
+					{ "time": 0.3667, "name": "res/juqi12" },
+					{ "time": 0.4, "name": "res/juqi13" },
+					{ "time": 0.4333, "name": "res/juqi14" },
+					{ "time": 0.4667, "name": "res/juqi15" },
+					{ "time": 0.5, "name": "res/juqi16" },
+					{ "time": 0.5333, "name": "res/juqi17" },
+					{ "time": 0.5667, "name": "res/juqi18" },
+					{ "time": 0.6, "name": "res/juqi19" },
+					{ "time": 0.6333, "name": "res/juqi20" },
+					{ "time": 0.6667, "name": "res/juqi01" },
+					{ "time": 0.7, "name": "res/juqi02" },
+					{ "time": 0.7333, "name": "res/juqi03" },
+					{ "time": 0.7667, "name": "res/juqi04" },
+					{ "time": 0.8, "name": "res/juqi05" },
+					{ "time": 0.8333, "name": "res/juqi06" },
+					{ "time": 0.8667, "name": "res/juqi07" },
+					{ "time": 0.9, "name": "res/juqi08" },
+					{ "time": 0.9333, "name": "res/juqi09" },
+					{ "time": 0.9667, "name": "res/juqi10" },
+					{ "time": 1, "name": "res/juqi11" },
+					{ "time": 1.0333, "name": "res/juqi12" },
+					{ "time": 1.0667, "name": "res/juqi13" },
+					{ "time": 1.1, "name": "res/juqi14" },
+					{ "time": 1.1333, "name": "res/juqi15" },
+					{ "time": 1.1667, "name": "res/juqi16" },
+					{ "time": 1.2, "name": "res/juqi17" },
+					{ "time": 1.2333, "name": "res/juqi18" },
+					{ "time": 1.2667, "name": "res/juqi19" },
+					{ "time": 1.3, "name": "res/juqi20" },
+					{ "time": 1.3333, "name": null },
+					{ "time": 1.6667, "name": null }
+				]
+			},
+			"res/shizi": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.8333, "color": "ffffff00" },
+					{ "time": 1, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffffff" },
+					{ "time": 1.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/shizi" },
+					{ "time": 1.6667, "name": "res/shizi" }
+				]
+			}
+		},
+		"bones": {
+			"juqi": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8333 },
+					{ "time": 1.3333, "x": 0.5, "y": 0.5, "curve": "stepped" },
+					{ "time": 1.6667, "x": 0.5, "y": 0.5 }
+				]
+			},
+			"shizi": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8333 },
+					{ "time": 1.3333, "x": 1.5, "y": 1.5 },
+					{ "time": 1.6667, "x": 2, "y": 2 }
+				]
+			}
+		},
+		"deform": {
+			"default": {
+				"res/baipian": {
+					"res/baipian": [
+						{
+							"vertices": [ -91.53262, -46.23078, -91.53262, -0.16527, -91.53262, 44.09371, -91.53262, 93.02154, -46.60033, 93.02154, 0.36839, 93.02154, 44.02523, 93.02154, 91.46738, 93.02154, 91.46738, 44.09371, 91.46738, -0.16527, 91.46738, -46.53185, 91.46738, -92.97846, 45.22955, -92.97846, 0.06731, -92.97846, -45.99817, -92.97846, -91.53262, -92.97846, 0.66948, 0.43687 ]
+						},
+						{
+							"time": 0.5,
+							"vertices": [ -48.71809, -25.30514, -43.37305, -0.07332, -48.71809, 24.12244, -57.69651, 60.53794, -24.83221, 50.89684, 0.16304, 47.247, 23.3441, 50.89684, 57.60369, 60.53794, 48.56421, 24.12244, 43.30057, -0.07332, 48.56421, -25.46989, 57.60369, -60.5221, 23.9843, -50.88651, 0.02979, -47.20393, -24.51211, -50.88651, -57.69651, -60.5221, 0.29629, 0.23244 ]
+						},
+						{ "time": 0.8333, "curve": "stepped" },
+						{ "time": 1.6667 }
+					]
+				}
+			}
+		}
+	}
+}
+}

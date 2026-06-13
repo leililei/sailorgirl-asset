@@ -1,0 +1,1268 @@
+{
+"skeleton": {
+	"hash": "rHzS4VQfrok",
+	"spine": "4.0.64",
+	"x": -1400,
+	"y": -700,
+	"width": 2800,
+	"height": 1400,
+	"images": "",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "all", "parent": "root" },
+	{ "name": "bian1", "parent": "all", "y": 489.53, "color": "ffc900ff" },
+	{ "name": "bian2", "parent": "all", "rotation": 180, "y": -489.53, "color": "ffc900ff" },
+	{ "name": "xian1", "parent": "all", "x": 110.06, "y": -119.12 },
+	{ "name": "xian2", "parent": "all", "x": 111.52, "y": 347.81 },
+	{ "name": "xian3", "parent": "all", "x": 111.52, "y": -345.7 },
+	{ "name": "xian4", "parent": "all", "rotation": 180, "x": -110.06, "y": 119.12 },
+	{ "name": "xian5", "parent": "all", "rotation": 180, "x": -111.52, "y": -347.81 },
+	{ "name": "xian6", "parent": "all", "rotation": 180, "x": -111.52, "y": 345.7 },
+	{ "name": "bai", "parent": "all" },
+	{ "name": "xian", "parent": "root", "color": "000000ff" }
+],
+"slots": [
+	{ "name": "抽卡结果BG", "bone": "root" },
+	{ "name": "完整的给过钊", "bone": "all" },
+	{ "name": "xian", "bone": "root", "attachment": "xian" },
+	{ "name": "res/xian", "bone": "xian", "blend": "additive" },
+	{ "name": "res/jinbian_01", "bone": "bian1" },
+	{ "name": "res/jinbian_02", "bone": "bian2" },
+	{ "name": "res/zibian_01", "bone": "bian1" },
+	{ "name": "res/zibian_02", "bone": "bian2" },
+	{ "name": "res/xian1", "bone": "xian1", "blend": "additive" },
+	{ "name": "res/xian7", "bone": "xian1", "blend": "additive" },
+	{ "name": "res/xian4", "bone": "xian4", "blend": "additive" },
+	{ "name": "res/xian8", "bone": "xian4", "blend": "additive" },
+	{ "name": "res/xian2", "bone": "xian2", "blend": "additive" },
+	{ "name": "res/xian5", "bone": "xian5", "blend": "additive" },
+	{ "name": "res/xian3", "bone": "xian3", "blend": "additive" },
+	{ "name": "res/xian6", "bone": "xian6", "blend": "additive" },
+	{ "name": "res/bai", "bone": "bai", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"res/bai": {
+				"res/bai": { "y": 0.5, "width": 248, "height": 725 }
+			},
+			"res/jinbian_01": {
+				"res/jinbian_01": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_02": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_03": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_04": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_05": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_06": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_07": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_08": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_09": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_10": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_11": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_12": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_13": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_14": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_15": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_16": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_17": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_18": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_19": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_20": { "y": 0.5, "width": 224, "height": 285 }
+			},
+			"res/jinbian_02": {
+				"res/jinbian_01": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_02": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_03": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_04": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_05": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_06": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_07": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_08": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_09": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_10": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_11": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_12": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_13": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_14": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_15": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_16": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_17": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_18": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_19": { "y": 0.5, "width": 224, "height": 285 },
+				"res/jinbian_20": { "y": 0.5, "width": 224, "height": 285 }
+			},
+			"res/xian": {
+				"res/xian": { "scaleX": 6.0493, "rotation": 90, "width": 256, "height": 64 }
+			},
+			"res/xian1": {
+				"res/xian": { "scaleX": 4.2067, "scaleY": 2.4059, "rotation": 90, "width": 256, "height": 64 }
+			},
+			"res/xian2": {
+				"res/xian": { "scaleX": 1.8645, "scaleY": 0.5401, "rotation": 90, "width": 256, "height": 64 }
+			},
+			"res/xian3": {
+				"res/xian": { "scaleX": 1.8645, "scaleY": 0.5401, "rotation": 90, "width": 256, "height": 64 }
+			},
+			"res/xian4": {
+				"res/xian": { "scaleX": 4.2067, "scaleY": 2.4059, "rotation": 90, "width": 256, "height": 64 }
+			},
+			"res/xian5": {
+				"res/xian": { "scaleX": 1.8645, "scaleY": 0.5401, "rotation": 90, "width": 256, "height": 64 }
+			},
+			"res/xian6": {
+				"res/xian": { "scaleX": 1.8645, "scaleY": 0.5401, "rotation": 90, "width": 256, "height": 64 }
+			},
+			"res/xian7": {
+				"res/xian": { "scaleX": 4.2067, "scaleY": 2.4059, "rotation": 90, "width": 256, "height": 64 }
+			},
+			"res/xian8": {
+				"res/xian": { "scaleX": 4.2067, "scaleY": 2.4059, "rotation": 90, "width": 256, "height": 64 }
+			},
+			"res/zibian_01": {
+				"res/zibian_01": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_02": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_03": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_04": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_05": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_06": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_07": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_08": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_09": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_10": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_11": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_12": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_13": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_14": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_15": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_16": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_17": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_18": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_19": { "y": 0.5, "width": 224, "height": 285 },
+				"res/zibian_20": { "y": 0.5, "width": 224, "height": 285 }
+			},
+			"res/zibian_02": {
+				"res/zibian_01": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_02": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_03": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_04": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_05": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_06": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_07": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_08": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_09": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_10": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_11": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_12": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_13": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_14": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_15": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_16": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_17": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_18": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_19": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 },
+				"res/zibian_20": { "y": 0.5, "rotation": 360, "width": 224, "height": 285 }
+			},
+			"xian": {
+				"xian": {
+					"type": "clipping",
+					"end": "res/xian",
+					"vertexCount": 10,
+					"vertices": [ 132.29, -349.28, 128.78, 348.47, -122.24, 349.69, -125.06, 806.55, 136.94, 869.86, 155.64, 314.32, 153.1, -347.45, 161.01, -1064.59, -203.02, -1060.07, -112.77, -348.57 ],
+					"color": "ce3a3a00"
+				}
+			}
+		}
+	}
+],
+"animations": {
+	"card3_appear": {
+		"slots": {
+			"res/bai": {
+				"rgba": [
+					{ "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffffffff" },
+					{ "time": 1.1667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/bai" },
+					{ "time": 1.3333, "name": "res/bai" }
+				]
+			},
+			"res/xian": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffffffff" },
+					{ "time": 1, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"xian": {
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.6667, "name": "xian" },
+					{ "time": 1, "name": null },
+					{ "time": 1.3333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"xian": {
+				"scale": [
+					{ "y": 0 },
+					{ "time": 0.3333, "y": 3.259 },
+					{ "time": 0.6667, "y": 4.534 },
+					{ "time": 1, "x": 0, "curve": "stepped" },
+					{ "time": 1.3333, "x": 0 }
+				]
+			},
+			"all": {
+				"scale": [
+					{ "x": 0, "curve": "stepped" },
+					{ "time": 0.3333, "x": 0 },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"bai": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667 },
+					{ "time": 1.1667, "y": 1.1, "curve": "stepped" },
+					{ "time": 1.3333, "y": 1.1 }
+				]
+			}
+		}
+	},
+	"card3_idle": {},
+	"card4_appear": {
+		"slots": {
+			"res/bai": {
+				"rgba": [
+					{ "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffffffff" },
+					{ "time": 1.1667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/bai" },
+					{ "time": 1.3333, "name": "res/bai" }
+				]
+			},
+			"res/xian": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffffffff" },
+					{ "time": 1, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian1": {
+				"rgba": [
+					{ "color": "7600ff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "7600ff00" },
+					{ "time": 1.3333, "color": "5400ffff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian2": {
+				"rgba": [
+					{ "color": "b900ff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "b900ff00" },
+					{ "time": 0.8333, "color": "b900ffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "b900ffff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian3": {
+				"rgba": [
+					{ "color": "b900ff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "b900ff00" },
+					{ "time": 0.8333, "color": "b900ffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "b900ffff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian4": {
+				"rgba": [
+					{ "color": "6100ff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "6100ff00" },
+					{ "time": 1.3333, "color": "5400ffff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian5": {
+				"rgba": [
+					{ "color": "b900ff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "b900ff00" },
+					{ "time": 0.8333, "color": "b900ffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "b900ffff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian6": {
+				"rgba": [
+					{ "color": "b900ff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "b900ff00" },
+					{ "time": 0.8333, "color": "b900ffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "b900ffff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian7": {
+				"rgba": [
+					{ "color": "8700ff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "8700ff00" },
+					{ "time": 1, "color": "5400ff53" },
+					{ "time": 1.3333, "color": "5400ffac" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian8": {
+				"rgba": [
+					{ "color": "9100ff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "9100ff00" },
+					{ "time": 1.3333, "color": "5400ff53" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/zibian_01": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": "res/zibian_01" },
+					{ "time": 0.0333, "name": "res/zibian_02" },
+					{ "time": 0.0667, "name": "res/zibian_03" },
+					{ "time": 0.1, "name": "res/zibian_04" },
+					{ "time": 0.1333, "name": "res/zibian_05" },
+					{ "time": 0.1667, "name": "res/zibian_06" },
+					{ "time": 0.2, "name": "res/zibian_07" },
+					{ "time": 0.2333, "name": "res/zibian_08" },
+					{ "time": 0.2667, "name": "res/zibian_09" },
+					{ "time": 0.3, "name": "res/zibian_10" },
+					{ "time": 0.3333, "name": "res/zibian_11" },
+					{ "time": 0.3667, "name": "res/zibian_12" },
+					{ "time": 0.4, "name": "res/zibian_13" },
+					{ "time": 0.4333, "name": "res/zibian_14" },
+					{ "time": 0.4667, "name": "res/zibian_15" },
+					{ "time": 0.5, "name": "res/zibian_16" },
+					{ "time": 0.5333, "name": "res/zibian_17" },
+					{ "time": 0.5667, "name": "res/zibian_18" },
+					{ "time": 0.6, "name": "res/zibian_19" },
+					{ "time": 0.6333, "name": "res/zibian_20" },
+					{ "time": 0.6667, "name": "res/zibian_01" },
+					{ "time": 0.7, "name": "res/zibian_02" },
+					{ "time": 0.7333, "name": "res/zibian_03" },
+					{ "time": 0.7667, "name": "res/zibian_04" },
+					{ "time": 0.8, "name": "res/zibian_05" },
+					{ "time": 0.8333, "name": "res/zibian_06" },
+					{ "time": 0.8667, "name": "res/zibian_07" },
+					{ "time": 0.9, "name": "res/zibian_08" },
+					{ "time": 0.9333, "name": "res/zibian_09" },
+					{ "time": 0.9667, "name": "res/zibian_10" },
+					{ "time": 1, "name": "res/zibian_11" },
+					{ "time": 1.0333, "name": "res/zibian_12" },
+					{ "time": 1.0667, "name": "res/zibian_13" },
+					{ "time": 1.1, "name": "res/zibian_14" },
+					{ "time": 1.1333, "name": "res/zibian_15" },
+					{ "time": 1.1667, "name": "res/zibian_16" },
+					{ "time": 1.2, "name": "res/zibian_17" },
+					{ "time": 1.2333, "name": "res/zibian_18" },
+					{ "time": 1.2667, "name": "res/zibian_19" },
+					{ "time": 1.3, "name": "res/zibian_20" },
+					{ "time": 1.3333, "name": "res/zibian_01" }
+				]
+			},
+			"res/zibian_02": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": "res/zibian_11" },
+					{ "time": 0.0333, "name": "res/zibian_12" },
+					{ "time": 0.0667, "name": "res/zibian_13" },
+					{ "time": 0.1, "name": "res/zibian_14" },
+					{ "time": 0.1333, "name": "res/zibian_15" },
+					{ "time": 0.1667, "name": "res/zibian_16" },
+					{ "time": 0.2, "name": "res/zibian_17" },
+					{ "time": 0.2333, "name": "res/zibian_18" },
+					{ "time": 0.2667, "name": "res/zibian_19" },
+					{ "time": 0.3, "name": "res/zibian_20" },
+					{ "time": 0.3333, "name": "res/zibian_01" },
+					{ "time": 0.3667, "name": "res/zibian_02" },
+					{ "time": 0.4, "name": "res/zibian_03" },
+					{ "time": 0.4333, "name": "res/zibian_04" },
+					{ "time": 0.4667, "name": "res/zibian_05" },
+					{ "time": 0.5, "name": "res/zibian_06" },
+					{ "time": 0.5333, "name": "res/zibian_07" },
+					{ "time": 0.5667, "name": "res/zibian_08" },
+					{ "time": 0.6, "name": "res/zibian_09" },
+					{ "time": 0.6333, "name": "res/zibian_10" },
+					{ "time": 0.6667, "name": "res/zibian_11" },
+					{ "time": 0.7, "name": "res/zibian_12" },
+					{ "time": 0.7333, "name": "res/zibian_13" },
+					{ "time": 0.7667, "name": "res/zibian_14" },
+					{ "time": 0.8, "name": "res/zibian_15" },
+					{ "time": 0.8333, "name": "res/zibian_16" },
+					{ "time": 0.8667, "name": "res/zibian_17" },
+					{ "time": 0.9, "name": "res/zibian_18" },
+					{ "time": 0.9333, "name": "res/zibian_19" },
+					{ "time": 0.9667, "name": "res/zibian_20" },
+					{ "time": 1, "name": "res/zibian_01" },
+					{ "time": 1.0333, "name": "res/zibian_02" },
+					{ "time": 1.0667, "name": "res/zibian_03" },
+					{ "time": 1.1, "name": "res/zibian_04" },
+					{ "time": 1.1333, "name": "res/zibian_05" },
+					{ "time": 1.1667, "name": "res/zibian_06" },
+					{ "time": 1.2, "name": "res/zibian_07" },
+					{ "time": 1.2333, "name": "res/zibian_08" },
+					{ "time": 1.2667, "name": "res/zibian_09" },
+					{ "time": 1.3, "name": "res/zibian_10" },
+					{ "time": 1.3333, "name": "res/zibian_11" }
+				]
+			},
+			"xian": {
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.6667, "name": "xian" },
+					{ "time": 1, "name": null },
+					{ "time": 1.3333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"bian1": {
+				"translate": [
+					{ "y": -69.43, "curve": "stepped" },
+					{ "time": 0.6667, "y": -69.43 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				],
+				"scale": [
+					{ "y": 0.5, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0.5 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"bian2": {
+				"translate": [
+					{ "y": 69.07, "curve": "stepped" },
+					{ "time": 0.6667, "y": 69.07 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				],
+				"scale": [
+					{ "y": 0.5, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0.5 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian1": {
+				"translate": [
+					{ "y": -217.55, "curve": "stepped" },
+					{ "time": 0.6667, "y": -217.55 },
+					{ "time": 1, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian2": {
+				"scale": [
+					{ "y": 0.5, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0.5 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian3": {
+				"scale": [
+					{ "y": 0.5, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0.5 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian4": {
+				"translate": [
+					{ "y": 331.02, "curve": "stepped" },
+					{ "time": 0.6667, "y": 331.02 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian5": {
+				"scale": [
+					{ "y": 0.5, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0.5 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian6": {
+				"scale": [
+					{ "y": 0.5, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0.5 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian": {
+				"scale": [
+					{ "y": 0 },
+					{ "time": 0.3333, "y": 3.259 },
+					{ "time": 0.6667, "y": 4.534 },
+					{ "time": 1, "x": 0, "curve": "stepped" },
+					{ "time": 1.3333, "x": 0 }
+				]
+			},
+			"all": {
+				"scale": [
+					{ "x": 0, "curve": "stepped" },
+					{ "time": 0.3333, "x": 0 },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"bai": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667 },
+					{ "time": 1.1667, "y": 1.1, "curve": "stepped" },
+					{ "time": 1.3333, "y": 1.1 }
+				]
+			}
+		}
+	},
+	"card4_idle": {
+		"slots": {
+			"res/xian1": {
+				"rgba": [
+					{ "color": "5400ffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "5400ffff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian2": {
+				"rgba": [
+					{ "color": "b900ffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "b900ffff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian3": {
+				"rgba": [
+					{ "color": "b900ffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "b900ffff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian4": {
+				"rgba": [
+					{ "color": "5400ffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "5400ffff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian5": {
+				"rgba": [
+					{ "color": "b900ffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "b900ffff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian6": {
+				"rgba": [
+					{ "color": "b900ffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "b900ffff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian7": {
+				"rgba": [
+					{ "color": "5400ffac" },
+					{ "time": 1, "color": "5400ff53" },
+					{ "time": 1.3333, "color": "5400ffac" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian8": {
+				"rgba": [
+					{ "color": "5400ff53" },
+					{ "time": 0.3333, "color": "5400ffac" },
+					{ "time": 1.3333, "color": "5400ff53" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/zibian_01": {
+				"attachment": [
+					{ "name": "res/zibian_01" },
+					{ "time": 0.0333, "name": "res/zibian_02" },
+					{ "time": 0.0667, "name": "res/zibian_03" },
+					{ "time": 0.1, "name": "res/zibian_04" },
+					{ "time": 0.1333, "name": "res/zibian_05" },
+					{ "time": 0.1667, "name": "res/zibian_06" },
+					{ "time": 0.2, "name": "res/zibian_07" },
+					{ "time": 0.2333, "name": "res/zibian_08" },
+					{ "time": 0.2667, "name": "res/zibian_09" },
+					{ "time": 0.3, "name": "res/zibian_10" },
+					{ "time": 0.3333, "name": "res/zibian_11" },
+					{ "time": 0.3667, "name": "res/zibian_12" },
+					{ "time": 0.4, "name": "res/zibian_13" },
+					{ "time": 0.4333, "name": "res/zibian_14" },
+					{ "time": 0.4667, "name": "res/zibian_15" },
+					{ "time": 0.5, "name": "res/zibian_16" },
+					{ "time": 0.5333, "name": "res/zibian_17" },
+					{ "time": 0.5667, "name": "res/zibian_18" },
+					{ "time": 0.6, "name": "res/zibian_19" },
+					{ "time": 0.6333, "name": "res/zibian_20" },
+					{ "time": 0.6667, "name": "res/zibian_01" },
+					{ "time": 0.7, "name": "res/zibian_02" },
+					{ "time": 0.7333, "name": "res/zibian_03" },
+					{ "time": 0.7667, "name": "res/zibian_04" },
+					{ "time": 0.8, "name": "res/zibian_05" },
+					{ "time": 0.8333, "name": "res/zibian_06" },
+					{ "time": 0.8667, "name": "res/zibian_07" },
+					{ "time": 0.9, "name": "res/zibian_08" },
+					{ "time": 0.9333, "name": "res/zibian_09" },
+					{ "time": 0.9667, "name": "res/zibian_10" },
+					{ "time": 1, "name": "res/zibian_11" },
+					{ "time": 1.0333, "name": "res/zibian_12" },
+					{ "time": 1.0667, "name": "res/zibian_13" },
+					{ "time": 1.1, "name": "res/zibian_14" },
+					{ "time": 1.1333, "name": "res/zibian_15" },
+					{ "time": 1.1667, "name": "res/zibian_16" },
+					{ "time": 1.2, "name": "res/zibian_17" },
+					{ "time": 1.2333, "name": "res/zibian_18" },
+					{ "time": 1.2667, "name": "res/zibian_19" },
+					{ "time": 1.3, "name": "res/zibian_20" },
+					{ "time": 1.3333, "name": "res/zibian_01" }
+				]
+			},
+			"res/zibian_02": {
+				"attachment": [
+					{ "name": "res/zibian_11" },
+					{ "time": 0.0333, "name": "res/zibian_12" },
+					{ "time": 0.0667, "name": "res/zibian_13" },
+					{ "time": 0.1, "name": "res/zibian_14" },
+					{ "time": 0.1333, "name": "res/zibian_15" },
+					{ "time": 0.1667, "name": "res/zibian_16" },
+					{ "time": 0.2, "name": "res/zibian_17" },
+					{ "time": 0.2333, "name": "res/zibian_18" },
+					{ "time": 0.2667, "name": "res/zibian_19" },
+					{ "time": 0.3, "name": "res/zibian_20" },
+					{ "time": 0.3333, "name": "res/zibian_01" },
+					{ "time": 0.3667, "name": "res/zibian_02" },
+					{ "time": 0.4, "name": "res/zibian_03" },
+					{ "time": 0.4333, "name": "res/zibian_04" },
+					{ "time": 0.4667, "name": "res/zibian_05" },
+					{ "time": 0.5, "name": "res/zibian_06" },
+					{ "time": 0.5333, "name": "res/zibian_07" },
+					{ "time": 0.5667, "name": "res/zibian_08" },
+					{ "time": 0.6, "name": "res/zibian_09" },
+					{ "time": 0.6333, "name": "res/zibian_10" },
+					{ "time": 0.6667, "name": "res/zibian_11" },
+					{ "time": 0.7, "name": "res/zibian_12" },
+					{ "time": 0.7333, "name": "res/zibian_13" },
+					{ "time": 0.7667, "name": "res/zibian_14" },
+					{ "time": 0.8, "name": "res/zibian_15" },
+					{ "time": 0.8333, "name": "res/zibian_16" },
+					{ "time": 0.8667, "name": "res/zibian_17" },
+					{ "time": 0.9, "name": "res/zibian_18" },
+					{ "time": 0.9333, "name": "res/zibian_19" },
+					{ "time": 0.9667, "name": "res/zibian_20" },
+					{ "time": 1, "name": "res/zibian_01" },
+					{ "time": 1.0333, "name": "res/zibian_02" },
+					{ "time": 1.0667, "name": "res/zibian_03" },
+					{ "time": 1.1, "name": "res/zibian_04" },
+					{ "time": 1.1333, "name": "res/zibian_05" },
+					{ "time": 1.1667, "name": "res/zibian_06" },
+					{ "time": 1.2, "name": "res/zibian_07" },
+					{ "time": 1.2333, "name": "res/zibian_08" },
+					{ "time": 1.2667, "name": "res/zibian_09" },
+					{ "time": 1.3, "name": "res/zibian_10" },
+					{ "time": 1.3333, "name": "res/zibian_11" }
+				]
+			}
+		}
+	},
+	"card5_appear": {
+		"slots": {
+			"res/bai": {
+				"rgba": [
+					{ "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffffffff" },
+					{ "time": 1.1667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/bai" },
+					{ "time": 1.3333, "name": "res/bai" }
+				]
+			},
+			"res/jinbian_01": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": "res/jinbian_01" },
+					{ "time": 0.0333, "name": "res/jinbian_02" },
+					{ "time": 0.0667, "name": "res/jinbian_03" },
+					{ "time": 0.1, "name": "res/jinbian_04" },
+					{ "time": 0.1333, "name": "res/jinbian_05" },
+					{ "time": 0.1667, "name": "res/jinbian_06" },
+					{ "time": 0.2, "name": "res/jinbian_07" },
+					{ "time": 0.2333, "name": "res/jinbian_08" },
+					{ "time": 0.2667, "name": "res/jinbian_09" },
+					{ "time": 0.3, "name": "res/jinbian_10" },
+					{ "time": 0.3333, "name": "res/jinbian_11" },
+					{ "time": 0.3667, "name": "res/jinbian_12" },
+					{ "time": 0.4, "name": "res/jinbian_13" },
+					{ "time": 0.4333, "name": "res/jinbian_14" },
+					{ "time": 0.4667, "name": "res/jinbian_15" },
+					{ "time": 0.5, "name": "res/jinbian_16" },
+					{ "time": 0.5333, "name": "res/jinbian_17" },
+					{ "time": 0.5667, "name": "res/jinbian_18" },
+					{ "time": 0.6, "name": "res/jinbian_19" },
+					{ "time": 0.6333, "name": "res/jinbian_20" },
+					{ "time": 0.6667, "name": "res/jinbian_01" },
+					{ "time": 0.7, "name": "res/jinbian_02" },
+					{ "time": 0.7333, "name": "res/jinbian_03" },
+					{ "time": 0.7667, "name": "res/jinbian_04" },
+					{ "time": 0.8, "name": "res/jinbian_05" },
+					{ "time": 0.8333, "name": "res/jinbian_06" },
+					{ "time": 0.8667, "name": "res/jinbian_07" },
+					{ "time": 0.9, "name": "res/jinbian_08" },
+					{ "time": 0.9333, "name": "res/jinbian_09" },
+					{ "time": 0.9667, "name": "res/jinbian_10" },
+					{ "time": 1, "name": "res/jinbian_11" },
+					{ "time": 1.0333, "name": "res/jinbian_12" },
+					{ "time": 1.0667, "name": "res/jinbian_13" },
+					{ "time": 1.1, "name": "res/jinbian_14" },
+					{ "time": 1.1333, "name": "res/jinbian_15" },
+					{ "time": 1.1667, "name": "res/jinbian_16" },
+					{ "time": 1.2, "name": "res/jinbian_17" },
+					{ "time": 1.2333, "name": "res/jinbian_18" },
+					{ "time": 1.2667, "name": "res/jinbian_19" },
+					{ "time": 1.3, "name": "res/jinbian_20" },
+					{ "time": 1.3333, "name": "res/jinbian_01" }
+				]
+			},
+			"res/jinbian_02": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffffff00" },
+					{ "time": 0.8333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": "res/jinbian_11" },
+					{ "time": 0.0333, "name": "res/jinbian_12" },
+					{ "time": 0.0667, "name": "res/jinbian_13" },
+					{ "time": 0.1, "name": "res/jinbian_14" },
+					{ "time": 0.1333, "name": "res/jinbian_15" },
+					{ "time": 0.1667, "name": "res/jinbian_16" },
+					{ "time": 0.2, "name": "res/jinbian_17" },
+					{ "time": 0.2333, "name": "res/jinbian_18" },
+					{ "time": 0.2667, "name": "res/jinbian_19" },
+					{ "time": 0.3, "name": "res/jinbian_20" },
+					{ "time": 0.3333, "name": "res/jinbian_01" },
+					{ "time": 0.3667, "name": "res/jinbian_02" },
+					{ "time": 0.4, "name": "res/jinbian_03" },
+					{ "time": 0.4333, "name": "res/jinbian_04" },
+					{ "time": 0.4667, "name": "res/jinbian_05" },
+					{ "time": 0.5, "name": "res/jinbian_06" },
+					{ "time": 0.5333, "name": "res/jinbian_07" },
+					{ "time": 0.5667, "name": "res/jinbian_08" },
+					{ "time": 0.6, "name": "res/jinbian_09" },
+					{ "time": 0.6333, "name": "res/jinbian_10" },
+					{ "time": 0.6667, "name": "res/jinbian_11" },
+					{ "time": 0.7, "name": "res/jinbian_12" },
+					{ "time": 0.7333, "name": "res/jinbian_13" },
+					{ "time": 0.7667, "name": "res/jinbian_14" },
+					{ "time": 0.8, "name": "res/jinbian_15" },
+					{ "time": 0.8333, "name": "res/jinbian_16" },
+					{ "time": 0.8667, "name": "res/jinbian_17" },
+					{ "time": 0.9, "name": "res/jinbian_18" },
+					{ "time": 0.9333, "name": "res/jinbian_19" },
+					{ "time": 0.9667, "name": "res/jinbian_20" },
+					{ "time": 1, "name": "res/jinbian_01" },
+					{ "time": 1.0333, "name": "res/jinbian_02" },
+					{ "time": 1.0667, "name": "res/jinbian_03" },
+					{ "time": 1.1, "name": "res/jinbian_04" },
+					{ "time": 1.1333, "name": "res/jinbian_05" },
+					{ "time": 1.1667, "name": "res/jinbian_06" },
+					{ "time": 1.2, "name": "res/jinbian_07" },
+					{ "time": 1.2333, "name": "res/jinbian_08" },
+					{ "time": 1.2667, "name": "res/jinbian_09" },
+					{ "time": 1.3, "name": "res/jinbian_10" },
+					{ "time": 1.3333, "name": "res/jinbian_11" }
+				]
+			},
+			"res/xian": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffffffff" },
+					{ "time": 1, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian1": {
+				"rgba": [
+					{ "color": "ffb20000", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffb20000" },
+					{ "time": 1.3333, "color": "ffb200ff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian2": {
+				"rgba": [
+					{ "color": "ffb20000", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffb20000" },
+					{ "time": 0.8333, "color": "ffb200ff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffb200ff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian3": {
+				"rgba": [
+					{ "color": "ffb20000", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffb20000" },
+					{ "time": 0.8333, "color": "ffb200ff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffb200ff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian4": {
+				"rgba": [
+					{ "color": "ffb20000", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffb20000" },
+					{ "time": 1.3333, "color": "ffb200ff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian5": {
+				"rgba": [
+					{ "color": "ffb20000", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffb20000" },
+					{ "time": 0.8333, "color": "ffb200ff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffb200ff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian6": {
+				"rgba": [
+					{ "color": "ffb20000", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffb20000" },
+					{ "time": 0.8333, "color": "ffb200ff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffb200ff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian7": {
+				"rgba": [
+					{ "color": "ffb20000", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffb20000" },
+					{ "time": 1, "color": "ffb2004e" },
+					{ "time": 1.3333, "color": "ffb200ac" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian8": {
+				"rgba": [
+					{ "color": "ffb20000", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffb20000" },
+					{ "time": 1.3333, "color": "ffb20052" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"xian": {
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.6667, "name": "xian" },
+					{ "time": 1, "name": null },
+					{ "time": 1.3333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"bian1": {
+				"translate": [
+					{ "y": -69.43, "curve": "stepped" },
+					{ "time": 0.6667, "y": -69.43 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				],
+				"scale": [
+					{ "y": 0.5, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0.5 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"bian2": {
+				"translate": [
+					{ "y": 69.07, "curve": "stepped" },
+					{ "time": 0.6667, "y": 69.07 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				],
+				"scale": [
+					{ "y": 0.5, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0.5 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian1": {
+				"translate": [
+					{ "y": -217.55, "curve": "stepped" },
+					{ "time": 0.6667, "y": -217.55 },
+					{ "time": 1, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian2": {
+				"scale": [
+					{ "y": 0.5, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0.5 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian3": {
+				"scale": [
+					{ "y": 0.5, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0.5 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian4": {
+				"translate": [
+					{ "y": 331.02, "curve": "stepped" },
+					{ "time": 0.6667, "y": 331.02 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian5": {
+				"scale": [
+					{ "y": 0.5, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0.5 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian6": {
+				"scale": [
+					{ "y": 0.5, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0.5 },
+					{ "time": 0.8333, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"xian": {
+				"scale": [
+					{ "y": 0 },
+					{ "time": 0.3333, "y": 3.259 },
+					{ "time": 0.6667, "y": 4.534 },
+					{ "time": 1, "x": 0, "curve": "stepped" },
+					{ "time": 1.3333, "x": 0 }
+				]
+			},
+			"all": {
+				"scale": [
+					{ "x": 0, "curve": "stepped" },
+					{ "time": 0.3333, "x": 0 },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"bai": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667 },
+					{ "time": 1.1667, "y": 1.1, "curve": "stepped" },
+					{ "time": 1.3333, "y": 1.1 }
+				]
+			}
+		}
+	},
+	"card5_idle": {
+		"slots": {
+			"res/jinbian_01": {
+				"attachment": [
+					{ "name": "res/jinbian_01" },
+					{ "time": 0.0333, "name": "res/jinbian_02" },
+					{ "time": 0.0667, "name": "res/jinbian_03" },
+					{ "time": 0.1, "name": "res/jinbian_04" },
+					{ "time": 0.1333, "name": "res/jinbian_05" },
+					{ "time": 0.1667, "name": "res/jinbian_06" },
+					{ "time": 0.2, "name": "res/jinbian_07" },
+					{ "time": 0.2333, "name": "res/jinbian_08" },
+					{ "time": 0.2667, "name": "res/jinbian_09" },
+					{ "time": 0.3, "name": "res/jinbian_10" },
+					{ "time": 0.3333, "name": "res/jinbian_11" },
+					{ "time": 0.3667, "name": "res/jinbian_12" },
+					{ "time": 0.4, "name": "res/jinbian_13" },
+					{ "time": 0.4333, "name": "res/jinbian_14" },
+					{ "time": 0.4667, "name": "res/jinbian_15" },
+					{ "time": 0.5, "name": "res/jinbian_16" },
+					{ "time": 0.5333, "name": "res/jinbian_17" },
+					{ "time": 0.5667, "name": "res/jinbian_18" },
+					{ "time": 0.6, "name": "res/jinbian_19" },
+					{ "time": 0.6333, "name": "res/jinbian_20" },
+					{ "time": 0.6667, "name": "res/jinbian_01" },
+					{ "time": 0.7, "name": "res/jinbian_02" },
+					{ "time": 0.7333, "name": "res/jinbian_03" },
+					{ "time": 0.7667, "name": "res/jinbian_04" },
+					{ "time": 0.8, "name": "res/jinbian_05" },
+					{ "time": 0.8333, "name": "res/jinbian_06" },
+					{ "time": 0.8667, "name": "res/jinbian_07" },
+					{ "time": 0.9, "name": "res/jinbian_08" },
+					{ "time": 0.9333, "name": "res/jinbian_09" },
+					{ "time": 0.9667, "name": "res/jinbian_10" },
+					{ "time": 1, "name": "res/jinbian_11" },
+					{ "time": 1.0333, "name": "res/jinbian_12" },
+					{ "time": 1.0667, "name": "res/jinbian_13" },
+					{ "time": 1.1, "name": "res/jinbian_14" },
+					{ "time": 1.1333, "name": "res/jinbian_15" },
+					{ "time": 1.1667, "name": "res/jinbian_16" },
+					{ "time": 1.2, "name": "res/jinbian_17" },
+					{ "time": 1.2333, "name": "res/jinbian_18" },
+					{ "time": 1.2667, "name": "res/jinbian_19" },
+					{ "time": 1.3, "name": "res/jinbian_20" },
+					{ "time": 1.3333, "name": "res/jinbian_01" }
+				]
+			},
+			"res/jinbian_02": {
+				"attachment": [
+					{ "name": "res/jinbian_11" },
+					{ "time": 0.0333, "name": "res/jinbian_12" },
+					{ "time": 0.0667, "name": "res/jinbian_13" },
+					{ "time": 0.1, "name": "res/jinbian_14" },
+					{ "time": 0.1333, "name": "res/jinbian_15" },
+					{ "time": 0.1667, "name": "res/jinbian_16" },
+					{ "time": 0.2, "name": "res/jinbian_17" },
+					{ "time": 0.2333, "name": "res/jinbian_18" },
+					{ "time": 0.2667, "name": "res/jinbian_19" },
+					{ "time": 0.3, "name": "res/jinbian_20" },
+					{ "time": 0.3333, "name": "res/jinbian_01" },
+					{ "time": 0.3667, "name": "res/jinbian_02" },
+					{ "time": 0.4, "name": "res/jinbian_03" },
+					{ "time": 0.4333, "name": "res/jinbian_04" },
+					{ "time": 0.4667, "name": "res/jinbian_05" },
+					{ "time": 0.5, "name": "res/jinbian_06" },
+					{ "time": 0.5333, "name": "res/jinbian_07" },
+					{ "time": 0.5667, "name": "res/jinbian_08" },
+					{ "time": 0.6, "name": "res/jinbian_09" },
+					{ "time": 0.6333, "name": "res/jinbian_10" },
+					{ "time": 0.6667, "name": "res/jinbian_11" },
+					{ "time": 0.7, "name": "res/jinbian_12" },
+					{ "time": 0.7333, "name": "res/jinbian_13" },
+					{ "time": 0.7667, "name": "res/jinbian_14" },
+					{ "time": 0.8, "name": "res/jinbian_15" },
+					{ "time": 0.8333, "name": "res/jinbian_16" },
+					{ "time": 0.8667, "name": "res/jinbian_17" },
+					{ "time": 0.9, "name": "res/jinbian_18" },
+					{ "time": 0.9333, "name": "res/jinbian_19" },
+					{ "time": 0.9667, "name": "res/jinbian_20" },
+					{ "time": 1, "name": "res/jinbian_01" },
+					{ "time": 1.0333, "name": "res/jinbian_02" },
+					{ "time": 1.0667, "name": "res/jinbian_03" },
+					{ "time": 1.1, "name": "res/jinbian_04" },
+					{ "time": 1.1333, "name": "res/jinbian_05" },
+					{ "time": 1.1667, "name": "res/jinbian_06" },
+					{ "time": 1.2, "name": "res/jinbian_07" },
+					{ "time": 1.2333, "name": "res/jinbian_08" },
+					{ "time": 1.2667, "name": "res/jinbian_09" },
+					{ "time": 1.3, "name": "res/jinbian_10" },
+					{ "time": 1.3333, "name": "res/jinbian_11" }
+				]
+			},
+			"res/xian1": {
+				"rgba": [
+					{ "color": "ffb200ff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffb200ff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian2": {
+				"rgba": [
+					{ "color": "ffb200ff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffb200ff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian3": {
+				"rgba": [
+					{ "color": "ffb200ff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffb200ff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian4": {
+				"rgba": [
+					{ "color": "ffb200ff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffb200ff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian5": {
+				"rgba": [
+					{ "color": "ffb200ff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffb200ff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian6": {
+				"rgba": [
+					{ "color": "ffb200ff", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffb200ff" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian7": {
+				"rgba": [
+					{ "color": "ffb200ac" },
+					{ "time": 1, "color": "ffb2004e" },
+					{ "time": 1.3333, "color": "ffb200ac" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			},
+			"res/xian8": {
+				"rgba": [
+					{ "color": "ffb20052" },
+					{ "time": 0.3333, "color": "ffb200ad" },
+					{ "time": 1.3333, "color": "ffb20052" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 1.3333, "name": "res/xian" }
+				]
+			}
+		}
+	}
+}
+}

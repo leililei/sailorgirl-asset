@@ -1,0 +1,1964 @@
+{
+"skeleton": {
+	"hash": "6hp00/GWieU",
+	"spine": "4.0.64",
+	"x": -4230.67,
+	"y": -941.31,
+	"width": 8640,
+	"height": 1944,
+	"images": "",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "qiu", "parent": "root", "color": "ffffffff" },
+	{ "name": "qiu1", "parent": "qiu", "color": "ffffffff" },
+	{ "name": "wuguan", "parent": "qiu", "x": 13.33, "scaleX": 0.3254, "scaleY": 0.5 },
+	{ "name": "qiumei1", "parent": "wuguan", "x": -27.44, "y": 9.09, "color": "ffffffff" },
+	{ "name": "qiuyan1", "parent": "wuguan", "x": -26.92, "y": -5.42, "color": "ffffffff" },
+	{ "name": "qiuzui", "parent": "wuguan", "x": 1.05, "y": -29.89, "color": "ffffffff" },
+	{ "name": "qiuzui1", "parent": "qiuzui", "color": "ffffffff" },
+	{ "name": "qiumei2", "parent": "wuguan", "x": 27.44, "y": 9.09, "color": "ffffffff" },
+	{ "name": "qiuyan2", "parent": "wuguan", "x": 26.92, "y": -5.42, "color": "ffffffff" },
+	{ "name": "qiumei11", "parent": "qiumei1", "color": "ffffffff" },
+	{ "name": "qiumei21", "parent": "qiumei2", "color": "ffffffff" },
+	{ "name": "qiuzui2", "parent": "qiuzui", "color": "ffffffff" },
+	{ "name": "guang", "parent": "qiu", "x": 2.91, "y": -1.69, "scaleX": 1.0485, "color": "ffffffff" }
+],
+"slots": [
+	{ "name": "bg", "bone": "root" },
+	{ "name": "res/guang02", "bone": "guang" },
+	{ "name": "res/qiu1", "bone": "qiu1" },
+	{ "name": "res/qiumei1", "bone": "qiumei1" },
+	{ "name": "res/qiumei2", "bone": "qiumei2" },
+	{ "name": "res/qiuyan1", "bone": "qiuyan1" },
+	{ "name": "res/qiuyan2", "bone": "qiuyan2" },
+	{ "name": "res/qiuzui", "bone": "qiuzui1" },
+	{ "name": "res/guang01", "bone": "guang", "color": "ffffffa1", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"res/guang01": {
+				"res/guang01": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang02": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang03": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang04": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang05": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang06": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang07": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang08": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang09": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang10": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang11": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang12": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang13": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang14": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang15": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang16": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang17": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang18": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang19": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang20": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang21": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang22": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang23": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang24": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang25": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang26": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang27": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang28": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang29": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang30": { "y": 0.5, "width": 134, "height": 133 }
+			},
+			"res/guang02": {
+				"res/guang01": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang02": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang03": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang04": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang05": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang06": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang07": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang08": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang09": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang10": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang11": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang12": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang13": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang14": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang15": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang16": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang17": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang18": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang19": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang20": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang21": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang22": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang23": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang24": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang25": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang26": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang27": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang28": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang29": { "y": 0.5, "width": 134, "height": 133 },
+				"res/guang30": { "y": 0.5, "width": 134, "height": 133 }
+			},
+			"res/qiu1": {
+				"res/qiu1": { "width": 86, "height": 86 }
+			},
+			"res/qiumei1": {
+				"res/qiumei": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.875, 1, 0.75, 1, 0.625, 1, 0.5, 1, 0.375, 1, 0.25, 1, 0.125, 1, 0, 1, 0, 0, 0.125, 0, 0.25, 0, 0.375, 0, 0.5, 0, 0.625, 0, 0.75, 0, 0.875, 0, 1, 0 ],
+					"triangles": [ 3, 14, 15, 5, 6, 12, 3, 4, 14, 5, 12, 13, 4, 13, 14, 4, 5, 13, 2, 15, 16, 6, 7, 11, 2, 3, 15, 6, 11, 12, 0, 1, 17, 1, 16, 17, 1, 2, 16, 7, 10, 11, 7, 8, 10, 8, 9, 10 ],
+					"vertices": [ 1, 4, 10.5, -1.5, 1, 2, 4, 7.87, -1.5, 0.6, 10, 7.87, -1.5, 0.4, 2, 4, 5.25, -1.5, 0.3, 10, 5.25, -1.5, 0.7, 2, 4, 2.62, -1.5, 0.1, 10, 2.62, -1.5, 0.9, 1, 10, 0, -1.5, 1, 2, 4, -2.63, -1.5, 0.1, 10, -2.63, -1.5, 0.9, 2, 4, -5.25, -1.5, 0.3, 10, -5.25, -1.5, 0.7, 2, 4, -7.88, -1.5, 0.6, 10, -7.88, -1.5, 0.4, 1, 4, -10.5, -1.5, 1, 1, 4, -10.5, 1.5, 1, 2, 4, -7.88, 1.5, 0.6, 10, -7.88, 1.5, 0.4, 2, 4, -5.25, 1.5, 0.3, 10, -5.25, 1.5, 0.7, 2, 4, -2.63, 1.5, 0.1, 10, -2.63, 1.5, 0.9, 1, 10, 0, 1.5, 1, 2, 4, 2.62, 1.5, 0.1, 10, 2.62, 1.5, 0.9, 2, 4, 5.25, 1.5, 0.3, 10, 5.25, 1.5, 0.7, 2, 4, 7.87, 1.5, 0.6, 10, 7.87, 1.5, 0.4, 1, 4, 10.5, 1.5, 1 ],
+					"hull": 18,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 24, 24, 26, 26, 28, 28, 30, 30, 32, 32, 34, 34, 0 ],
+					"width": 11,
+					"height": 2
+				}
+			},
+			"res/qiumei2": {
+				"res/qiumei": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.875, 1, 0.75, 1, 0.625, 1, 0.5, 1, 0.375, 1, 0.25, 1, 0.125, 1, 0, 1, 0, 0, 0.125, 0, 0.25, 0, 0.375, 0, 0.5, 0, 0.625, 0, 0.75, 0, 0.875, 0, 1, 0 ],
+					"triangles": [ 4, 13, 14, 4, 5, 13, 2, 15, 16, 6, 7, 11, 2, 3, 15, 3, 14, 15, 3, 4, 14, 5, 12, 13, 5, 6, 12, 6, 11, 12, 0, 1, 17, 1, 16, 17, 1, 2, 16, 7, 10, 11, 7, 8, 10, 8, 9, 10 ],
+					"vertices": [ 1, 8, 10.5, -1.5, 1, 2, 8, 7.87, -1.5, 0.6, 11, 7.87, -1.5, 0.4, 2, 8, 5.25, -1.5, 0.3, 11, 5.25, -1.5, 0.7, 2, 8, 2.62, -1.5, 0.1, 11, 2.62, -1.5, 0.9, 1, 11, 0, -1.5, 1, 2, 8, -2.63, -1.5, 0.1, 11, -2.63, -1.5, 0.9, 2, 8, -5.25, -1.5, 0.3, 11, -5.25, -1.5, 0.7, 2, 8, -7.88, -1.5, 0.6, 11, -7.88, -1.5, 0.4, 1, 8, -10.5, -1.5, 1, 1, 8, -10.5, 1.5, 1, 2, 8, -7.88, 1.5, 0.6, 11, -7.88, 1.5, 0.4, 2, 8, -5.25, 1.5, 0.3, 11, -5.25, 1.5, 0.7, 2, 8, -2.63, 1.5, 0.1, 11, -2.63, 1.5, 0.9, 1, 11, 0, 1.5, 1, 2, 8, 2.62, 1.5, 0.1, 11, 2.62, 1.5, 0.9, 2, 8, 5.25, 1.5, 0.3, 11, 5.25, 1.5, 0.7, 2, 8, 7.87, 1.5, 0.6, 11, 7.87, 1.5, 0.4, 1, 8, 10.5, 1.5, 1 ],
+					"hull": 18,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 24, 24, 26, 26, 28, 28, 30, 30, 32, 32, 34, 34, 0 ],
+					"width": 11,
+					"height": 2
+				}
+			},
+			"res/qiuyan1": {
+				"res/qiuyan": {
+					"type": "mesh",
+					"uvs": [ 0.75, 1, 0.5, 1, 0.25, 1, 0, 0.8, 0, 0.49747, 0, 0.2, 0.25, 0, 0.5, 0, 0.75, 0, 1, 0.2, 1, 0.49518, 1, 0.8, 0.5, 0.49977 ],
+					"triangles": [ 12, 8, 9, 12, 4, 5, 12, 7, 8, 6, 7, 12, 10, 12, 9, 12, 5, 6, 3, 4, 12, 12, 10, 11, 2, 3, 12, 1, 2, 12, 12, 0, 1, 11, 0, 12 ],
+					"vertices": [ 3.5, -8, 0, -8, -3.5, -8, -7, -4.8, -7, 0.04, -7, 4.8, -3.5, 8, 0, 8, 3.5, 8, 7, 4.8, 7, -0.03, 7, -4.8, 0, 0 ],
+					"hull": 12,
+					"edges": [ 0, 2, 2, 4, 12, 14, 14, 16, 4, 6, 10, 12, 16, 18, 22, 0, 2, 24, 24, 14, 12, 24, 24, 10, 6, 24, 24, 4, 0, 24, 24, 22, 16, 24, 24, 18, 6, 8, 8, 10, 8, 24, 18, 20, 20, 22, 20, 24 ],
+					"width": 7,
+					"height": 8
+				}
+			},
+			"res/qiuyan2": {
+				"res/qiuyan": {
+					"type": "mesh",
+					"uvs": [ 0.75, 1, 0.5, 1, 0.25, 1, 0, 0.8, 0, 0.49747, 0, 0.2, 0.25, 0, 0.5, 0, 0.75, 0, 1, 0.2, 1, 0.49518, 1, 0.8, 0.5, 0.49977 ],
+					"triangles": [ 12, 8, 9, 12, 4, 5, 12, 7, 8, 6, 7, 12, 10, 12, 9, 12, 5, 6, 3, 4, 12, 12, 10, 11, 2, 3, 12, 1, 2, 12, 12, 0, 1, 11, 0, 12 ],
+					"vertices": [ 3.5, -8, 0, -8, -3.5, -8, -7, -4.8, -7, 0.04, -7, 4.8, -3.5, 8, 0, 8, 3.5, 8, 7, 4.8, 7, -0.03, 7, -4.8, 0, 0 ],
+					"hull": 12,
+					"edges": [ 0, 2, 2, 4, 12, 14, 14, 16, 4, 6, 10, 12, 16, 18, 22, 0, 2, 24, 24, 14, 12, 24, 24, 10, 6, 24, 24, 4, 0, 24, 24, 22, 16, 24, 24, 18, 6, 8, 8, 10, 8, 24, 18, 20, 20, 22, 20, 24 ],
+					"width": 7,
+					"height": 8
+				}
+			},
+			"res/qiuzui": {
+				"res/qiuzui": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.875, 1, 0.75, 1, 0.625, 1, 0.5, 1, 0.375, 1, 0.25, 1, 0.125, 1, 0, 1, 0, 0, 0.125, 0, 0.25, 0, 0.375, 0, 0.5, 0, 0.625, 0, 0.75, 0, 0.875, 0, 1, 0 ],
+					"triangles": [ 6, 7, 11, 2, 15, 16, 6, 11, 12, 2, 3, 15, 5, 6, 12, 5, 12, 13, 3, 4, 14, 3, 14, 15, 4, 5, 13, 4, 13, 14, 8, 9, 10, 7, 8, 10, 7, 10, 11, 1, 2, 16, 1, 16, 17, 0, 1, 17 ],
+					"vertices": [ 1, 7, 17, -1.5, 1, 2, 7, 12.75, -1.5, 0.6, 12, 12.75, -1.5, 0.4, 2, 7, 8.5, -1.5, 0.3, 12, 8.5, -1.5, 0.7, 2, 7, 4.25, -1.5, 0.1, 12, 4.25, -1.5, 0.9, 1, 12, 0, -1.5, 1, 2, 7, -4.25, -1.5, 0.1, 12, -4.25, -1.5, 0.9, 2, 7, -8.5, -1.5, 0.3, 12, -8.5, -1.5, 0.7, 2, 7, -12.75, -1.5, 0.6, 12, -12.75, -1.5, 0.4, 1, 7, -17, -1.5, 1, 1, 7, -17, 1.5, 1, 2, 7, -12.75, 1.5, 0.6, 12, -12.75, 1.5, 0.4, 2, 7, -8.5, 1.5, 0.3, 12, -8.5, 1.5, 0.7, 2, 7, -4.25, 1.5, 0.1, 12, -4.25, 1.5, 0.9, 1, 12, 0, 1.5, 1, 2, 7, 4.25, 1.5, 0.1, 12, 4.25, 1.5, 0.9, 2, 7, 8.5, 1.5, 0.3, 12, 8.5, 1.5, 0.7, 2, 7, 12.75, 1.5, 0.6, 12, 12.75, 1.5, 0.4, 1, 7, 17, 1.5, 1 ],
+					"hull": 18,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 24, 24, 26, 26, 28, 28, 30, 30, 32, 32, 34, 34, 0 ],
+					"width": 17,
+					"height": 2
+				}
+			}
+		}
+	}
+],
+"events": {
+	"attack": {}
+},
+"animations": {
+	"attack": {
+		"slots": {
+			"res/guang01": {
+				"attachment": [
+					{ "name": "res/guang01" },
+					{ "time": 0.0333, "name": "res/guang02" },
+					{ "time": 0.0667, "name": "res/guang03" },
+					{ "time": 0.1, "name": "res/guang04" },
+					{ "time": 0.1333, "name": "res/guang05" },
+					{ "time": 0.1667, "name": "res/guang06" },
+					{ "time": 0.2, "name": "res/guang07" },
+					{ "time": 0.2333, "name": "res/guang08" },
+					{ "time": 0.2667, "name": "res/guang09" },
+					{ "time": 0.3, "name": "res/guang10" },
+					{ "time": 0.3333, "name": "res/guang11" },
+					{ "time": 0.3667, "name": "res/guang12" },
+					{ "time": 0.4, "name": "res/guang13" },
+					{ "time": 0.4333, "name": "res/guang14" },
+					{ "time": 0.4667, "name": "res/guang15" },
+					{ "time": 0.5, "name": "res/guang16" },
+					{ "time": 0.5333, "name": "res/guang17" },
+					{ "time": 0.5667, "name": "res/guang18" },
+					{ "time": 0.6, "name": "res/guang19" },
+					{ "time": 0.6333, "name": "res/guang20" },
+					{ "time": 0.6667, "name": "res/guang21" },
+					{ "time": 0.7, "name": "res/guang22" },
+					{ "time": 0.7333, "name": "res/guang23" },
+					{ "time": 0.7667, "name": "res/guang24" },
+					{ "time": 0.8, "name": "res/guang25" },
+					{ "time": 0.8333, "name": "res/guang26" },
+					{ "time": 0.8667, "name": "res/guang27" },
+					{ "time": 0.9, "name": "res/guang28" },
+					{ "time": 0.9333, "name": "res/guang29" },
+					{ "time": 0.9667, "name": "res/guang30" },
+					{ "time": 1, "name": "res/guang01" }
+				]
+			},
+			"res/guang02": {
+				"attachment": [
+					{ "name": "res/guang01" },
+					{ "time": 0.0333, "name": "res/guang02" },
+					{ "time": 0.0667, "name": "res/guang03" },
+					{ "time": 0.1, "name": "res/guang04" },
+					{ "time": 0.1333, "name": "res/guang05" },
+					{ "time": 0.1667, "name": "res/guang06" },
+					{ "time": 0.2, "name": "res/guang07" },
+					{ "time": 0.2333, "name": "res/guang08" },
+					{ "time": 0.2667, "name": "res/guang09" },
+					{ "time": 0.3, "name": "res/guang10" },
+					{ "time": 0.3333, "name": "res/guang11" },
+					{ "time": 0.3667, "name": "res/guang12" },
+					{ "time": 0.4, "name": "res/guang13" },
+					{ "time": 0.4333, "name": "res/guang14" },
+					{ "time": 0.4667, "name": "res/guang15" },
+					{ "time": 0.5, "name": "res/guang16" },
+					{ "time": 0.5333, "name": "res/guang17" },
+					{ "time": 0.5667, "name": "res/guang18" },
+					{ "time": 0.6, "name": "res/guang19" },
+					{ "time": 0.6333, "name": "res/guang20" },
+					{ "time": 0.6667, "name": "res/guang21" },
+					{ "time": 0.7, "name": "res/guang22" },
+					{ "time": 0.7333, "name": "res/guang23" },
+					{ "time": 0.7667, "name": "res/guang24" },
+					{ "time": 0.8, "name": "res/guang25" },
+					{ "time": 0.8333, "name": "res/guang26" },
+					{ "time": 0.8667, "name": "res/guang27" },
+					{ "time": 0.9, "name": "res/guang28" },
+					{ "time": 0.9333, "name": "res/guang29" },
+					{ "time": 0.9667, "name": "res/guang30" },
+					{ "time": 1, "name": "res/guang01" }
+				]
+			},
+			"res/qiu1": {
+				"attachment": [
+					{ "name": "res/qiu1" },
+					{ "time": 1, "name": "res/qiu1" }
+				]
+			},
+			"res/qiumei1": {
+				"attachment": [
+					{ "name": "res/qiumei" },
+					{ "time": 1, "name": "res/qiumei" }
+				]
+			},
+			"res/qiumei2": {
+				"attachment": [
+					{ "name": "res/qiumei" },
+					{ "time": 1, "name": "res/qiumei" }
+				]
+			},
+			"res/qiuyan1": {
+				"attachment": [
+					{ "name": "res/qiuyan" },
+					{ "time": 1, "name": "res/qiuyan" }
+				]
+			},
+			"res/qiuyan2": {
+				"attachment": [
+					{ "name": "res/qiuyan" },
+					{ "time": 1, "name": "res/qiuyan" }
+				]
+			},
+			"res/qiuzui": {
+				"attachment": [
+					{ "name": "res/qiuzui" },
+					{ "time": 1, "name": "res/qiuzui" }
+				]
+			}
+		},
+		"bones": {
+			"qiumei21": {
+				"translate": [
+					{ "y": 4.35, "curve": "stepped" },
+					{ "time": 1, "y": 4.35 }
+				]
+			},
+			"qiumei2": {
+				"rotate": [
+					{ "value": -15, "curve": "stepped" },
+					{ "time": 1, "value": -15 }
+				]
+			},
+			"qiumei11": {
+				"translate": [
+					{ "y": 4.35, "curve": "stepped" },
+					{ "time": 1, "y": 4.35 }
+				]
+			},
+			"qiumei1": {
+				"rotate": [
+					{ "value": 15, "curve": "stepped" },
+					{ "time": 1, "value": 15 }
+				]
+			},
+			"wuguan": {
+				"scale": [
+					{ "y": 0.713, "curve": "stepped" },
+					{ "time": 1, "y": 0.713 }
+				]
+			},
+			"qiu": {
+				"translate": [
+					{},
+					{ "time": 0.3333, "x": -3.56 },
+					{ "time": 0.4667, "curve": "stepped" },
+					{ "time": 1 }
+				],
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 1.02, "y": 1.02 },
+					{ "time": 0.4667, "curve": "stepped" },
+					{ "time": 1 }
+				]
+			},
+			"qiuzui": {
+				"scale": [
+					{ "x": 0.386, "y": 0.184 },
+					{ "time": 0.3333, "x": 0.697, "y": 1.099 },
+					{ "time": 0.4667, "x": 0.386, "y": 0.184, "curve": "stepped" },
+					{ "time": 1, "x": 0.386, "y": 0.184 }
+				]
+			},
+			"qiuzui1": {
+				"scale": [
+					{ "x": 0.702, "curve": "stepped" },
+					{ "time": 1, "x": 0.702 }
+				]
+			},
+			"qiuzui2": {
+				"translate": [
+					{ "curve": "stepped" },
+					{ "time": 1 }
+				],
+				"scale": [
+					{ "y": 5, "curve": "stepped" },
+					{ "time": 1, "y": 5 }
+				]
+			},
+			"qiuyan1": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.4667 },
+					{ "time": 0.5667, "y": 0.271 },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1 }
+				]
+			},
+			"qiuyan2": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.4667 },
+					{ "time": 0.5667, "y": 0.271 },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.4667, "name": "attack" }
+		]
+	},
+	"idle": {
+		"slots": {
+			"res/guang01": {
+				"attachment": [
+					{ "name": "res/guang01" },
+					{ "time": 0.0333, "name": "res/guang02" },
+					{ "time": 0.0667, "name": "res/guang03" },
+					{ "time": 0.1, "name": "res/guang04" },
+					{ "time": 0.1333, "name": "res/guang05" },
+					{ "time": 0.1667, "name": "res/guang06" },
+					{ "time": 0.2, "name": "res/guang07" },
+					{ "time": 0.2333, "name": "res/guang08" },
+					{ "time": 0.2667, "name": "res/guang09" },
+					{ "time": 0.3, "name": "res/guang10" },
+					{ "time": 0.3333, "name": "res/guang11" },
+					{ "time": 0.3667, "name": "res/guang12" },
+					{ "time": 0.4, "name": "res/guang13" },
+					{ "time": 0.4333, "name": "res/guang14" },
+					{ "time": 0.4667, "name": "res/guang15" },
+					{ "time": 0.5, "name": "res/guang16" },
+					{ "time": 0.5333, "name": "res/guang17" },
+					{ "time": 0.5667, "name": "res/guang18" },
+					{ "time": 0.6, "name": "res/guang19" },
+					{ "time": 0.6333, "name": "res/guang20" },
+					{ "time": 0.6667, "name": "res/guang21" },
+					{ "time": 0.7, "name": "res/guang22" },
+					{ "time": 0.7333, "name": "res/guang23" },
+					{ "time": 0.7667, "name": "res/guang24" },
+					{ "time": 0.8, "name": "res/guang25" },
+					{ "time": 0.8333, "name": "res/guang26" },
+					{ "time": 0.8667, "name": "res/guang27" },
+					{ "time": 0.9, "name": "res/guang28" },
+					{ "time": 0.9333, "name": "res/guang29" },
+					{ "time": 0.9667, "name": "res/guang30" },
+					{ "time": 1, "name": "res/guang01" },
+					{ "time": 1.0333, "name": "res/guang02" },
+					{ "time": 1.0667, "name": "res/guang03" },
+					{ "time": 1.1, "name": "res/guang04" },
+					{ "time": 1.1333, "name": "res/guang05" },
+					{ "time": 1.1667, "name": "res/guang06" },
+					{ "time": 1.2, "name": "res/guang07" },
+					{ "time": 1.2333, "name": "res/guang08" },
+					{ "time": 1.2667, "name": "res/guang09" },
+					{ "time": 1.3, "name": "res/guang10" },
+					{ "time": 1.3333, "name": "res/guang11" },
+					{ "time": 1.3667, "name": "res/guang12" },
+					{ "time": 1.4, "name": "res/guang13" },
+					{ "time": 1.4333, "name": "res/guang14" },
+					{ "time": 1.4667, "name": "res/guang15" },
+					{ "time": 1.5, "name": "res/guang16" },
+					{ "time": 1.5333, "name": "res/guang17" },
+					{ "time": 1.5667, "name": "res/guang18" },
+					{ "time": 1.6, "name": "res/guang19" },
+					{ "time": 1.6333, "name": "res/guang20" },
+					{ "time": 1.6667, "name": "res/guang21" },
+					{ "time": 1.7, "name": "res/guang22" },
+					{ "time": 1.7333, "name": "res/guang23" },
+					{ "time": 1.7667, "name": "res/guang24" },
+					{ "time": 1.8, "name": "res/guang25" },
+					{ "time": 1.8333, "name": "res/guang26" },
+					{ "time": 1.8667, "name": "res/guang27" },
+					{ "time": 1.9, "name": "res/guang28" },
+					{ "time": 1.9333, "name": "res/guang29" },
+					{ "time": 1.9667, "name": "res/guang30" },
+					{ "time": 2, "name": "res/guang01" },
+					{ "time": 2.0333, "name": "res/guang02" },
+					{ "time": 2.0667, "name": "res/guang03" },
+					{ "time": 2.1, "name": "res/guang04" },
+					{ "time": 2.1333, "name": "res/guang05" },
+					{ "time": 2.1667, "name": "res/guang06" },
+					{ "time": 2.2, "name": "res/guang07" },
+					{ "time": 2.2333, "name": "res/guang08" },
+					{ "time": 2.2667, "name": "res/guang09" },
+					{ "time": 2.3, "name": "res/guang10" },
+					{ "time": 2.3333, "name": "res/guang11" },
+					{ "time": 2.3667, "name": "res/guang12" },
+					{ "time": 2.4, "name": "res/guang13" },
+					{ "time": 2.4333, "name": "res/guang14" },
+					{ "time": 2.4667, "name": "res/guang15" },
+					{ "time": 2.5, "name": "res/guang16" },
+					{ "time": 2.5333, "name": "res/guang17" },
+					{ "time": 2.5667, "name": "res/guang18" },
+					{ "time": 2.6, "name": "res/guang19" },
+					{ "time": 2.6333, "name": "res/guang20" },
+					{ "time": 2.6667, "name": "res/guang21" },
+					{ "time": 2.7, "name": "res/guang22" },
+					{ "time": 2.7333, "name": "res/guang23" },
+					{ "time": 2.7667, "name": "res/guang24" },
+					{ "time": 2.8, "name": "res/guang25" },
+					{ "time": 2.8333, "name": "res/guang26" },
+					{ "time": 2.8667, "name": "res/guang27" },
+					{ "time": 2.9, "name": "res/guang28" },
+					{ "time": 2.9333, "name": "res/guang29" },
+					{ "time": 2.9667, "name": "res/guang30" },
+					{ "time": 3, "name": "res/guang01" },
+					{ "time": 3.0333, "name": "res/guang02" },
+					{ "time": 3.0667, "name": "res/guang03" },
+					{ "time": 3.1, "name": "res/guang04" },
+					{ "time": 3.1333, "name": "res/guang05" },
+					{ "time": 3.1667, "name": "res/guang06" },
+					{ "time": 3.2, "name": "res/guang07" },
+					{ "time": 3.2333, "name": "res/guang08" },
+					{ "time": 3.2667, "name": "res/guang09" },
+					{ "time": 3.3, "name": "res/guang10" },
+					{ "time": 3.3333, "name": "res/guang11" },
+					{ "time": 3.3667, "name": "res/guang12" },
+					{ "time": 3.4, "name": "res/guang13" },
+					{ "time": 3.4333, "name": "res/guang14" },
+					{ "time": 3.4667, "name": "res/guang15" },
+					{ "time": 3.5, "name": "res/guang16" },
+					{ "time": 3.5333, "name": "res/guang17" },
+					{ "time": 3.5667, "name": "res/guang18" },
+					{ "time": 3.6, "name": "res/guang19" },
+					{ "time": 3.6333, "name": "res/guang20" },
+					{ "time": 3.6667, "name": "res/guang21" },
+					{ "time": 3.7, "name": "res/guang22" },
+					{ "time": 3.7333, "name": "res/guang23" },
+					{ "time": 3.7667, "name": "res/guang24" },
+					{ "time": 3.8, "name": "res/guang25" },
+					{ "time": 3.8333, "name": "res/guang26" },
+					{ "time": 3.8667, "name": "res/guang27" },
+					{ "time": 3.9, "name": "res/guang28" },
+					{ "time": 3.9333, "name": "res/guang29" },
+					{ "time": 3.9667, "name": "res/guang30" },
+					{ "time": 4, "name": "res/guang01" }
+				]
+			},
+			"res/guang02": {
+				"attachment": [
+					{ "name": "res/guang01" },
+					{ "time": 0.0333, "name": "res/guang02" },
+					{ "time": 0.0667, "name": "res/guang03" },
+					{ "time": 0.1, "name": "res/guang04" },
+					{ "time": 0.1333, "name": "res/guang05" },
+					{ "time": 0.1667, "name": "res/guang06" },
+					{ "time": 0.2, "name": "res/guang07" },
+					{ "time": 0.2333, "name": "res/guang08" },
+					{ "time": 0.2667, "name": "res/guang09" },
+					{ "time": 0.3, "name": "res/guang10" },
+					{ "time": 0.3333, "name": "res/guang11" },
+					{ "time": 0.3667, "name": "res/guang12" },
+					{ "time": 0.4, "name": "res/guang13" },
+					{ "time": 0.4333, "name": "res/guang14" },
+					{ "time": 0.4667, "name": "res/guang15" },
+					{ "time": 0.5, "name": "res/guang16" },
+					{ "time": 0.5333, "name": "res/guang17" },
+					{ "time": 0.5667, "name": "res/guang18" },
+					{ "time": 0.6, "name": "res/guang19" },
+					{ "time": 0.6333, "name": "res/guang20" },
+					{ "time": 0.6667, "name": "res/guang21" },
+					{ "time": 0.7, "name": "res/guang22" },
+					{ "time": 0.7333, "name": "res/guang23" },
+					{ "time": 0.7667, "name": "res/guang24" },
+					{ "time": 0.8, "name": "res/guang25" },
+					{ "time": 0.8333, "name": "res/guang26" },
+					{ "time": 0.8667, "name": "res/guang27" },
+					{ "time": 0.9, "name": "res/guang28" },
+					{ "time": 0.9333, "name": "res/guang29" },
+					{ "time": 0.9667, "name": "res/guang30" },
+					{ "time": 1, "name": "res/guang01" },
+					{ "time": 1.0333, "name": "res/guang02" },
+					{ "time": 1.0667, "name": "res/guang03" },
+					{ "time": 1.1, "name": "res/guang04" },
+					{ "time": 1.1333, "name": "res/guang05" },
+					{ "time": 1.1667, "name": "res/guang06" },
+					{ "time": 1.2, "name": "res/guang07" },
+					{ "time": 1.2333, "name": "res/guang08" },
+					{ "time": 1.2667, "name": "res/guang09" },
+					{ "time": 1.3, "name": "res/guang10" },
+					{ "time": 1.3333, "name": "res/guang11" },
+					{ "time": 1.3667, "name": "res/guang12" },
+					{ "time": 1.4, "name": "res/guang13" },
+					{ "time": 1.4333, "name": "res/guang14" },
+					{ "time": 1.4667, "name": "res/guang15" },
+					{ "time": 1.5, "name": "res/guang16" },
+					{ "time": 1.5333, "name": "res/guang17" },
+					{ "time": 1.5667, "name": "res/guang18" },
+					{ "time": 1.6, "name": "res/guang19" },
+					{ "time": 1.6333, "name": "res/guang20" },
+					{ "time": 1.6667, "name": "res/guang21" },
+					{ "time": 1.7, "name": "res/guang22" },
+					{ "time": 1.7333, "name": "res/guang23" },
+					{ "time": 1.7667, "name": "res/guang24" },
+					{ "time": 1.8, "name": "res/guang25" },
+					{ "time": 1.8333, "name": "res/guang26" },
+					{ "time": 1.8667, "name": "res/guang27" },
+					{ "time": 1.9, "name": "res/guang28" },
+					{ "time": 1.9333, "name": "res/guang29" },
+					{ "time": 1.9667, "name": "res/guang30" },
+					{ "time": 2, "name": "res/guang01" },
+					{ "time": 2.0333, "name": "res/guang02" },
+					{ "time": 2.0667, "name": "res/guang03" },
+					{ "time": 2.1, "name": "res/guang04" },
+					{ "time": 2.1333, "name": "res/guang05" },
+					{ "time": 2.1667, "name": "res/guang06" },
+					{ "time": 2.2, "name": "res/guang07" },
+					{ "time": 2.2333, "name": "res/guang08" },
+					{ "time": 2.2667, "name": "res/guang09" },
+					{ "time": 2.3, "name": "res/guang10" },
+					{ "time": 2.3333, "name": "res/guang11" },
+					{ "time": 2.3667, "name": "res/guang12" },
+					{ "time": 2.4, "name": "res/guang13" },
+					{ "time": 2.4333, "name": "res/guang14" },
+					{ "time": 2.4667, "name": "res/guang15" },
+					{ "time": 2.5, "name": "res/guang16" },
+					{ "time": 2.5333, "name": "res/guang17" },
+					{ "time": 2.5667, "name": "res/guang18" },
+					{ "time": 2.6, "name": "res/guang19" },
+					{ "time": 2.6333, "name": "res/guang20" },
+					{ "time": 2.6667, "name": "res/guang21" },
+					{ "time": 2.7, "name": "res/guang22" },
+					{ "time": 2.7333, "name": "res/guang23" },
+					{ "time": 2.7667, "name": "res/guang24" },
+					{ "time": 2.8, "name": "res/guang25" },
+					{ "time": 2.8333, "name": "res/guang26" },
+					{ "time": 2.8667, "name": "res/guang27" },
+					{ "time": 2.9, "name": "res/guang28" },
+					{ "time": 2.9333, "name": "res/guang29" },
+					{ "time": 2.9667, "name": "res/guang30" },
+					{ "time": 3, "name": "res/guang01" },
+					{ "time": 3.0333, "name": "res/guang02" },
+					{ "time": 3.0667, "name": "res/guang03" },
+					{ "time": 3.1, "name": "res/guang04" },
+					{ "time": 3.1333, "name": "res/guang05" },
+					{ "time": 3.1667, "name": "res/guang06" },
+					{ "time": 3.2, "name": "res/guang07" },
+					{ "time": 3.2333, "name": "res/guang08" },
+					{ "time": 3.2667, "name": "res/guang09" },
+					{ "time": 3.3, "name": "res/guang10" },
+					{ "time": 3.3333, "name": "res/guang11" },
+					{ "time": 3.3667, "name": "res/guang12" },
+					{ "time": 3.4, "name": "res/guang13" },
+					{ "time": 3.4333, "name": "res/guang14" },
+					{ "time": 3.4667, "name": "res/guang15" },
+					{ "time": 3.5, "name": "res/guang16" },
+					{ "time": 3.5333, "name": "res/guang17" },
+					{ "time": 3.5667, "name": "res/guang18" },
+					{ "time": 3.6, "name": "res/guang19" },
+					{ "time": 3.6333, "name": "res/guang20" },
+					{ "time": 3.6667, "name": "res/guang21" },
+					{ "time": 3.7, "name": "res/guang22" },
+					{ "time": 3.7333, "name": "res/guang23" },
+					{ "time": 3.7667, "name": "res/guang24" },
+					{ "time": 3.8, "name": "res/guang25" },
+					{ "time": 3.8333, "name": "res/guang26" },
+					{ "time": 3.8667, "name": "res/guang27" },
+					{ "time": 3.9, "name": "res/guang28" },
+					{ "time": 3.9333, "name": "res/guang29" },
+					{ "time": 3.9667, "name": "res/guang30" },
+					{ "time": 4, "name": "res/guang01" }
+				]
+			},
+			"res/qiu1": {
+				"attachment": [
+					{ "name": "res/qiu1" },
+					{ "time": 4, "name": "res/qiu1" }
+				]
+			},
+			"res/qiumei1": {
+				"attachment": [
+					{ "name": "res/qiumei" },
+					{ "time": 4, "name": "res/qiumei" }
+				]
+			},
+			"res/qiumei2": {
+				"attachment": [
+					{ "name": "res/qiumei" },
+					{ "time": 4, "name": "res/qiumei" }
+				]
+			},
+			"res/qiuyan1": {
+				"attachment": [
+					{ "name": "res/qiuyan" },
+					{ "time": 4, "name": "res/qiuyan" }
+				]
+			},
+			"res/qiuyan2": {
+				"attachment": [
+					{ "name": "res/qiuyan" },
+					{ "time": 4, "name": "res/qiuyan" }
+				]
+			},
+			"res/qiuzui": {
+				"attachment": [
+					{ "name": "res/qiuzui" },
+					{ "time": 4, "name": "res/qiuzui" }
+				]
+			}
+		},
+		"bones": {
+			"qiuzui2": {
+				"translate": [
+					{ "curve": "stepped" },
+					{ "time": 4 }
+				],
+				"scale": [
+					{ "y": 5, "curve": "stepped" },
+					{ "time": 4, "y": 5 }
+				]
+			},
+			"qiumei21": {
+				"translate": [
+					{ "y": 4.35, "curve": "stepped" },
+					{ "time": 4, "y": 4.35 }
+				]
+			},
+			"qiumei2": {
+				"rotate": [
+					{ "value": -15, "curve": "stepped" },
+					{ "time": 4, "value": -15 }
+				]
+			},
+			"qiumei11": {
+				"translate": [
+					{ "y": 4.35, "curve": "stepped" },
+					{ "time": 4, "y": 4.35 }
+				]
+			},
+			"qiumei1": {
+				"rotate": [
+					{ "value": 15, "curve": "stepped" },
+					{ "time": 4, "value": 15 }
+				]
+			},
+			"wuguan": {
+				"scale": [
+					{ "y": 0.713, "curve": "stepped" },
+					{ "time": 4, "y": 0.713 }
+				]
+			},
+			"qiuyan1": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.8333 },
+					{ "time": 2, "y": 0.13 },
+					{ "time": 2.1667, "curve": "stepped" },
+					{ "time": 4 }
+				]
+			},
+			"qiuyan2": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.8333 },
+					{ "time": 2, "y": 0.13 },
+					{ "time": 2.1667, "curve": "stepped" },
+					{ "time": 4 }
+				]
+			},
+			"qiu": {
+				"translate": [
+					{},
+					{ "time": 1, "y": -3.26 },
+					{ "time": 2 },
+					{ "time": 3, "y": -3.26 },
+					{ "time": 4 }
+				]
+			},
+			"qiuzui1": {
+				"scale": [
+					{ "x": 0.702, "curve": "stepped" },
+					{ "time": 4, "x": 0.702 }
+				]
+			},
+			"qiuzui": {
+				"scale": [
+					{ "x": 0.386, "y": 0.184, "curve": "stepped" },
+					{ "time": 4, "x": 0.386, "y": 0.184 }
+				]
+			}
+		}
+	},
+        "run1": {
+            "slots": {
+                "res/guang01": {
+                    "attachment": [
+                        {
+                            "name": "res/guang01"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "res/guang02"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "res/guang03"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "res/guang04"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "res/guang05"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "res/guang06"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "res/guang07"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "res/guang08"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "res/guang09"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "res/guang10"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "res/guang11"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "res/guang12"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "res/guang13"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "res/guang14"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "res/guang15"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "res/guang16"
+                        },
+                        {
+                            "time": 0.5333,
+                            "name": "res/guang17"
+                        },
+                        {
+                            "time": 0.5667,
+                            "name": "res/guang18"
+                        },
+                        {
+                            "time": 0.6,
+                            "name": "res/guang19"
+                        },
+                        {
+                            "time": 0.6333,
+                            "name": "res/guang20"
+                        },
+                        {
+                            "time": 0.6667,
+                            "name": "res/guang21"
+                        },
+                        {
+                            "time": 0.7,
+                            "name": "res/guang22"
+                        },
+                        {
+                            "time": 0.7333,
+                            "name": "res/guang23"
+                        },
+                        {
+                            "time": 0.7667,
+                            "name": "res/guang24"
+                        },
+                        {
+                            "time": 0.8,
+                            "name": "res/guang25"
+                        },
+                        {
+                            "time": 0.8333,
+                            "name": "res/guang26"
+                        },
+                        {
+                            "time": 0.8667,
+                            "name": "res/guang27"
+                        },
+                        {
+                            "time": 0.9,
+                            "name": "res/guang28"
+                        },
+                        {
+                            "time": 0.9333,
+                            "name": "res/guang29"
+                        },
+                        {
+                            "time": 0.9667,
+                            "name": "res/guang30"
+                        },
+                        {
+                            "time": 1,
+                            "name": "res/guang01"
+                        },
+                        {
+                            "time": 1.0333,
+                            "name": "res/guang02"
+                        },
+                        {
+                            "time": 1.0667,
+                            "name": "res/guang03"
+                        },
+                        {
+                            "time": 1.1,
+                            "name": "res/guang04"
+                        },
+                        {
+                            "time": 1.1333,
+                            "name": "res/guang05"
+                        },
+                        {
+                            "time": 1.1667,
+                            "name": "res/guang06"
+                        },
+                        {
+                            "time": 1.2,
+                            "name": "res/guang07"
+                        },
+                        {
+                            "time": 1.2333,
+                            "name": "res/guang08"
+                        },
+                        {
+                            "time": 1.2667,
+                            "name": "res/guang09"
+                        },
+                        {
+                            "time": 1.3,
+                            "name": "res/guang10"
+                        },
+                        {
+                            "time": 1.3333,
+                            "name": "res/guang11"
+                        },
+                        {
+                            "time": 1.3667,
+                            "name": "res/guang12"
+                        },
+                        {
+                            "time": 1.4,
+                            "name": "res/guang13"
+                        },
+                        {
+                            "time": 1.4333,
+                            "name": "res/guang14"
+                        },
+                        {
+                            "time": 1.4667,
+                            "name": "res/guang15"
+                        },
+                        {
+                            "time": 1.5,
+                            "name": "res/guang16"
+                        },
+                        {
+                            "time": 1.5333,
+                            "name": "res/guang17"
+                        },
+                        {
+                            "time": 1.5667,
+                            "name": "res/guang18"
+                        },
+                        {
+                            "time": 1.6,
+                            "name": "res/guang19"
+                        },
+                        {
+                            "time": 1.6333,
+                            "name": "res/guang20"
+                        },
+                        {
+                            "time": 1.6667,
+                            "name": "res/guang21"
+                        },
+                        {
+                            "time": 1.7,
+                            "name": "res/guang22"
+                        },
+                        {
+                            "time": 1.7333,
+                            "name": "res/guang23"
+                        },
+                        {
+                            "time": 1.7667,
+                            "name": "res/guang24"
+                        },
+                        {
+                            "time": 1.8,
+                            "name": "res/guang25"
+                        },
+                        {
+                            "time": 1.8333,
+                            "name": "res/guang26"
+                        },
+                        {
+                            "time": 1.8667,
+                            "name": "res/guang27"
+                        },
+                        {
+                            "time": 1.9,
+                            "name": "res/guang28"
+                        },
+                        {
+                            "time": 1.9333,
+                            "name": "res/guang29"
+                        },
+                        {
+                            "time": 1.9667,
+                            "name": "res/guang30"
+                        },
+                        {
+                            "time": 2,
+                            "name": "res/guang01"
+                        },
+                        {
+                            "time": 2.0333,
+                            "name": "res/guang02"
+                        },
+                        {
+                            "time": 2.0667,
+                            "name": "res/guang03"
+                        },
+                        {
+                            "time": 2.1,
+                            "name": "res/guang04"
+                        },
+                        {
+                            "time": 2.1333,
+                            "name": "res/guang05"
+                        },
+                        {
+                            "time": 2.1667,
+                            "name": "res/guang06"
+                        },
+                        {
+                            "time": 2.2,
+                            "name": "res/guang07"
+                        },
+                        {
+                            "time": 2.2333,
+                            "name": "res/guang08"
+                        },
+                        {
+                            "time": 2.2667,
+                            "name": "res/guang09"
+                        },
+                        {
+                            "time": 2.3,
+                            "name": "res/guang10"
+                        },
+                        {
+                            "time": 2.3333,
+                            "name": "res/guang11"
+                        },
+                        {
+                            "time": 2.3667,
+                            "name": "res/guang12"
+                        },
+                        {
+                            "time": 2.4,
+                            "name": "res/guang13"
+                        },
+                        {
+                            "time": 2.4333,
+                            "name": "res/guang14"
+                        },
+                        {
+                            "time": 2.4667,
+                            "name": "res/guang15"
+                        },
+                        {
+                            "time": 2.5,
+                            "name": "res/guang16"
+                        },
+                        {
+                            "time": 2.5333,
+                            "name": "res/guang17"
+                        },
+                        {
+                            "time": 2.5667,
+                            "name": "res/guang18"
+                        },
+                        {
+                            "time": 2.6,
+                            "name": "res/guang19"
+                        },
+                        {
+                            "time": 2.6333,
+                            "name": "res/guang20"
+                        },
+                        {
+                            "time": 2.6667,
+                            "name": "res/guang21"
+                        },
+                        {
+                            "time": 2.7,
+                            "name": "res/guang22"
+                        },
+                        {
+                            "time": 2.7333,
+                            "name": "res/guang23"
+                        },
+                        {
+                            "time": 2.7667,
+                            "name": "res/guang24"
+                        },
+                        {
+                            "time": 2.8,
+                            "name": "res/guang25"
+                        },
+                        {
+                            "time": 2.8333,
+                            "name": "res/guang26"
+                        },
+                        {
+                            "time": 2.8667,
+                            "name": "res/guang27"
+                        },
+                        {
+                            "time": 2.9,
+                            "name": "res/guang28"
+                        },
+                        {
+                            "time": 2.9333,
+                            "name": "res/guang29"
+                        },
+                        {
+                            "time": 2.9667,
+                            "name": "res/guang30"
+                        },
+                        {
+                            "time": 3,
+                            "name": "res/guang01"
+                        },
+                        {
+                            "time": 3.0333,
+                            "name": "res/guang02"
+                        },
+                        {
+                            "time": 3.0667,
+                            "name": "res/guang03"
+                        },
+                        {
+                            "time": 3.1,
+                            "name": "res/guang04"
+                        },
+                        {
+                            "time": 3.1333,
+                            "name": "res/guang05"
+                        },
+                        {
+                            "time": 3.1667,
+                            "name": "res/guang06"
+                        },
+                        {
+                            "time": 3.2,
+                            "name": "res/guang07"
+                        },
+                        {
+                            "time": 3.2333,
+                            "name": "res/guang08"
+                        },
+                        {
+                            "time": 3.2667,
+                            "name": "res/guang09"
+                        },
+                        {
+                            "time": 3.3,
+                            "name": "res/guang10"
+                        },
+                        {
+                            "time": 3.3333,
+                            "name": "res/guang11"
+                        },
+                        {
+                            "time": 3.3667,
+                            "name": "res/guang12"
+                        },
+                        {
+                            "time": 3.4,
+                            "name": "res/guang13"
+                        },
+                        {
+                            "time": 3.4333,
+                            "name": "res/guang14"
+                        },
+                        {
+                            "time": 3.4667,
+                            "name": "res/guang15"
+                        },
+                        {
+                            "time": 3.5,
+                            "name": "res/guang16"
+                        },
+                        {
+                            "time": 3.5333,
+                            "name": "res/guang17"
+                        },
+                        {
+                            "time": 3.5667,
+                            "name": "res/guang18"
+                        },
+                        {
+                            "time": 3.6,
+                            "name": "res/guang19"
+                        },
+                        {
+                            "time": 3.6333,
+                            "name": "res/guang20"
+                        },
+                        {
+                            "time": 3.6667,
+                            "name": "res/guang21"
+                        },
+                        {
+                            "time": 3.7,
+                            "name": "res/guang22"
+                        },
+                        {
+                            "time": 3.7333,
+                            "name": "res/guang23"
+                        },
+                        {
+                            "time": 3.7667,
+                            "name": "res/guang24"
+                        },
+                        {
+                            "time": 3.8,
+                            "name": "res/guang25"
+                        },
+                        {
+                            "time": 3.8333,
+                            "name": "res/guang26"
+                        },
+                        {
+                            "time": 3.8667,
+                            "name": "res/guang27"
+                        },
+                        {
+                            "time": 3.9,
+                            "name": "res/guang28"
+                        },
+                        {
+                            "time": 3.9333,
+                            "name": "res/guang29"
+                        },
+                        {
+                            "time": 3.9667,
+                            "name": "res/guang30"
+                        },
+                        {
+                            "time": 4,
+                            "name": "res/guang01"
+                        }
+                    ]
+                },
+                "res/guang02": {
+                    "attachment": [
+                        {
+                            "name": "res/guang01"
+                        },
+                        {
+                            "time": 0.0333,
+                            "name": "res/guang02"
+                        },
+                        {
+                            "time": 0.0667,
+                            "name": "res/guang03"
+                        },
+                        {
+                            "time": 0.1,
+                            "name": "res/guang04"
+                        },
+                        {
+                            "time": 0.1333,
+                            "name": "res/guang05"
+                        },
+                        {
+                            "time": 0.1667,
+                            "name": "res/guang06"
+                        },
+                        {
+                            "time": 0.2,
+                            "name": "res/guang07"
+                        },
+                        {
+                            "time": 0.2333,
+                            "name": "res/guang08"
+                        },
+                        {
+                            "time": 0.2667,
+                            "name": "res/guang09"
+                        },
+                        {
+                            "time": 0.3,
+                            "name": "res/guang10"
+                        },
+                        {
+                            "time": 0.3333,
+                            "name": "res/guang11"
+                        },
+                        {
+                            "time": 0.3667,
+                            "name": "res/guang12"
+                        },
+                        {
+                            "time": 0.4,
+                            "name": "res/guang13"
+                        },
+                        {
+                            "time": 0.4333,
+                            "name": "res/guang14"
+                        },
+                        {
+                            "time": 0.4667,
+                            "name": "res/guang15"
+                        },
+                        {
+                            "time": 0.5,
+                            "name": "res/guang16"
+                        },
+                        {
+                            "time": 0.5333,
+                            "name": "res/guang17"
+                        },
+                        {
+                            "time": 0.5667,
+                            "name": "res/guang18"
+                        },
+                        {
+                            "time": 0.6,
+                            "name": "res/guang19"
+                        },
+                        {
+                            "time": 0.6333,
+                            "name": "res/guang20"
+                        },
+                        {
+                            "time": 0.6667,
+                            "name": "res/guang21"
+                        },
+                        {
+                            "time": 0.7,
+                            "name": "res/guang22"
+                        },
+                        {
+                            "time": 0.7333,
+                            "name": "res/guang23"
+                        },
+                        {
+                            "time": 0.7667,
+                            "name": "res/guang24"
+                        },
+                        {
+                            "time": 0.8,
+                            "name": "res/guang25"
+                        },
+                        {
+                            "time": 0.8333,
+                            "name": "res/guang26"
+                        },
+                        {
+                            "time": 0.8667,
+                            "name": "res/guang27"
+                        },
+                        {
+                            "time": 0.9,
+                            "name": "res/guang28"
+                        },
+                        {
+                            "time": 0.9333,
+                            "name": "res/guang29"
+                        },
+                        {
+                            "time": 0.9667,
+                            "name": "res/guang30"
+                        },
+                        {
+                            "time": 1,
+                            "name": "res/guang01"
+                        },
+                        {
+                            "time": 1.0333,
+                            "name": "res/guang02"
+                        },
+                        {
+                            "time": 1.0667,
+                            "name": "res/guang03"
+                        },
+                        {
+                            "time": 1.1,
+                            "name": "res/guang04"
+                        },
+                        {
+                            "time": 1.1333,
+                            "name": "res/guang05"
+                        },
+                        {
+                            "time": 1.1667,
+                            "name": "res/guang06"
+                        },
+                        {
+                            "time": 1.2,
+                            "name": "res/guang07"
+                        },
+                        {
+                            "time": 1.2333,
+                            "name": "res/guang08"
+                        },
+                        {
+                            "time": 1.2667,
+                            "name": "res/guang09"
+                        },
+                        {
+                            "time": 1.3,
+                            "name": "res/guang10"
+                        },
+                        {
+                            "time": 1.3333,
+                            "name": "res/guang11"
+                        },
+                        {
+                            "time": 1.3667,
+                            "name": "res/guang12"
+                        },
+                        {
+                            "time": 1.4,
+                            "name": "res/guang13"
+                        },
+                        {
+                            "time": 1.4333,
+                            "name": "res/guang14"
+                        },
+                        {
+                            "time": 1.4667,
+                            "name": "res/guang15"
+                        },
+                        {
+                            "time": 1.5,
+                            "name": "res/guang16"
+                        },
+                        {
+                            "time": 1.5333,
+                            "name": "res/guang17"
+                        },
+                        {
+                            "time": 1.5667,
+                            "name": "res/guang18"
+                        },
+                        {
+                            "time": 1.6,
+                            "name": "res/guang19"
+                        },
+                        {
+                            "time": 1.6333,
+                            "name": "res/guang20"
+                        },
+                        {
+                            "time": 1.6667,
+                            "name": "res/guang21"
+                        },
+                        {
+                            "time": 1.7,
+                            "name": "res/guang22"
+                        },
+                        {
+                            "time": 1.7333,
+                            "name": "res/guang23"
+                        },
+                        {
+                            "time": 1.7667,
+                            "name": "res/guang24"
+                        },
+                        {
+                            "time": 1.8,
+                            "name": "res/guang25"
+                        },
+                        {
+                            "time": 1.8333,
+                            "name": "res/guang26"
+                        },
+                        {
+                            "time": 1.8667,
+                            "name": "res/guang27"
+                        },
+                        {
+                            "time": 1.9,
+                            "name": "res/guang28"
+                        },
+                        {
+                            "time": 1.9333,
+                            "name": "res/guang29"
+                        },
+                        {
+                            "time": 1.9667,
+                            "name": "res/guang30"
+                        },
+                        {
+                            "time": 2,
+                            "name": "res/guang01"
+                        },
+                        {
+                            "time": 2.0333,
+                            "name": "res/guang02"
+                        },
+                        {
+                            "time": 2.0667,
+                            "name": "res/guang03"
+                        },
+                        {
+                            "time": 2.1,
+                            "name": "res/guang04"
+                        },
+                        {
+                            "time": 2.1333,
+                            "name": "res/guang05"
+                        },
+                        {
+                            "time": 2.1667,
+                            "name": "res/guang06"
+                        },
+                        {
+                            "time": 2.2,
+                            "name": "res/guang07"
+                        },
+                        {
+                            "time": 2.2333,
+                            "name": "res/guang08"
+                        },
+                        {
+                            "time": 2.2667,
+                            "name": "res/guang09"
+                        },
+                        {
+                            "time": 2.3,
+                            "name": "res/guang10"
+                        },
+                        {
+                            "time": 2.3333,
+                            "name": "res/guang11"
+                        },
+                        {
+                            "time": 2.3667,
+                            "name": "res/guang12"
+                        },
+                        {
+                            "time": 2.4,
+                            "name": "res/guang13"
+                        },
+                        {
+                            "time": 2.4333,
+                            "name": "res/guang14"
+                        },
+                        {
+                            "time": 2.4667,
+                            "name": "res/guang15"
+                        },
+                        {
+                            "time": 2.5,
+                            "name": "res/guang16"
+                        },
+                        {
+                            "time": 2.5333,
+                            "name": "res/guang17"
+                        },
+                        {
+                            "time": 2.5667,
+                            "name": "res/guang18"
+                        },
+                        {
+                            "time": 2.6,
+                            "name": "res/guang19"
+                        },
+                        {
+                            "time": 2.6333,
+                            "name": "res/guang20"
+                        },
+                        {
+                            "time": 2.6667,
+                            "name": "res/guang21"
+                        },
+                        {
+                            "time": 2.7,
+                            "name": "res/guang22"
+                        },
+                        {
+                            "time": 2.7333,
+                            "name": "res/guang23"
+                        },
+                        {
+                            "time": 2.7667,
+                            "name": "res/guang24"
+                        },
+                        {
+                            "time": 2.8,
+                            "name": "res/guang25"
+                        },
+                        {
+                            "time": 2.8333,
+                            "name": "res/guang26"
+                        },
+                        {
+                            "time": 2.8667,
+                            "name": "res/guang27"
+                        },
+                        {
+                            "time": 2.9,
+                            "name": "res/guang28"
+                        },
+                        {
+                            "time": 2.9333,
+                            "name": "res/guang29"
+                        },
+                        {
+                            "time": 2.9667,
+                            "name": "res/guang30"
+                        },
+                        {
+                            "time": 3,
+                            "name": "res/guang01"
+                        },
+                        {
+                            "time": 3.0333,
+                            "name": "res/guang02"
+                        },
+                        {
+                            "time": 3.0667,
+                            "name": "res/guang03"
+                        },
+                        {
+                            "time": 3.1,
+                            "name": "res/guang04"
+                        },
+                        {
+                            "time": 3.1333,
+                            "name": "res/guang05"
+                        },
+                        {
+                            "time": 3.1667,
+                            "name": "res/guang06"
+                        },
+                        {
+                            "time": 3.2,
+                            "name": "res/guang07"
+                        },
+                        {
+                            "time": 3.2333,
+                            "name": "res/guang08"
+                        },
+                        {
+                            "time": 3.2667,
+                            "name": "res/guang09"
+                        },
+                        {
+                            "time": 3.3,
+                            "name": "res/guang10"
+                        },
+                        {
+                            "time": 3.3333,
+                            "name": "res/guang11"
+                        },
+                        {
+                            "time": 3.3667,
+                            "name": "res/guang12"
+                        },
+                        {
+                            "time": 3.4,
+                            "name": "res/guang13"
+                        },
+                        {
+                            "time": 3.4333,
+                            "name": "res/guang14"
+                        },
+                        {
+                            "time": 3.4667,
+                            "name": "res/guang15"
+                        },
+                        {
+                            "time": 3.5,
+                            "name": "res/guang16"
+                        },
+                        {
+                            "time": 3.5333,
+                            "name": "res/guang17"
+                        },
+                        {
+                            "time": 3.5667,
+                            "name": "res/guang18"
+                        },
+                        {
+                            "time": 3.6,
+                            "name": "res/guang19"
+                        },
+                        {
+                            "time": 3.6333,
+                            "name": "res/guang20"
+                        },
+                        {
+                            "time": 3.6667,
+                            "name": "res/guang21"
+                        },
+                        {
+                            "time": 3.7,
+                            "name": "res/guang22"
+                        },
+                        {
+                            "time": 3.7333,
+                            "name": "res/guang23"
+                        },
+                        {
+                            "time": 3.7667,
+                            "name": "res/guang24"
+                        },
+                        {
+                            "time": 3.8,
+                            "name": "res/guang25"
+                        },
+                        {
+                            "time": 3.8333,
+                            "name": "res/guang26"
+                        },
+                        {
+                            "time": 3.8667,
+                            "name": "res/guang27"
+                        },
+                        {
+                            "time": 3.9,
+                            "name": "res/guang28"
+                        },
+                        {
+                            "time": 3.9333,
+                            "name": "res/guang29"
+                        },
+                        {
+                            "time": 3.9667,
+                            "name": "res/guang30"
+                        },
+                        {
+                            "time": 4,
+                            "name": "res/guang01"
+                        }
+                    ]
+                },
+                "res/qiu1": {
+                    "attachment": [
+                        {
+                            "name": "res/qiu1"
+                        },
+                        {
+                            "time": 4,
+                            "name": "res/qiu1"
+                        }
+                    ]
+                },
+                "res/qiumei1": {
+                    "attachment": [
+                        {
+                            "name": "res/qiumei"
+                        },
+                        {
+                            "time": 4,
+                            "name": "res/qiumei"
+                        }
+                    ]
+                },
+                "res/qiumei2": {
+                    "attachment": [
+                        {
+                            "name": "res/qiumei"
+                        },
+                        {
+                            "time": 4,
+                            "name": "res/qiumei"
+                        }
+                    ]
+                },
+                "res/qiuyan1": {
+                    "attachment": [
+                        {
+                            "name": "res/qiuyan"
+                        },
+                        {
+                            "time": 4,
+                            "name": "res/qiuyan"
+                        }
+                    ]
+                },
+                "res/qiuyan2": {
+                    "attachment": [
+                        {
+                            "name": "res/qiuyan"
+                        },
+                        {
+                            "time": 4,
+                            "name": "res/qiuyan"
+                        }
+                    ]
+                },
+                "res/qiuzui": {
+                    "attachment": [
+                        {
+                            "name": "res/qiuzui"
+                        },
+                        {
+                            "time": 4,
+                            "name": "res/qiuzui"
+                        }
+                    ]
+                }
+            },
+            "bones": {
+                "qiuzui2": {
+                    "translate": [
+                        {
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 4
+                        }
+                    ],
+                    "scale": [
+                        {
+                            "y": 5,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 4,
+                            "y": 5
+                        }
+                    ]
+                },
+                "qiumei21": {
+                    "translate": [
+                        {
+                            "y": 4.35,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 4,
+                            "y": 4.35
+                        }
+                    ]
+                },
+                "qiumei2": {
+                    "rotate": [
+                        {
+                            "value": -15,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 4,
+                            "value": -15
+                        }
+                    ]
+                },
+                "qiumei11": {
+                    "translate": [
+                        {
+                            "y": 4.35,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 4,
+                            "y": 4.35
+                        }
+                    ]
+                },
+                "qiumei1": {
+                    "rotate": [
+                        {
+                            "value": 15,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 4,
+                            "value": 15
+                        }
+                    ]
+                },
+                "wuguan": {
+                    "scale": [
+                        {
+                            "y": 0.713,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 4,
+                            "y": 0.713
+                        }
+                    ]
+                },
+                "qiuyan1": {
+                    "scale": [
+                        {
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 1.8333
+                        },
+                        {
+                            "time": 2,
+                            "y": 0.13
+                        },
+                        {
+                            "time": 2.1667,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 4
+                        }
+                    ]
+                },
+                "qiuyan2": {
+                    "scale": [
+                        {
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 1.8333
+                        },
+                        {
+                            "time": 2,
+                            "y": 0.13
+                        },
+                        {
+                            "time": 2.1667,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 4
+                        }
+                    ]
+                },
+                "qiu": {
+                    "translate": [
+                        {
+                        },
+                        {
+                            "time": 1,
+                            "y": -3.26
+                        },
+                        {
+                            "time": 2
+                        },
+                        {
+                            "time": 3,
+                            "y": -3.26
+                        },
+                        {
+                            "time": 4
+                        }
+                    ]
+                },
+                "qiuzui1": {
+                    "scale": [
+                        {
+                            "x": 0.702,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 4,
+                            "x": 0.702
+                        }
+                    ]
+                },
+                "qiuzui": {
+                    "scale": [
+                        {
+                            "x": 0.386,
+                            "y": 0.184,
+                            "curve": "stepped"
+                        },
+                        {
+                            "time": 4,
+                            "x": 0.386,
+                            "y": 0.184
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

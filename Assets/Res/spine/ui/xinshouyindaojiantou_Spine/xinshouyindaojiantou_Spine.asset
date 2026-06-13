@@ -1,0 +1,41 @@
+{
+"skeleton": { "hash": "8xHgYSoD8n8", "spine": "4.0.64", "images": "./res/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root" }
+],
+"slots": [
+	{ "name": "jiantou", "bone": "bone" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"jiantou": {
+				"jiantou": { "width": 85, "height": 80 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"jiantou": {
+				"attachment": [
+					{ "name": "jiantou" },
+					{ "time": 0.5333, "name": "jiantou" }
+				]
+			}
+		},
+		"bones": {
+			"bone": {
+				"translate": [
+					{},
+					{ "time": 0.3667, "x": 19.29 },
+					{ "time": 0.5333 }
+				]
+			}
+		}
+	}
+}
+}

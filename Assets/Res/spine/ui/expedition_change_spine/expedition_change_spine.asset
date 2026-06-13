@@ -1,0 +1,3259 @@
+{
+"skeleton": { "hash": "9F/YbKd4sHw", "spine": "4.0.64", "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "hei01", "parent": "root", "x": -300, "y": 400, "color": "ff0000ff" },
+	{ "name": "hei02", "parent": "root", "x": -100, "y": 400, "color": "ff0000ff" },
+	{ "name": "hei03", "parent": "root", "x": 100, "y": 400, "color": "ff0000ff" },
+	{ "name": "hei04", "parent": "root", "x": 300, "y": 400, "color": "ff0000ff" },
+	{ "name": "hei05", "parent": "root", "x": -300, "y": 200, "color": "ff0000ff" },
+	{ "name": "hei06", "parent": "root", "x": -100, "y": 200, "color": "ff0000ff" },
+	{ "name": "hei07", "parent": "root", "x": 100, "y": 200, "color": "ff0000ff" },
+	{ "name": "hei08", "parent": "root", "x": 300, "y": 200, "color": "ff0000ff" },
+	{ "name": "hei09", "parent": "root", "x": -300, "color": "ff0000ff" },
+	{ "name": "hei10", "parent": "root", "x": -100, "color": "ff0000ff" },
+	{ "name": "hei11", "parent": "root", "x": 100, "color": "ff0000ff" },
+	{ "name": "hei12", "parent": "root", "x": 300, "color": "ff0000ff" },
+	{ "name": "hei13", "parent": "root", "x": -300, "y": -200, "color": "ff0000ff" },
+	{ "name": "hei14", "parent": "root", "x": -100, "y": -200, "color": "ff0000ff" },
+	{ "name": "hei15", "parent": "root", "x": 100, "y": -200, "color": "ff0000ff" },
+	{ "name": "hei16", "parent": "root", "x": 300, "y": -200, "color": "ff0000ff" },
+	{ "name": "hei17", "parent": "root", "x": -300, "y": -400, "color": "ff0000ff" },
+	{ "name": "hei18", "parent": "root", "x": -100, "y": -400, "color": "ff0000ff" },
+	{ "name": "hei19", "parent": "root", "x": 100, "y": -400, "color": "ff0000ff" },
+	{ "name": "hei20", "parent": "root", "x": 300, "y": -400, "color": "ff0000ff" },
+	{ "name": "hei21", "parent": "root", "x": -1300, "y": 600, "color": "ffffffff" },
+	{ "name": "hei22", "parent": "root", "x": -1100, "y": 600, "color": "ffffffff" },
+	{ "name": "hei23", "parent": "root", "x": -900, "y": 600, "color": "ffffffff" },
+	{ "name": "hei24", "parent": "root", "x": -700, "y": 600, "color": "ffffffff" },
+	{ "name": "hei25", "parent": "root", "x": -500, "y": 600, "color": "ffffffff" },
+	{ "name": "hei26", "parent": "root", "x": -300, "y": 600, "color": "ffffffff" },
+	{ "name": "hei27", "parent": "root", "x": -100, "y": 600, "color": "ffffffff" },
+	{ "name": "hei28", "parent": "root", "x": 100, "y": 600, "color": "ffffffff" },
+	{ "name": "hei29", "parent": "root", "x": 300, "y": 600, "color": "ffffffff" },
+	{ "name": "hei30", "parent": "root", "x": 500, "y": 600, "color": "ffffffff" },
+	{ "name": "hei31", "parent": "root", "x": 700, "y": 600, "color": "ffffffff" },
+	{ "name": "hei32", "parent": "root", "x": 900, "y": 600, "color": "ffffffff" },
+	{ "name": "hei33", "parent": "root", "x": 1100, "y": 600, "color": "ffffffff" },
+	{ "name": "hei34", "parent": "root", "x": 1300, "y": 600, "color": "ffffffff" },
+	{ "name": "hei35", "parent": "root", "x": -1300, "y": 400, "color": "ffffffff" },
+	{ "name": "hei36", "parent": "root", "x": -1100, "y": 400, "color": "ffffffff" },
+	{ "name": "hei37", "parent": "root", "x": -900, "y": 400, "color": "ffffffff" },
+	{ "name": "hei38", "parent": "root", "x": -700, "y": 400, "color": "ffffffff" },
+	{ "name": "hei39", "parent": "root", "x": -500, "y": 400, "color": "ffffffff" },
+	{ "name": "hei40", "parent": "root", "x": 500, "y": 400, "color": "ffffffff" },
+	{ "name": "hei41", "parent": "root", "x": 700, "y": 400, "color": "ffffffff" },
+	{ "name": "hei42", "parent": "root", "x": 900, "y": 400, "color": "ffffffff" },
+	{ "name": "hei43", "parent": "root", "x": 1100, "y": 400, "color": "ffffffff" },
+	{ "name": "hei44", "parent": "root", "x": 1300, "y": 400, "color": "ffffffff" },
+	{ "name": "hei45", "parent": "root", "x": -1300, "y": 200, "color": "ffffffff" },
+	{ "name": "hei46", "parent": "root", "x": -1100, "y": 200, "color": "ffffffff" },
+	{ "name": "hei47", "parent": "root", "x": -900, "y": 200, "color": "ffffffff" },
+	{ "name": "hei48", "parent": "root", "x": -700, "y": 200, "color": "ffffffff" },
+	{ "name": "hei49", "parent": "root", "x": -500, "y": 200, "color": "ffffffff" },
+	{ "name": "hei50", "parent": "root", "x": 500, "y": 200, "color": "ffffffff" },
+	{ "name": "hei51", "parent": "root", "x": 700, "y": 200, "color": "ffffffff" },
+	{ "name": "hei52", "parent": "root", "x": 900, "y": 200, "color": "ffffffff" },
+	{ "name": "hei53", "parent": "root", "x": 1100, "y": 200, "color": "ffffffff" },
+	{ "name": "hei54", "parent": "root", "x": 1300, "y": 200, "color": "ffffffff" },
+	{ "name": "hei55", "parent": "root", "x": -1300, "color": "ffffffff" },
+	{ "name": "hei56", "parent": "root", "x": -1100, "color": "ffffffff" },
+	{ "name": "hei57", "parent": "root", "x": -900, "color": "ffffffff" },
+	{ "name": "hei58", "parent": "root", "x": -700, "color": "ffffffff" },
+	{ "name": "hei59", "parent": "root", "x": -500, "color": "ffffffff" },
+	{ "name": "hei60", "parent": "root", "x": 500, "color": "ffffffff" },
+	{ "name": "hei61", "parent": "root", "x": 700, "color": "ffffffff" },
+	{ "name": "hei62", "parent": "root", "x": 900, "color": "ffffffff" },
+	{ "name": "hei63", "parent": "root", "x": 1100, "color": "ffffffff" },
+	{ "name": "hei64", "parent": "root", "x": 1300, "color": "ffffffff" },
+	{ "name": "hei65", "parent": "root", "x": -1300, "y": -200, "color": "ffffffff" },
+	{ "name": "hei66", "parent": "root", "x": -1100, "y": -200, "color": "ffffffff" },
+	{ "name": "hei67", "parent": "root", "x": -900, "y": -200, "color": "ffffffff" },
+	{ "name": "hei68", "parent": "root", "x": -700, "y": -200, "color": "ffffffff" },
+	{ "name": "hei69", "parent": "root", "x": -500, "y": -200, "color": "ffffffff" },
+	{ "name": "hei70", "parent": "root", "x": 500, "y": -200, "color": "ffffffff" },
+	{ "name": "hei71", "parent": "root", "x": 700, "y": -200, "color": "ffffffff" },
+	{ "name": "hei72", "parent": "root", "x": 900, "y": -200, "color": "ffffffff" },
+	{ "name": "hei73", "parent": "root", "x": 1100, "y": -200, "color": "ffffffff" },
+	{ "name": "hei74", "parent": "root", "x": 1300, "y": -200, "color": "ffffffff" },
+	{ "name": "hei75", "parent": "root", "x": -1300, "y": -400, "color": "ffffffff" },
+	{ "name": "hei76", "parent": "root", "x": -1100, "y": -400, "color": "ffffffff" },
+	{ "name": "hei77", "parent": "root", "x": -900, "y": -400, "color": "ffffffff" },
+	{ "name": "hei78", "parent": "root", "x": -700, "y": -400, "color": "ffffffff" },
+	{ "name": "hei79", "parent": "root", "x": -500, "y": -400, "color": "ffffffff" },
+	{ "name": "hei80", "parent": "root", "x": 500, "y": -400, "color": "ffffffff" },
+	{ "name": "hei81", "parent": "root", "x": 700, "y": -400, "color": "ffffffff" },
+	{ "name": "hei82", "parent": "root", "x": 900, "y": -400, "color": "ffffffff" },
+	{ "name": "hei83", "parent": "root", "x": 1100, "y": -400, "color": "ffffffff" },
+	{ "name": "hei84", "parent": "root", "x": 1300, "y": -400, "color": "ffffffff" },
+	{ "name": "hei85", "parent": "root", "x": -1300, "y": -600, "color": "ffffffff" },
+	{ "name": "hei86", "parent": "root", "x": -1100, "y": -600, "color": "ffffffff" },
+	{ "name": "hei87", "parent": "root", "x": -900, "y": -600, "color": "ffffffff" },
+	{ "name": "hei88", "parent": "root", "x": -700, "y": -600, "color": "ffffffff" },
+	{ "name": "hei89", "parent": "root", "x": -500, "y": -600, "color": "ffffffff" },
+	{ "name": "hei90", "parent": "root", "x": -300, "y": -600, "color": "ffffffff" },
+	{ "name": "hei91", "parent": "root", "x": -100, "y": -600, "color": "ffffffff" },
+	{ "name": "hei92", "parent": "root", "x": 100, "y": -600, "color": "ffffffff" },
+	{ "name": "hei93", "parent": "root", "x": 300, "y": -600, "color": "ffffffff" },
+	{ "name": "hei94", "parent": "root", "x": 500, "y": -600, "color": "ffffffff" },
+	{ "name": "hei95", "parent": "root", "x": 700, "y": -600, "color": "ffffffff" },
+	{ "name": "hei96", "parent": "root", "x": 900, "y": -600, "color": "ffffffff" },
+	{ "name": "hei97", "parent": "root", "x": 1100, "y": -600, "color": "ffffffff" },
+	{ "name": "hei98", "parent": "root", "x": 1300, "y": -600, "color": "ffffffff" }
+],
+"slots": [
+	{ "name": "res/hei21", "bone": "hei21" },
+	{ "name": "res/hei22", "bone": "hei22" },
+	{ "name": "res/hei23", "bone": "hei23" },
+	{ "name": "res/hei24", "bone": "hei24" },
+	{ "name": "res/hei25", "bone": "hei25" },
+	{ "name": "res/hei26", "bone": "hei26" },
+	{ "name": "res/hei27", "bone": "hei27" },
+	{ "name": "res/hei28", "bone": "hei28" },
+	{ "name": "res/hei29", "bone": "hei29" },
+	{ "name": "res/hei30", "bone": "hei30" },
+	{ "name": "res/hei31", "bone": "hei31" },
+	{ "name": "res/hei32", "bone": "hei32" },
+	{ "name": "res/hei33", "bone": "hei33" },
+	{ "name": "res/hei34", "bone": "hei34" },
+	{ "name": "res/hei35", "bone": "hei35" },
+	{ "name": "res/hei36", "bone": "hei36" },
+	{ "name": "res/hei37", "bone": "hei37" },
+	{ "name": "res/hei38", "bone": "hei38" },
+	{ "name": "res/hei39", "bone": "hei39" },
+	{ "name": "res/hei01", "bone": "hei01" },
+	{ "name": "res/hei02", "bone": "hei02" },
+	{ "name": "res/hei03", "bone": "hei03" },
+	{ "name": "res/hei04", "bone": "hei04" },
+	{ "name": "res/hei40", "bone": "hei40" },
+	{ "name": "res/hei41", "bone": "hei41" },
+	{ "name": "res/hei42", "bone": "hei42" },
+	{ "name": "res/hei43", "bone": "hei43" },
+	{ "name": "res/hei44", "bone": "hei44" },
+	{ "name": "res/hei45", "bone": "hei45" },
+	{ "name": "res/hei46", "bone": "hei46" },
+	{ "name": "res/hei47", "bone": "hei47" },
+	{ "name": "res/hei48", "bone": "hei48" },
+	{ "name": "res/hei49", "bone": "hei49" },
+	{ "name": "res/hei05", "bone": "hei05" },
+	{ "name": "res/hei06", "bone": "hei06" },
+	{ "name": "res/hei07", "bone": "hei07" },
+	{ "name": "res/hei08", "bone": "hei08" },
+	{ "name": "res/hei50", "bone": "hei50" },
+	{ "name": "res/hei51", "bone": "hei51" },
+	{ "name": "res/hei52", "bone": "hei52" },
+	{ "name": "res/hei53", "bone": "hei53" },
+	{ "name": "res/hei54", "bone": "hei54" },
+	{ "name": "res/hei55", "bone": "hei55" },
+	{ "name": "res/hei56", "bone": "hei56" },
+	{ "name": "res/hei57", "bone": "hei57" },
+	{ "name": "res/hei58", "bone": "hei58" },
+	{ "name": "res/hei59", "bone": "hei59" },
+	{ "name": "res/hei09", "bone": "hei09" },
+	{ "name": "res/hei10", "bone": "hei10" },
+	{ "name": "res/hei11", "bone": "hei11" },
+	{ "name": "res/hei12", "bone": "hei12" },
+	{ "name": "res/hei60", "bone": "hei60" },
+	{ "name": "res/hei61", "bone": "hei61" },
+	{ "name": "res/hei62", "bone": "hei62" },
+	{ "name": "res/hei63", "bone": "hei63" },
+	{ "name": "res/hei64", "bone": "hei64" },
+	{ "name": "res/hei65", "bone": "hei65" },
+	{ "name": "res/hei66", "bone": "hei66" },
+	{ "name": "res/hei67", "bone": "hei67" },
+	{ "name": "res/hei68", "bone": "hei68" },
+	{ "name": "res/hei69", "bone": "hei69" },
+	{ "name": "res/hei13", "bone": "hei13" },
+	{ "name": "res/hei14", "bone": "hei14" },
+	{ "name": "res/hei15", "bone": "hei15" },
+	{ "name": "res/hei16", "bone": "hei16" },
+	{ "name": "res/hei70", "bone": "hei70" },
+	{ "name": "res/hei71", "bone": "hei71" },
+	{ "name": "res/hei72", "bone": "hei72" },
+	{ "name": "res/hei73", "bone": "hei73" },
+	{ "name": "res/hei74", "bone": "hei74" },
+	{ "name": "res/hei75", "bone": "hei75" },
+	{ "name": "res/hei76", "bone": "hei76" },
+	{ "name": "res/hei77", "bone": "hei77" },
+	{ "name": "res/hei78", "bone": "hei78" },
+	{ "name": "res/hei79", "bone": "hei79" },
+	{ "name": "res/hei17", "bone": "hei17" },
+	{ "name": "res/hei18", "bone": "hei18" },
+	{ "name": "res/hei19", "bone": "hei19" },
+	{ "name": "res/hei20", "bone": "hei20" },
+	{ "name": "res/hei80", "bone": "hei80" },
+	{ "name": "res/hei81", "bone": "hei81" },
+	{ "name": "res/hei82", "bone": "hei82" },
+	{ "name": "res/hei83", "bone": "hei83" },
+	{ "name": "res/hei84", "bone": "hei84" },
+	{ "name": "res/hei85", "bone": "hei85" },
+	{ "name": "res/hei86", "bone": "hei86" },
+	{ "name": "res/hei87", "bone": "hei87" },
+	{ "name": "res/hei88", "bone": "hei88" },
+	{ "name": "res/hei89", "bone": "hei89" },
+	{ "name": "res/hei90", "bone": "hei90" },
+	{ "name": "res/hei91", "bone": "hei91" },
+	{ "name": "res/hei92", "bone": "hei92" },
+	{ "name": "res/hei93", "bone": "hei93" },
+	{ "name": "res/hei94", "bone": "hei94" },
+	{ "name": "res/hei95", "bone": "hei95" },
+	{ "name": "res/hei96", "bone": "hei96" },
+	{ "name": "res/hei97", "bone": "hei97" },
+	{ "name": "res/hei98", "bone": "hei98" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"res/hei01": {
+				"res/hei01": { "width": 200, "height": 200 }
+			},
+			"res/hei02": {
+				"res/hei02": { "width": 200, "height": 200 }
+			},
+			"res/hei03": {
+				"res/hei03": { "width": 200, "height": 200 }
+			},
+			"res/hei04": {
+				"res/hei04": { "width": 200, "height": 200 }
+			},
+			"res/hei05": {
+				"res/hei05": { "width": 200, "height": 200 }
+			},
+			"res/hei06": {
+				"res/hei06": { "width": 200, "height": 200 }
+			},
+			"res/hei07": {
+				"res/hei07": { "width": 200, "height": 200 }
+			},
+			"res/hei08": {
+				"res/hei08": { "width": 200, "height": 200 }
+			},
+			"res/hei09": {
+				"res/hei09": { "width": 200, "height": 200 }
+			},
+			"res/hei10": {
+				"res/hei10": { "width": 200, "height": 200 }
+			},
+			"res/hei11": {
+				"res/hei11": { "width": 200, "height": 200 }
+			},
+			"res/hei12": {
+				"res/hei12": { "width": 200, "height": 200 }
+			},
+			"res/hei13": {
+				"res/hei13": { "width": 200, "height": 200 }
+			},
+			"res/hei14": {
+				"res/hei14": { "width": 200, "height": 200 }
+			},
+			"res/hei15": {
+				"res/hei15": { "width": 200, "height": 200 }
+			},
+			"res/hei16": {
+				"res/hei16": { "width": 200, "height": 200 }
+			},
+			"res/hei17": {
+				"res/hei17": { "width": 200, "height": 200 }
+			},
+			"res/hei18": {
+				"res/hei18": { "width": 200, "height": 200 }
+			},
+			"res/hei19": {
+				"res/hei19": { "width": 200, "height": 200 }
+			},
+			"res/hei20": {
+				"res/hei20": { "width": 200, "height": 200 }
+			},
+			"res/hei21": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei22": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei23": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei24": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei25": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei26": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei27": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei28": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei29": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei30": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei31": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei32": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei33": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei34": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei35": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei36": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei37": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei38": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei39": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei40": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei41": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei42": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei43": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei44": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei45": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei46": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei47": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei48": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei49": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei50": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei51": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei52": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei53": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei54": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei55": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei56": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei57": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei58": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei59": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei60": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei61": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei62": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei63": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei64": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei65": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei66": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei67": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei68": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei69": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei70": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei71": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei72": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei73": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei74": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei75": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei76": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei77": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei78": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei79": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei80": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei81": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei82": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei83": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei84": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei85": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei86": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei87": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei88": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei89": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei90": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei91": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei92": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei93": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei94": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei95": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei96": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei97": {
+				"res/hei21": { "width": 200, "height": 200 }
+			},
+			"res/hei98": {
+				"res/hei21": { "width": 200, "height": 200 }
+			}
+		}
+	}
+],
+"animations": {
+	"change1": {
+		"slots": {
+			"res/hei01": {
+				"attachment": [
+					{ "name": "res/hei01" },
+					{ "time": 1.8, "name": "res/hei01" }
+				]
+			},
+			"res/hei02": {
+				"attachment": [
+					{ "name": "res/hei02" },
+					{ "time": 1.8, "name": "res/hei02" }
+				]
+			},
+			"res/hei03": {
+				"attachment": [
+					{ "name": "res/hei03" },
+					{ "time": 1.8, "name": "res/hei03" }
+				]
+			},
+			"res/hei04": {
+				"attachment": [
+					{ "name": "res/hei04" },
+					{ "time": 1.8, "name": "res/hei04" }
+				]
+			},
+			"res/hei05": {
+				"attachment": [
+					{ "name": "res/hei05" },
+					{ "time": 1.8, "name": "res/hei05" }
+				]
+			},
+			"res/hei06": {
+				"attachment": [
+					{ "name": "res/hei06" },
+					{ "time": 1.8, "name": "res/hei06" }
+				]
+			},
+			"res/hei07": {
+				"attachment": [
+					{ "name": "res/hei07" },
+					{ "time": 1.8, "name": "res/hei07" }
+				]
+			},
+			"res/hei08": {
+				"attachment": [
+					{ "name": "res/hei08" },
+					{ "time": 1.8, "name": "res/hei08" }
+				]
+			},
+			"res/hei09": {
+				"attachment": [
+					{ "name": "res/hei09" },
+					{ "time": 1.8, "name": "res/hei09" }
+				]
+			},
+			"res/hei10": {
+				"attachment": [
+					{ "name": "res/hei10" },
+					{ "time": 1.8, "name": "res/hei10" }
+				]
+			},
+			"res/hei11": {
+				"attachment": [
+					{ "name": "res/hei11" },
+					{ "time": 1.8, "name": "res/hei11" }
+				]
+			},
+			"res/hei12": {
+				"attachment": [
+					{ "name": "res/hei12" },
+					{ "time": 1.8, "name": "res/hei12" }
+				]
+			},
+			"res/hei13": {
+				"attachment": [
+					{ "name": "res/hei13" },
+					{ "time": 1.8, "name": "res/hei13" }
+				]
+			},
+			"res/hei14": {
+				"attachment": [
+					{ "name": "res/hei14" },
+					{ "time": 1.8, "name": "res/hei14" }
+				]
+			},
+			"res/hei15": {
+				"attachment": [
+					{ "name": "res/hei15" },
+					{ "time": 1.8, "name": "res/hei15" }
+				]
+			},
+			"res/hei16": {
+				"attachment": [
+					{ "name": "res/hei16" },
+					{ "time": 1.8, "name": "res/hei16" }
+				]
+			},
+			"res/hei17": {
+				"attachment": [
+					{ "name": "res/hei17" },
+					{ "time": 1.8, "name": "res/hei17" }
+				]
+			},
+			"res/hei18": {
+				"attachment": [
+					{ "name": "res/hei18" },
+					{ "time": 1.8, "name": "res/hei18" }
+				]
+			},
+			"res/hei19": {
+				"attachment": [
+					{ "name": "res/hei19" },
+					{ "time": 1.8, "name": "res/hei19" }
+				]
+			},
+			"res/hei20": {
+				"attachment": [
+					{ "name": "res/hei20" },
+					{ "time": 1.8, "name": "res/hei20" }
+				]
+			},
+			"res/hei21": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei22": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei23": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei24": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei25": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei26": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei27": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei28": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei29": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei30": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei31": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei32": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei33": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei34": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei35": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei36": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei37": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei38": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei39": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei40": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei41": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei42": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei43": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei44": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei45": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei46": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei47": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei48": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei49": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei50": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei51": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei52": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei53": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei54": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei55": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei56": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei57": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei58": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei59": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei60": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei61": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei62": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei63": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei64": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei65": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei66": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei67": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei68": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei69": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei70": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei71": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei72": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei73": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei74": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei75": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei76": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei77": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei78": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei79": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei80": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei81": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei82": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei83": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei84": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei85": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei86": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei87": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei88": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei89": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei90": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei91": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei92": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei93": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei94": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei95": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei96": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei97": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei98": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			}
+		},
+		"bones": {
+			"hei01": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.4667, "y": 0 },
+					{ "time": 0.6, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei02": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.5333, "y": 0 },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei03": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.6, "y": 0 },
+					{ "time": 0.7333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei04": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0 },
+					{ "time": 0.8, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei05": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.6, "y": 0 },
+					{ "time": 0.7333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei06": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0 },
+					{ "time": 0.8, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei07": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.7333, "y": 0 },
+					{ "time": 0.8667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei08": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8, "y": 0 },
+					{ "time": 0.9333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei09": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.7333, "y": 0 },
+					{ "time": 0.8667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei10": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8, "y": 0 },
+					{ "time": 0.9333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei11": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8667, "y": 0 },
+					{ "time": 1, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei12": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.9333, "y": 0 },
+					{ "time": 1.0667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei13": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8667, "y": 0 },
+					{ "time": 1, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei14": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.9333, "y": 0 },
+					{ "time": 1.0667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei15": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1, "y": 0 },
+					{ "time": 1.1333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei16": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.0667, "y": 0 },
+					{ "time": 1.2, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei17": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1, "y": 0 },
+					{ "time": 1.1333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei18": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.0667, "y": 0 },
+					{ "time": 1.2, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei19": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.1333, "y": 0 },
+					{ "time": 1.2667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei20": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.2, "y": 0 },
+					{ "time": 1.3333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei21": {
+				"scale": [
+					{ "y": 0 },
+					{ "time": 0.1333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei22": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.0667, "y": 0 },
+					{ "time": 0.2, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei23": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.1333, "y": 0 },
+					{ "time": 0.2667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei24": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.2, "y": 0 },
+					{ "time": 0.3333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei25": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.2667, "y": 0 },
+					{ "time": 0.4, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei26": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.3333, "y": 0 },
+					{ "time": 0.4667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei27": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "y": 0 },
+					{ "time": 0.5333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei28": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.4667, "y": 0 },
+					{ "time": 0.6, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei29": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.5333, "y": 0 },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei30": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.6, "y": 0 },
+					{ "time": 0.7333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei31": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0 },
+					{ "time": 0.8, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei32": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.7333, "y": 0 },
+					{ "time": 0.8667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei33": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8, "y": 0 },
+					{ "time": 0.9333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei34": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8667, "y": 0 },
+					{ "time": 1, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei35": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.1333, "y": 0 },
+					{ "time": 0.2667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei36": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.2, "y": 0 },
+					{ "time": 0.3333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei37": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.2667, "y": 0 },
+					{ "time": 0.4, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei38": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.3333, "y": 0 },
+					{ "time": 0.4667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei39": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "y": 0 },
+					{ "time": 0.5333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei40": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.7333, "y": 0 },
+					{ "time": 0.8667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei41": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8, "y": 0 },
+					{ "time": 0.9333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei42": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8667, "y": 0 },
+					{ "time": 1, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei43": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.9333, "y": 0 },
+					{ "time": 1.0667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei44": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1, "y": 0 },
+					{ "time": 1.1333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei45": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.2667, "y": 0 },
+					{ "time": 0.4, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei46": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.3333, "y": 0 },
+					{ "time": 0.4667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei47": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "y": 0 },
+					{ "time": 0.5333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei48": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.4667, "y": 0 },
+					{ "time": 0.6, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei49": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.5333, "y": 0 },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei50": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8667, "y": 0 },
+					{ "time": 1, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei51": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.9333, "y": 0 },
+					{ "time": 1.0667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei52": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1, "y": 0 },
+					{ "time": 1.1333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei53": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.0667, "y": 0 },
+					{ "time": 1.2, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei54": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.1333, "y": 0 },
+					{ "time": 1.2667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei55": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.4, "y": 0 },
+					{ "time": 0.5333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei56": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.4667, "y": 0 },
+					{ "time": 0.6, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei57": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.5333, "y": 0 },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei58": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.6, "y": 0 },
+					{ "time": 0.7333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei59": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0 },
+					{ "time": 0.8, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei60": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1, "y": 0 },
+					{ "time": 1.1333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei61": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.0667, "y": 0 },
+					{ "time": 1.2, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei62": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.1333, "y": 0 },
+					{ "time": 1.2667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei63": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.2, "y": 0 },
+					{ "time": 1.3333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei64": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.2667, "y": 0 },
+					{ "time": 1.4, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei65": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.5333, "y": 0 },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei66": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.6, "y": 0 },
+					{ "time": 0.7333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei67": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0 },
+					{ "time": 0.8, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei68": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.7333, "y": 0 },
+					{ "time": 0.8667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei69": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8, "y": 0 },
+					{ "time": 0.9333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei70": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.1333, "y": 0 },
+					{ "time": 1.2667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei71": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.2, "y": 0 },
+					{ "time": 1.3333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei72": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.2667, "y": 0 },
+					{ "time": 1.4, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei73": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.3333, "y": 0 },
+					{ "time": 1.4667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei74": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.4, "y": 0 },
+					{ "time": 1.5333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei75": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.6667, "y": 0 },
+					{ "time": 0.8, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei76": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.7333, "y": 0 },
+					{ "time": 0.8667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei77": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8, "y": 0 },
+					{ "time": 0.9333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei78": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8667, "y": 0 },
+					{ "time": 1, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei79": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.9333, "y": 0 },
+					{ "time": 1.0667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei80": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.2667, "y": 0 },
+					{ "time": 1.4, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei81": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.3333, "y": 0 },
+					{ "time": 1.4667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei82": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.4, "y": 0 },
+					{ "time": 1.5333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei83": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.4667, "y": 0 },
+					{ "time": 1.6, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei84": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.5333, "y": 0 },
+					{ "time": 1.6667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei85": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8, "y": 0 },
+					{ "time": 0.9333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei86": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.8667, "y": 0 },
+					{ "time": 1, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei87": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 0.9333, "y": 0 },
+					{ "time": 1.0667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei88": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1, "y": 0 },
+					{ "time": 1.1333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei89": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.0667, "y": 0 },
+					{ "time": 1.2, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei90": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.1333, "y": 0 },
+					{ "time": 1.2667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei91": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.2, "y": 0 },
+					{ "time": 1.3333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei92": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.2667, "y": 0 },
+					{ "time": 1.4, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei93": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.3333, "y": 0 },
+					{ "time": 1.4667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei94": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.4, "y": 0 },
+					{ "time": 1.5333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei95": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.4667, "y": 0 },
+					{ "time": 1.6, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei96": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.5333, "y": 0 },
+					{ "time": 1.6667, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei97": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.6, "y": 0 },
+					{ "time": 1.7333, "curve": "stepped" },
+					{ "time": 1.8 }
+				]
+			},
+			"hei98": {
+				"scale": [
+					{ "y": 0, "curve": "stepped" },
+					{ "time": 1.6667, "y": 0 },
+					{ "time": 1.8 }
+				]
+			}
+		}
+	},
+	"change2": {
+		"slots": {
+			"res/hei01": {
+				"attachment": [
+					{ "name": "res/hei01" },
+					{ "time": 1.8, "name": "res/hei01" }
+				]
+			},
+			"res/hei02": {
+				"attachment": [
+					{ "name": "res/hei02" },
+					{ "time": 1.8, "name": "res/hei02" }
+				]
+			},
+			"res/hei03": {
+				"attachment": [
+					{ "name": "res/hei03" },
+					{ "time": 1.8, "name": "res/hei03" }
+				]
+			},
+			"res/hei04": {
+				"attachment": [
+					{ "name": "res/hei04" },
+					{ "time": 1.8, "name": "res/hei04" }
+				]
+			},
+			"res/hei05": {
+				"attachment": [
+					{ "name": "res/hei05" },
+					{ "time": 1.8, "name": "res/hei05" }
+				]
+			},
+			"res/hei06": {
+				"attachment": [
+					{ "name": "res/hei06" },
+					{ "time": 1.8, "name": "res/hei06" }
+				]
+			},
+			"res/hei07": {
+				"attachment": [
+					{ "name": "res/hei07" },
+					{ "time": 1.8, "name": "res/hei07" }
+				]
+			},
+			"res/hei08": {
+				"attachment": [
+					{ "name": "res/hei08" },
+					{ "time": 1.8, "name": "res/hei08" }
+				]
+			},
+			"res/hei09": {
+				"attachment": [
+					{ "name": "res/hei09" },
+					{ "time": 1.8, "name": "res/hei09" }
+				]
+			},
+			"res/hei10": {
+				"attachment": [
+					{ "name": "res/hei10" },
+					{ "time": 1.8, "name": "res/hei10" }
+				]
+			},
+			"res/hei11": {
+				"attachment": [
+					{ "name": "res/hei11" },
+					{ "time": 1.8, "name": "res/hei11" }
+				]
+			},
+			"res/hei12": {
+				"attachment": [
+					{ "name": "res/hei12" },
+					{ "time": 1.8, "name": "res/hei12" }
+				]
+			},
+			"res/hei13": {
+				"attachment": [
+					{ "name": "res/hei13" },
+					{ "time": 1.8, "name": "res/hei13" }
+				]
+			},
+			"res/hei14": {
+				"attachment": [
+					{ "name": "res/hei14" },
+					{ "time": 1.8, "name": "res/hei14" }
+				]
+			},
+			"res/hei15": {
+				"attachment": [
+					{ "name": "res/hei15" },
+					{ "time": 1.8, "name": "res/hei15" }
+				]
+			},
+			"res/hei16": {
+				"attachment": [
+					{ "name": "res/hei16" },
+					{ "time": 1.8, "name": "res/hei16" }
+				]
+			},
+			"res/hei17": {
+				"attachment": [
+					{ "name": "res/hei17" },
+					{ "time": 1.8, "name": "res/hei17" }
+				]
+			},
+			"res/hei18": {
+				"attachment": [
+					{ "name": "res/hei18" },
+					{ "time": 1.8, "name": "res/hei18" }
+				]
+			},
+			"res/hei19": {
+				"attachment": [
+					{ "name": "res/hei19" },
+					{ "time": 1.8, "name": "res/hei19" }
+				]
+			},
+			"res/hei20": {
+				"attachment": [
+					{ "name": "res/hei20" },
+					{ "time": 1.8, "name": "res/hei20" }
+				]
+			},
+			"res/hei21": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei22": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei23": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei24": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei25": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei26": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei27": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei28": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei29": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei30": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei31": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei32": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei33": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei34": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei35": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei36": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei37": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei38": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei39": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei40": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei41": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei42": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei43": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei44": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei45": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei46": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei47": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei48": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei49": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei50": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei51": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei52": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei53": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei54": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei55": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei56": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei57": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei58": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei59": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei60": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei61": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei62": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei63": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei64": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei65": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei66": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei67": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei68": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei69": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei70": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei71": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei72": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei73": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei74": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei75": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei76": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei77": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei78": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei79": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei80": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei81": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei82": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei83": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei84": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei85": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei86": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei87": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei88": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei89": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei90": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei91": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei92": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei93": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei94": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei95": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei96": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei97": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			},
+			"res/hei98": {
+				"attachment": [
+					{ "name": "res/hei21" },
+					{ "time": 1.8, "name": "res/hei21" }
+				]
+			}
+		},
+		"bones": {
+			"hei01": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.4667 },
+					{ "time": 0.6, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei02": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.5333 },
+					{ "time": 0.6667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei03": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6 },
+					{ "time": 0.7333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei04": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667 },
+					{ "time": 0.8, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei05": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6 },
+					{ "time": 0.7333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei06": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667 },
+					{ "time": 0.8, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei07": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.7333 },
+					{ "time": 0.8667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei08": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 },
+					{ "time": 0.9333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei09": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.7333 },
+					{ "time": 0.8667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei10": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 },
+					{ "time": 0.9333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei11": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8667 },
+					{ "time": 1, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei12": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.9333 },
+					{ "time": 1.0667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei13": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8667 },
+					{ "time": 1, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei14": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.9333 },
+					{ "time": 1.0667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei15": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1 },
+					{ "time": 1.1333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei16": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.0667 },
+					{ "time": 1.2, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei17": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1 },
+					{ "time": 1.1333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei18": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.0667 },
+					{ "time": 1.2, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei19": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.1333 },
+					{ "time": 1.2667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei20": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.2 },
+					{ "time": 1.3333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei21": {
+				"scale": [
+					{},
+					{ "time": 0.1333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei22": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.0667 },
+					{ "time": 0.2, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei23": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.1333 },
+					{ "time": 0.2667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei24": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.2 },
+					{ "time": 0.3333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei25": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.2667 },
+					{ "time": 0.4, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei26": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.3333 },
+					{ "time": 0.4667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei27": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.4 },
+					{ "time": 0.5333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei28": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.4667 },
+					{ "time": 0.6, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei29": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.5333 },
+					{ "time": 0.6667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei30": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6 },
+					{ "time": 0.7333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei31": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667 },
+					{ "time": 0.8, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei32": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.7333 },
+					{ "time": 0.8667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei33": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 },
+					{ "time": 0.9333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei34": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8667 },
+					{ "time": 1, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei35": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.1333 },
+					{ "time": 0.2667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei36": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.2 },
+					{ "time": 0.3333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei37": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.2667 },
+					{ "time": 0.4, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei38": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.3333 },
+					{ "time": 0.4667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei39": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.4 },
+					{ "time": 0.5333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei40": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.7333 },
+					{ "time": 0.8667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei41": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 },
+					{ "time": 0.9333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei42": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8667 },
+					{ "time": 1, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei43": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.9333 },
+					{ "time": 1.0667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei44": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1 },
+					{ "time": 1.1333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei45": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.2667 },
+					{ "time": 0.4, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei46": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.3333 },
+					{ "time": 0.4667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei47": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.4 },
+					{ "time": 0.5333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei48": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.4667 },
+					{ "time": 0.6, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei49": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.5333 },
+					{ "time": 0.6667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei50": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8667 },
+					{ "time": 1, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei51": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.9333 },
+					{ "time": 1.0667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei52": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1 },
+					{ "time": 1.1333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei53": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.0667 },
+					{ "time": 1.2, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei54": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.1333 },
+					{ "time": 1.2667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei55": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.4 },
+					{ "time": 0.5333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei56": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.4667 },
+					{ "time": 0.6, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei57": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.5333 },
+					{ "time": 0.6667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei58": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6 },
+					{ "time": 0.7333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei59": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667 },
+					{ "time": 0.8, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei60": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1 },
+					{ "time": 1.1333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei61": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.0667 },
+					{ "time": 1.2, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei62": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.1333 },
+					{ "time": 1.2667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei63": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.2 },
+					{ "time": 1.3333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei64": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.3333 },
+					{ "time": 1.4667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei65": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.5333 },
+					{ "time": 0.6667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei66": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6 },
+					{ "time": 0.7333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei67": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667 },
+					{ "time": 0.8, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei68": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.7333 },
+					{ "time": 0.8667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei69": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 },
+					{ "time": 0.9333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei70": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.1333 },
+					{ "time": 1.2667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei71": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.2 },
+					{ "time": 1.3333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei72": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.2667 },
+					{ "time": 1.4, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei73": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.3333 },
+					{ "time": 1.4667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei74": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.4 },
+					{ "time": 1.5333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei75": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667 },
+					{ "time": 0.8, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei76": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.7333 },
+					{ "time": 0.8667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei77": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 },
+					{ "time": 0.9333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei78": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8667 },
+					{ "time": 1, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei79": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.9333 },
+					{ "time": 1.0667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei80": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.2667 },
+					{ "time": 1.4, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei81": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.3333 },
+					{ "time": 1.4667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei82": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.4 },
+					{ "time": 1.5333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei83": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.4667 },
+					{ "time": 1.6, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei84": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.5333 },
+					{ "time": 1.6667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei85": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8 },
+					{ "time": 0.9333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei86": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.8667 },
+					{ "time": 1, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei87": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.9333 },
+					{ "time": 1.0667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei88": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1 },
+					{ "time": 1.1333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei89": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.0667 },
+					{ "time": 1.2, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei90": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.1333 },
+					{ "time": 1.2667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei91": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.2 },
+					{ "time": 1.3333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei92": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.2667 },
+					{ "time": 1.4, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei93": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.3333 },
+					{ "time": 1.4667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei94": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.4 },
+					{ "time": 1.5333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei95": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.4667 },
+					{ "time": 1.6, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei96": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.5333 },
+					{ "time": 1.6667, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei97": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.6 },
+					{ "time": 1.7333, "x": 0, "curve": "stepped" },
+					{ "time": 1.8, "x": 0 }
+				]
+			},
+			"hei98": {
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 1.6667 },
+					{ "time": 1.8, "x": 0 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,48 @@
+{
+"skeleton": {
+	"hash": "E//teXHePyY",
+	"spine": "4.0.64",
+	"x": -51,
+	"y": -50.5,
+	"width": 102,
+	"height": 101,
+	"images": "./res/",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "everyday", "bone": "root", "attachment": "everyday" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"everyday": {
+				"everyday": { "width": 102, "height": 101 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"everyday": {
+				"attachment": [
+					{ "name": "everyday" },
+					{ "time": 1.6667, "name": "everyday" }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"rotate": [
+					{},
+					{ "time": 1.6667, "value": 360 }
+				]
+			}
+		}
+	}
+}
+}

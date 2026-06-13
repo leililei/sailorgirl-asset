@@ -1,0 +1,426 @@
+{
+"skeleton": { "hash": "rJqy85ljEDk", "spine": "4.0.64", "images": "./res/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "d", "parent": "root" },
+	{ "name": "level up", "parent": "root" },
+	{ "name": "guang", "parent": "root", "y": 108 },
+	{ "name": "bone", "parent": "root", "y": -25, "scaleX": 1.5, "scaleY": 1.5 },
+	{ "name": "bone2", "parent": "root", "x": 4.67, "y": -26.7 },
+	{ "name": "BG", "parent": "root" },
+	{ "name": "bg2", "parent": "root" },
+	{ "name": "bg3", "parent": "root" },
+	{ "name": "bg4", "parent": "root", "x": -559 }
+],
+"slots": [
+	{ "name": "d", "bone": "BG" },
+	{ "name": "guang", "bone": "guang" },
+	{ "name": "d2", "bone": "bg2" },
+	{ "name": "d3", "bone": "bg3" },
+	{ "name": "d4", "bone": "bg4" },
+	{ "name": "d1", "bone": "d" },
+	{ "name": "levelup_1", "bone": "bone" },
+	{ "name": "levelup", "bone": "level up" },
+	{ "name": "zg_01", "bone": "bone2", "color": "ffffffab", "blend": "screen" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"d": {
+				"d": { "width": 2880, "height": 1296 }
+			},
+			"d1": {
+				"d1": { "x": -560, "width": 600, "height": 600 }
+			},
+			"d2": {
+				"d2": { "x": -457, "y": 343.5, "width": 1966, "height": 609 }
+			},
+			"d3": {
+				"d3": { "x": -560, "width": 1229, "height": 1229 }
+			},
+			"d4": {
+				"d4": { "width": 1518, "height": 1518 }
+			},
+			"guang": {
+				"guang": { "x": 0.5, "y": 0.5, "width": 587, "height": 291 }
+			},
+			"levelup": {
+				"levelup": { "x": -550, "y": 330, "width": 1030, "height": 320 }
+			},
+			"levelup_1": {
+				"levelup_1": { "width": 700, "height": 700 },
+				"levelup_2": { "width": 700, "height": 700 },
+				"levelup_3": { "width": 700, "height": 700 },
+				"levelup_4": { "width": 700, "height": 700 },
+				"levelup_5": { "width": 700, "height": 700 },
+				"levelup_6": { "width": 700, "height": 700 },
+				"levelup_7": { "width": 700, "height": 700 },
+				"levelup_8": { "width": 700, "height": 700 },
+				"levelup_9": { "width": 700, "height": 700 }
+			},
+			"zg_01": {
+				"zg_01": { "width": 282, "height": 282 },
+				"zg_02": { "width": 282, "height": 282 },
+				"zg_03": { "width": 282, "height": 282 },
+				"zg_04": { "width": 282, "height": 282 },
+				"zg_05": { "width": 282, "height": 282 },
+				"zg_06": { "width": 282, "height": 282 },
+				"zg_07": { "width": 282, "height": 282 },
+				"zg_08": { "width": 282, "height": 282 },
+				"zg_09": { "width": 282, "height": 282 },
+				"zg_10": { "width": 282, "height": 282 },
+				"zg_11": { "width": 282, "height": 282 },
+				"zg_12": { "width": 282, "height": 282 }
+			}
+		}
+	}
+],
+"events": {
+	"start": {}
+},
+"animations": {
+	"idle": {
+		"slots": {
+			"d": {
+				"attachment": [
+					{ "name": "d" },
+					{ "time": 4.7333, "name": "d" }
+				]
+			},
+			"d1": {
+				"attachment": [
+					{ "name": "d1" },
+					{ "time": 4.7333, "name": "d1" }
+				]
+			},
+			"d2": {
+				"attachment": [
+					{ "name": "d2" },
+					{ "time": 4.7333, "name": "d2" }
+				]
+			},
+			"d3": {
+				"attachment": [
+					{ "name": "d3" },
+					{ "time": 4.7333, "name": "d3" }
+				]
+			},
+			"d4": {
+				"attachment": [
+					{ "name": "d4" },
+					{ "time": 4.7333, "name": "d4" }
+				]
+			},
+			"levelup": {
+				"attachment": [
+					{ "name": "levelup" },
+					{ "time": 4.7333, "name": "levelup" }
+				]
+			},
+			"zg_01": {
+				"attachment": [
+					{ "name": "zg_01" },
+					{ "time": 0.0667, "name": "zg_02" },
+					{ "time": 0.1333, "name": "zg_03" },
+					{ "time": 0.2, "name": "zg_04" },
+					{ "time": 0.2667, "name": "zg_05" },
+					{ "time": 0.3333, "name": "zg_06" },
+					{ "time": 0.4, "name": "zg_07" },
+					{ "time": 0.4667, "name": "zg_08" },
+					{ "time": 0.5333, "name": "zg_09" },
+					{ "time": 0.6, "name": "zg_10" },
+					{ "time": 0.6667, "name": "zg_11" },
+					{ "time": 0.7333, "name": "zg_12" },
+					{ "time": 0.8, "name": "zg_01" },
+					{ "time": 0.8667, "name": "zg_02" },
+					{ "time": 0.9333, "name": "zg_03" },
+					{ "time": 1, "name": "zg_04" },
+					{ "time": 1.0667, "name": "zg_05" },
+					{ "time": 1.1333, "name": "zg_06" },
+					{ "time": 1.2, "name": "zg_07" },
+					{ "time": 1.2667, "name": "zg_08" },
+					{ "time": 1.3333, "name": "zg_09" },
+					{ "time": 1.4, "name": "zg_10" },
+					{ "time": 1.4667, "name": "zg_11" },
+					{ "time": 1.5333, "name": "zg_12" },
+					{ "time": 1.6, "name": "zg_01" },
+					{ "time": 1.6667, "name": "zg_02" },
+					{ "time": 1.7333, "name": "zg_03" },
+					{ "time": 1.8, "name": "zg_04" },
+					{ "time": 1.8667, "name": "zg_05" },
+					{ "time": 1.9333, "name": "zg_06" },
+					{ "time": 2, "name": "zg_07" },
+					{ "time": 2.0667, "name": "zg_08" },
+					{ "time": 2.1333, "name": "zg_09" },
+					{ "time": 2.2, "name": "zg_10" },
+					{ "time": 2.2667, "name": "zg_11" },
+					{ "time": 2.3333, "name": "zg_12" },
+					{ "time": 2.4, "name": "zg_01" },
+					{ "time": 2.4667, "name": "zg_02" },
+					{ "time": 2.5333, "name": "zg_03" },
+					{ "time": 2.6, "name": "zg_04" },
+					{ "time": 2.6667, "name": "zg_05" },
+					{ "time": 2.7333, "name": "zg_06" },
+					{ "time": 2.8, "name": "zg_07" },
+					{ "time": 2.8667, "name": "zg_08" },
+					{ "time": 2.9333, "name": "zg_09" },
+					{ "time": 3, "name": "zg_10" },
+					{ "time": 3.0667, "name": "zg_11" },
+					{ "time": 3.1333, "name": "zg_12" },
+					{ "time": 3.2, "name": "zg_01" },
+					{ "time": 3.2667, "name": "zg_02" },
+					{ "time": 3.3333, "name": "zg_03" },
+					{ "time": 3.4, "name": "zg_04" },
+					{ "time": 3.4667, "name": "zg_05" },
+					{ "time": 3.5333, "name": "zg_06" },
+					{ "time": 3.6, "name": "zg_07" },
+					{ "time": 3.6667, "name": "zg_08" },
+					{ "time": 3.7333, "name": "zg_09" },
+					{ "time": 3.8, "name": "zg_10" },
+					{ "time": 3.8667, "name": "zg_11" },
+					{ "time": 3.9333, "name": "zg_12" },
+					{ "time": 4, "name": "zg_01" },
+					{ "time": 4.0667, "name": "zg_02" },
+					{ "time": 4.1333, "name": "zg_03" },
+					{ "time": 4.2, "name": "zg_04" },
+					{ "time": 4.2667, "name": "zg_05" },
+					{ "time": 4.3333, "name": "zg_06" },
+					{ "time": 4.4, "name": "zg_07" },
+					{ "time": 4.4667, "name": "zg_08" },
+					{ "time": 4.5333, "name": "zg_09" },
+					{ "time": 4.6, "name": "zg_10" },
+					{ "time": 4.6667, "name": "zg_11" },
+					{ "time": 4.7333, "name": "zg_12" }
+				]
+			}
+		},
+		"bones": {
+			"bone2": {
+				"translate": [
+					{ "x": -554.67, "y": 26.7, "curve": "stepped" },
+					{ "time": 4.7333, "x": -554.67, "y": 26.7 }
+				],
+				"scale": [
+					{ "x": 2, "y": 2, "curve": "stepped" },
+					{ "time": 4.7333, "x": 2, "y": 2 }
+				]
+			},
+			"bg4": {
+				"rotate": [
+					{},
+					{ "time": 4.7333, "value": 360 }
+				]
+			}
+		}
+	},
+	"start": {
+		"slots": {
+			"d": {
+				"attachment": [
+					{ "name": "d" },
+					{ "time": 5.3333, "name": "d" }
+				]
+			},
+			"d1": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2, "color": "ffffff00" },
+					{ "time": 0.3667, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.0667, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.2, "name": "d1" },
+					{ "time": 1.0667, "name": "d1" }
+				]
+			},
+			"d2": {
+				"attachment": [
+					{ "name": "d2" },
+					{ "time": 5.3333, "name": "d2" }
+				]
+			},
+			"d3": {
+				"attachment": [
+					{ "name": "d3" },
+					{ "time": 5.3333, "name": "d3" }
+				]
+			},
+			"d4": {
+				"attachment": [
+					{ "name": "d4" },
+					{ "time": 5.3333, "name": "d4" }
+				]
+			},
+			"guang": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.1333, "color": "ffffffff" },
+					{ "time": 0.2667, "color": "ffffffac" },
+					{ "time": 0.3667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.0667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "guang" }
+				]
+			},
+			"levelup": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2333, "color": "ffffff00" },
+					{ "time": 0.3667, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.0667, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": "levelup" },
+					{ "time": 1.0667, "name": "levelup" }
+				]
+			},
+			"levelup_1": {
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.2333, "name": "levelup_1" },
+					{ "time": 0.2667, "name": "levelup_2" },
+					{ "time": 0.3, "name": "levelup_3" },
+					{ "time": 0.3333, "name": "levelup_4" },
+					{ "time": 0.3667, "name": "levelup_5" },
+					{ "time": 0.4, "name": "levelup_6" },
+					{ "time": 0.4333, "name": "levelup_7" },
+					{ "time": 0.4667, "name": "levelup_8" },
+					{ "time": 0.5, "name": "levelup_9" },
+					{ "time": 1.0667, "name": null }
+				]
+			},
+			"zg_01": {
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.3333, "name": "zg_01" },
+					{ "time": 0.4, "name": "zg_02" },
+					{ "time": 0.4667, "name": "zg_03" },
+					{ "time": 0.5333, "name": "zg_04" },
+					{ "time": 0.6, "name": "zg_05" },
+					{ "time": 0.6667, "name": "zg_06" },
+					{ "time": 0.7333, "name": "zg_07" },
+					{ "time": 0.8, "name": "zg_08" },
+					{ "time": 0.8667, "name": "zg_09" },
+					{ "time": 0.9333, "name": "zg_10" },
+					{ "time": 1, "name": "zg_11" },
+					{ "time": 1.0667, "name": "zg_12" },
+					{ "time": 1.1333, "name": "zg_01" },
+					{ "time": 1.2, "name": "zg_02" },
+					{ "time": 1.2667, "name": "zg_03" },
+					{ "time": 1.3333, "name": "zg_04" },
+					{ "time": 1.4, "name": "zg_05" },
+					{ "time": 1.4667, "name": "zg_06" },
+					{ "time": 1.5333, "name": "zg_07" },
+					{ "time": 1.6, "name": "zg_08" },
+					{ "time": 1.6667, "name": "zg_09" },
+					{ "time": 1.7333, "name": "zg_10" },
+					{ "time": 1.8, "name": "zg_11" },
+					{ "time": 1.8667, "name": "zg_12" },
+					{ "time": 1.9333, "name": "zg_01" },
+					{ "time": 2, "name": "zg_02" },
+					{ "time": 2.0667, "name": "zg_03" },
+					{ "time": 2.1333, "name": "zg_04" },
+					{ "time": 2.2, "name": "zg_05" },
+					{ "time": 2.2667, "name": "zg_06" },
+					{ "time": 2.3333, "name": "zg_07" },
+					{ "time": 2.4, "name": "zg_08" },
+					{ "time": 2.4667, "name": "zg_09" },
+					{ "time": 2.5333, "name": "zg_10" },
+					{ "time": 2.6, "name": "zg_11" },
+					{ "time": 2.6667, "name": "zg_12" },
+					{ "time": 2.7333, "name": "zg_01" },
+					{ "time": 2.8, "name": "zg_02" },
+					{ "time": 2.8667, "name": "zg_03" },
+					{ "time": 2.9333, "name": "zg_04" },
+					{ "time": 3, "name": "zg_05" },
+					{ "time": 3.0667, "name": "zg_06" },
+					{ "time": 3.1333, "name": "zg_07" },
+					{ "time": 3.2, "name": "zg_08" },
+					{ "time": 3.2667, "name": "zg_09" },
+					{ "time": 3.3333, "name": "zg_10" },
+					{ "time": 3.4, "name": "zg_11" },
+					{ "time": 3.4667, "name": "zg_12" },
+					{ "time": 3.5333, "name": "zg_01" },
+					{ "time": 3.6, "name": "zg_02" },
+					{ "time": 3.6667, "name": "zg_03" },
+					{ "time": 3.7333, "name": "zg_04" },
+					{ "time": 3.8, "name": "zg_05" },
+					{ "time": 3.8667, "name": "zg_06" },
+					{ "time": 3.9333, "name": "zg_07" },
+					{ "time": 4, "name": "zg_08" },
+					{ "time": 4.0667, "name": "zg_09" },
+					{ "time": 4.1333, "name": "zg_10" },
+					{ "time": 4.2, "name": "zg_11" },
+					{ "time": 4.2667, "name": "zg_12" },
+					{ "time": 4.3333, "name": "zg_01" },
+					{ "time": 4.4, "name": "zg_02" },
+					{ "time": 4.4667, "name": "zg_03" },
+					{ "time": 4.5333, "name": "zg_04" },
+					{ "time": 4.6, "name": "zg_05" },
+					{ "time": 4.6667, "name": "zg_06" },
+					{ "time": 4.7333, "name": "zg_07" },
+					{ "time": 4.8, "name": "zg_08" },
+					{ "time": 4.8667, "name": "zg_09" },
+					{ "time": 4.9333, "name": "zg_10" },
+					{ "time": 5, "name": "zg_11" },
+					{ "time": 5.0667, "name": "zg_12" }
+				]
+			}
+		},
+		"bones": {
+			"guang": {
+				"translate": [
+					{ "x": -1540.66, "y": 202 },
+					{ "time": 0.2667, "x": -550, "y": 202 }
+				],
+				"scale": [
+					{ "x": 2, "y": 2 },
+					{ "time": 0.1333, "x": 2.5, "y": 2.5 },
+					{ "time": 0.2667, "x": 0.5 }
+				]
+			},
+			"bone": {
+				"translate": [
+					{ "x": -556.84, "curve": "stepped" },
+					{ "time": 1.0667, "x": -556.84 }
+				],
+				"scale": [
+					{ "x": 2, "y": 2, "curve": "stepped" },
+					{ "time": 1.0667, "x": 2, "y": 2 }
+				]
+			},
+			"bone2": {
+				"translate": [
+					{ "x": -554.67, "y": 26.7, "curve": "stepped" },
+					{ "time": 5.0667, "x": -554.67, "y": 26.7 }
+				],
+				"scale": [
+					{ "x": 2, "y": 2, "curve": "stepped" },
+					{ "time": 5.0667, "x": 2, "y": 2 }
+				]
+			},
+			"bg4": {
+				"rotate": [
+					{},
+					{ "time": 5.3333, "value": 360 }
+				]
+			}
+		},
+		"drawOrder": [
+			{},
+			{
+				"time": 5.3333,
+				"offsets": [
+					{ "slot": "guang", "offset": 7 }
+				]
+			}
+		],
+		"events": [
+			{ "time": 0.5, "name": "start" }
+		]
+	}
+}
+}

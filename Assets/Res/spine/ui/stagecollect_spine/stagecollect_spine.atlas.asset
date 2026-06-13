@@ -1,0 +1,13 @@
+stagecollect_spine.png
+size:745,745
+filter:Linear,Linear
+res/shine
+bounds:2,256,487,487
+offsets:7,6,500,500
+res/shou
+bounds:2,2,275,252
+res/star
+bounds:279,28,96,96
+offsets:2,2,100,100
+res/yuan
+bounds:279,126,128,128

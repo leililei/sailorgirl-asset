@@ -1,0 +1,138 @@
+{
+"skeleton": { "hash": "ObKQjPXfEn4", "spine": "4.0.64", "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "all", "parent": "root", "length": 774, "rotation": 180, "x": 351, "color": "7600ffff" },
+	{ "name": "ban", "parent": "all", "x": 369.51, "y": -0.49, "color": "fdff00ff" },
+	{ "name": "xian1", "parent": "root", "x": -100, "y": 69.25, "color": "06ff00ff" },
+	{ "name": "xian2", "parent": "root", "x": 100, "y": -67.09, "color": "06ff00ff" }
+],
+"slots": [
+	{ "name": "bg", "bone": "root" },
+	{ "name": "res/ban", "bone": "ban" },
+	{ "name": "res/xian", "bone": "xian1", "blend": "additive" },
+	{ "name": "res/xian2", "bone": "xian2", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"res/ban": {
+				"res/ban": { "x": -0.5, "y": -0.5, "rotation": 180, "width": 881, "height": 137 },
+				"res/ban1": { "x": -0.5, "y": -0.5, "rotation": 180, "width": 881, "height": 137 }
+			},
+			"res/xian": {
+				"res/xian": { "width": 256, "height": 64 }
+			},
+			"res/xian2": {
+				"res/xian": { "width": 256, "height": 64 }
+			}
+		}
+	}
+],
+"animations": {
+	"appear": {
+		"slots": {
+			"res/ban": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 2.5, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": "res/ban" },
+					{ "time": 2.5, "name": "res/ban" }
+				]
+			},
+			"res/xian": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 2.5, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 2.5, "name": "res/xian" }
+				]
+			},
+			"res/xian2": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 2.5, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/xian" },
+					{ "time": 2.5, "name": "res/xian" }
+				]
+			}
+		},
+		"bones": {
+			"all": {
+				"translate": [
+					{ "x": 1123.48 },
+					{ "time": 0.2, "x": -42.4 },
+					{ "time": 0.4, "curve": "stepped" },
+					{ "time": 2.5 }
+				]
+			},
+			"xian1": {
+				"translate": [
+					{ "x": 200, "curve": "stepped" },
+					{ "time": 0.1333, "x": 200 },
+					{ "time": 0.3333 },
+					{ "time": 0.8333, "x": -100, "curve": "stepped" },
+					{ "time": 2.5, "x": -100 }
+				],
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.1333 },
+					{ "time": 0.3333, "x": 4 },
+					{ "time": 0.8333, "x": 4.5, "y": 0, "curve": "stepped" },
+					{ "time": 2.5, "x": 4.5, "y": 0 }
+				]
+			},
+			"xian2": {
+				"translate": [
+					{ "x": -200, "curve": "stepped" },
+					{ "time": 0.1333, "x": -200 },
+					{ "time": 0.3333 },
+					{ "time": 0.8333, "x": 100, "curve": "stepped" },
+					{ "time": 2.5, "x": 100 }
+				],
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.1333 },
+					{ "time": 0.3333, "x": 4 },
+					{ "time": 0.8333, "x": 4.5, "y": 0, "curve": "stepped" },
+					{ "time": 2.5, "x": 4.5, "y": 0 }
+				]
+			}
+		}
+	},
+	"idle1": {
+		"slots": {
+			"res/ban": {
+				"attachment": [
+					{ "name": "res/ban" },
+					{ "time": 0.6667, "name": "res/ban" }
+				]
+			}
+		}
+	},
+	"idle2": {
+		"slots": {
+			"res/ban": {
+				"attachment": [
+					{ "name": "res/ban1" },
+					{ "time": 0.6667, "name": "res/ban1" }
+				]
+			}
+		}
+	}
+}
+}

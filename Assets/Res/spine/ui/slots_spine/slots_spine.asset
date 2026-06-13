@@ -1,0 +1,5075 @@
+{
+"skeleton": {
+	"hash": "puxqmHo7QVQ",
+	"spine": "4.0.64",
+	"x": -949.13,
+	"y": -484.07,
+	"width": 2800,
+	"height": 1280,
+	"images": "",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "deng", "parent": "root", "color": "ffc900ff" },
+	{ "name": "deng1", "parent": "deng", "x": -665.51, "y": 228.77, "color": "ffc900ff" },
+	{ "name": "deng2", "parent": "deng", "x": -604.3, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng3", "parent": "deng", "x": -537.29, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng4", "parent": "deng", "x": -470.49, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng5", "parent": "deng", "x": -403.48, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng6", "parent": "deng", "x": -336.37, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng7", "parent": "deng", "x": -269.54, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng8", "parent": "deng", "x": -202.58, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng9", "parent": "deng", "x": -135.5, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng10", "parent": "deng", "x": -69.54, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng11", "parent": "deng", "x": -2.36, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng12", "parent": "deng", "x": 64.42, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng13", "parent": "deng", "x": 131.45, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng14", "parent": "deng", "x": 198.47, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng15", "parent": "deng", "x": 265.49, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng16", "parent": "deng", "x": 332.51, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng17", "parent": "deng", "x": 399.53, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng18", "parent": "deng", "x": 469.48, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng19", "parent": "deng", "x": 536.38, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng20", "parent": "deng", "x": 603.7, "y": 229.79, "color": "ffc900ff" },
+	{ "name": "deng21", "parent": "deng", "x": 664.71, "y": 228.64, "color": "ffc900ff" },
+	{ "name": "deng22", "parent": "deng", "x": 664.62, "y": 152.5, "color": "ffc900ff" },
+	{ "name": "deng23", "parent": "deng", "x": 664.62, "y": 77.52, "color": "ffc900ff" },
+	{ "name": "deng24", "parent": "deng", "x": 664.62, "y": 1.58, "color": "ffc900ff" },
+	{ "name": "deng25", "parent": "deng", "x": 664.62, "y": -74.36, "color": "ffc900ff" },
+	{ "name": "deng26", "parent": "deng", "x": 664.62, "y": -149.47, "color": "ffc900ff" },
+	{ "name": "deng27", "parent": "deng", "x": 664.62, "y": -225.82, "color": "ffc900ff" },
+	{ "name": "deng28", "parent": "deng", "x": 603.57, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng29", "parent": "deng", "x": 536.52, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng30", "parent": "deng", "x": 469.46, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng31", "parent": "deng", "x": 399.53, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng32", "parent": "deng", "x": 332.61, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng33", "parent": "deng", "x": 265.69, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng34", "parent": "deng", "x": 198.49, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng35", "parent": "deng", "x": 131.57, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng36", "parent": "deng", "x": 64.65, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng37", "parent": "deng", "x": -2.28, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng38", "parent": "deng", "x": -69.61, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng39", "parent": "deng", "x": -135.44, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng40", "parent": "deng", "x": -202.5, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng41", "parent": "deng", "x": -269.56, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng42", "parent": "deng", "x": -336.34, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng43", "parent": "deng", "x": -403.4, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng44", "parent": "deng", "x": -470.46, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng45", "parent": "deng", "x": -537.38, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng46", "parent": "deng", "x": -604.3, "y": -229.23, "color": "ffc900ff" },
+	{ "name": "deng47", "parent": "deng", "x": -665.49, "y": -225.27, "color": "ffc900ff" },
+	{ "name": "deng48", "parent": "deng", "x": -665.49, "y": -149.16, "color": "ffc900ff" },
+	{ "name": "deng49", "parent": "deng", "x": -665.49, "y": -74.36, "color": "ffc900ff" },
+	{ "name": "deng50", "parent": "deng", "x": -665.49, "y": 1.75, "color": "ffc900ff" },
+	{ "name": "deng51", "parent": "deng", "x": -665.49, "y": 77.7, "color": "ffc900ff" },
+	{ "name": "deng52", "parent": "deng", "x": -665.49, "y": 153.16, "color": "ffc900ff" },
+	{ "name": "zu", "parent": "root", "color": "ffffffff" },
+	{ "name": "zu1", "parent": "zu", "x": -519.9, "color": "ffffffff" },
+	{ "name": "bai1", "parent": "zu1", "color": "32ff00ff" },
+	{ "name": "xuanzhuan1", "parent": "zu1", "color": "0073ffff" },
+	{ "name": "zu2", "parent": "zu", "x": -259.3, "color": "ffffffff" },
+	{ "name": "bai2", "parent": "zu2", "color": "32ff00ff" },
+	{ "name": "xuanzhuan2", "parent": "zu2", "color": "0073ffff" },
+	{ "name": "zu3", "parent": "zu", "color": "ffffffff" },
+	{ "name": "bai3", "parent": "zu3", "color": "32ff00ff" },
+	{ "name": "xuanzhuan3", "parent": "zu3", "color": "0073ffff" },
+	{ "name": "zu4", "parent": "zu", "x": 259.61, "color": "ffffffff" },
+	{ "name": "bai4", "parent": "zu4", "color": "32ff00ff" },
+	{ "name": "xuanzhuan4", "parent": "zu4", "color": "0073ffff" },
+	{ "name": "zu5", "parent": "zu", "x": 518.82, "color": "ffffffff" },
+	{ "name": "bai5", "parent": "zu5", "color": "32ff00ff" },
+	{ "name": "xuanzhuan5", "parent": "zu5", "color": "0073ffff" },
+	{ "name": "shuaguang", "parent": "root", "color": "000000ff" },
+	{ "name": "shengfang1", "parent": "root", "y": -66.44, "scaleX": 1.5, "scaleY": 1.5, "color": "00ff03ff" },
+	{ "name": "shengfang2", "parent": "root", "y": 145.85, "scaleX": 1.5, "scaleY": 1.5, "color": "00ff03ff" }
+],
+"slots": [
+	{ "name": "微信图片_20251030100928_78_23", "bone": "root" },
+	{ "name": "res/xuanzhuan01", "bone": "xuanzhuan1" },
+	{ "name": "res/xuanzhuan02", "bone": "xuanzhuan2" },
+	{ "name": "res/xuanzhuan03", "bone": "xuanzhuan3" },
+	{ "name": "res/xuanzhuan04", "bone": "xuanzhuan4" },
+	{ "name": "res/xuanzhuan05", "bone": "xuanzhuan5" },
+	{ "name": "老虎机02", "bone": "root" },
+	{ "name": "res/bai", "bone": "bai1", "blend": "additive" },
+	{ "name": "res/bai2", "bone": "bai2", "blend": "additive" },
+	{ "name": "res/bai3", "bone": "bai3", "blend": "additive" },
+	{ "name": "res/bai4", "bone": "bai4", "blend": "additive" },
+	{ "name": "res/bai5", "bone": "bai5", "blend": "additive" },
+	{ "name": "res/deng1", "bone": "deng1", "color": "ffea84fa" },
+	{ "name": "res/deng2", "bone": "deng1", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng3", "bone": "deng2", "color": "ffea84fa" },
+	{ "name": "res/deng4", "bone": "deng2", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng5", "bone": "deng3", "color": "ffea84fa" },
+	{ "name": "res/deng6", "bone": "deng3", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng7", "bone": "deng4", "color": "ffea84fa" },
+	{ "name": "res/deng8", "bone": "deng4", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng9", "bone": "deng5", "color": "ffea84fa" },
+	{ "name": "res/deng10", "bone": "deng5", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng11", "bone": "deng6", "color": "ffea84fa" },
+	{ "name": "res/deng12", "bone": "deng6", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng13", "bone": "deng7", "color": "ffea84fa" },
+	{ "name": "res/deng14", "bone": "deng7", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng15", "bone": "deng8", "color": "ffea84fa" },
+	{ "name": "res/deng16", "bone": "deng8", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng17", "bone": "deng9", "color": "ffea84fa" },
+	{ "name": "res/deng18", "bone": "deng9", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng19", "bone": "deng10", "color": "ffea84fa" },
+	{ "name": "res/deng20", "bone": "deng10", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng21", "bone": "deng11", "color": "ffea84fa" },
+	{ "name": "res/deng22", "bone": "deng11", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng23", "bone": "deng12", "color": "ffea84fa" },
+	{ "name": "res/deng24", "bone": "deng12", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng25", "bone": "deng13", "color": "ffea84fa" },
+	{ "name": "res/deng26", "bone": "deng13", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng27", "bone": "deng14", "color": "ffea84fa" },
+	{ "name": "res/deng28", "bone": "deng14", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng29", "bone": "deng15", "color": "ffea84fa" },
+	{ "name": "res/deng30", "bone": "deng15", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng31", "bone": "deng16", "color": "ffea84fa" },
+	{ "name": "res/deng32", "bone": "deng16", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng33", "bone": "deng17", "color": "ffea84fa" },
+	{ "name": "res/deng34", "bone": "deng17", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng35", "bone": "deng18", "color": "ffea84fa" },
+	{ "name": "res/deng36", "bone": "deng18", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng37", "bone": "deng19", "color": "ffea84fa" },
+	{ "name": "res/deng38", "bone": "deng19", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng39", "bone": "deng20", "color": "ffea84fa" },
+	{ "name": "res/deng40", "bone": "deng20", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng41", "bone": "deng21", "color": "ffea84fa" },
+	{ "name": "res/deng42", "bone": "deng21", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng43", "bone": "deng22", "color": "ffea84fa" },
+	{ "name": "res/deng44", "bone": "deng22", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng45", "bone": "deng23", "color": "ffea84fa" },
+	{ "name": "res/deng46", "bone": "deng23", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng47", "bone": "deng24", "color": "ffea84fa" },
+	{ "name": "res/deng48", "bone": "deng24", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng49", "bone": "deng25", "color": "ffea84fa" },
+	{ "name": "res/deng50", "bone": "deng25", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng51", "bone": "deng26", "color": "ffea84fa" },
+	{ "name": "res/deng52", "bone": "deng26", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng53", "bone": "deng27", "color": "ffea84fa" },
+	{ "name": "res/deng54", "bone": "deng27", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng55", "bone": "deng28", "color": "ffea84fa" },
+	{ "name": "res/deng56", "bone": "deng28", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng57", "bone": "deng29", "color": "ffea84fa" },
+	{ "name": "res/deng58", "bone": "deng29", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng59", "bone": "deng30", "color": "ffea84fa" },
+	{ "name": "res/deng60", "bone": "deng30", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng61", "bone": "deng31", "color": "ffea84fa" },
+	{ "name": "res/deng62", "bone": "deng31", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng63", "bone": "deng32", "color": "ffea84fa" },
+	{ "name": "res/deng64", "bone": "deng32", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng65", "bone": "deng33", "color": "ffea84fa" },
+	{ "name": "res/deng66", "bone": "deng33", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng67", "bone": "deng34", "color": "ffea84fa" },
+	{ "name": "res/deng68", "bone": "deng34", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng69", "bone": "deng35", "color": "ffea84fa" },
+	{ "name": "res/deng70", "bone": "deng35", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng71", "bone": "deng36", "color": "ffea84fa" },
+	{ "name": "res/deng72", "bone": "deng36", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng73", "bone": "deng37", "color": "ffea84fa" },
+	{ "name": "res/deng74", "bone": "deng37", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng75", "bone": "deng38", "color": "ffea84fa" },
+	{ "name": "res/deng76", "bone": "deng38", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng77", "bone": "deng39", "color": "ffea84fa" },
+	{ "name": "res/deng78", "bone": "deng39", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng79", "bone": "deng40", "color": "ffea84fa" },
+	{ "name": "res/deng80", "bone": "deng40", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng81", "bone": "deng41", "color": "ffea84fa" },
+	{ "name": "res/deng82", "bone": "deng41", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng83", "bone": "deng42", "color": "ffea84fa" },
+	{ "name": "res/deng84", "bone": "deng42", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng85", "bone": "deng43", "color": "ffea84fa" },
+	{ "name": "res/deng86", "bone": "deng43", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng87", "bone": "deng44", "color": "ffea84fa" },
+	{ "name": "res/deng88", "bone": "deng44", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng89", "bone": "deng45", "color": "ffea84fa" },
+	{ "name": "res/deng90", "bone": "deng45", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng91", "bone": "deng46", "color": "ffea84fa" },
+	{ "name": "res/deng92", "bone": "deng46", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng93", "bone": "deng47", "color": "ffea84fa" },
+	{ "name": "res/deng94", "bone": "deng47", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng95", "bone": "deng48", "color": "ffea84fa" },
+	{ "name": "res/deng96", "bone": "deng48", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng97", "bone": "deng49", "color": "ffea84fa" },
+	{ "name": "res/deng98", "bone": "deng49", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng99", "bone": "deng50", "color": "ffea84fa" },
+	{ "name": "res/deng100", "bone": "deng50", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng101", "bone": "deng51", "color": "ffea84fa" },
+	{ "name": "res/deng102", "bone": "deng51", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/deng103", "bone": "deng52", "color": "ffea84fa" },
+	{ "name": "res/deng104", "bone": "deng52", "color": "ffffff4d", "blend": "additive" },
+	{ "name": "res/shuaguang_01", "bone": "shuaguang", "blend": "additive" },
+	{ "name": "res/shengfang01", "bone": "shengfang1", "color": "ffffffbe" },
+	{ "name": "res/shengfang02", "bone": "shengfang1", "blend": "additive" },
+	{ "name": "res/shengfang03", "bone": "shengfang2", "color": "ffffffbe" },
+	{ "name": "res/shengfang04", "bone": "shengfang2", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"res/bai": {
+				"res/bai": { "y": 0.5, "width": 272, "height": 437 }
+			},
+			"res/bai2": {
+				"res/bai": { "y": 0.5, "width": 272, "height": 437 }
+			},
+			"res/bai3": {
+				"res/bai": { "y": 0.5, "width": 272, "height": 437 }
+			},
+			"res/bai4": {
+				"res/bai": { "y": 0.5, "width": 272, "height": 437 }
+			},
+			"res/bai5": {
+				"res/bai": { "y": 0.5, "width": 272, "height": 437 }
+			},
+			"res/deng1": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng2": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng3": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng4": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng5": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng6": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng7": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng8": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng9": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng10": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng11": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng12": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng13": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng14": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng15": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng16": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng17": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng18": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng19": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng20": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng21": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng22": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng23": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng24": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng25": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng26": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng27": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng28": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng29": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng30": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng31": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng32": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng33": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng34": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng35": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng36": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng37": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng38": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng39": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng40": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng41": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng42": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng43": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng44": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng45": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng46": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng47": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng48": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng49": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng50": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng51": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng52": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng53": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng54": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng55": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng56": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng57": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng58": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng59": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng60": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng61": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng62": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng63": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng64": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng65": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng66": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng67": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng68": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng69": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng70": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng71": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng72": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng73": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng74": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng75": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng76": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng77": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng78": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng79": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng80": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng81": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng82": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng83": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng84": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng85": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng86": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng87": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng88": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng89": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng90": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng91": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng92": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng93": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng94": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng95": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng96": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng97": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng98": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng99": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng100": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng101": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng102": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng103": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/deng104": {
+				"res/deng": { "width": 45, "height": 45 }
+			},
+			"res/shengfang01": {
+				"res/shengfang01": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang02": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang03": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang04": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang05": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang06": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang07": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang08": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang09": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang10": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang11": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang12": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang13": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang14": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang15": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang16": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang17": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang18": { "y": 0.5, "width": 210, "height": 259 }
+			},
+			"res/shengfang02": {
+				"res/shengfang01": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang02": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang03": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang04": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang05": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang06": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang07": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang08": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang09": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang10": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang11": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang12": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang13": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang14": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang15": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang16": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang17": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang18": { "y": 0.5, "width": 210, "height": 259 }
+			},
+			"res/shengfang03": {
+				"res/shengfang01": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang02": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang03": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang04": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang05": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang06": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang07": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang08": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang09": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang10": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang11": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang12": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang13": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang14": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang15": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang16": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang17": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang18": { "y": 0.5, "width": 210, "height": 259 }
+			},
+			"res/shengfang04": {
+				"res/shengfang01": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang02": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang03": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang04": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang05": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang06": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang07": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang08": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang09": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang10": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang11": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang12": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang13": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang14": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang15": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang16": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang17": { "y": 0.5, "width": 210, "height": 259 },
+				"res/shengfang18": { "y": 0.5, "width": 210, "height": 259 }
+			},
+			"res/shuaguang_01": {
+				"res/shuaguang_01": { "y": 0.5, "width": 248, "height": 413 },
+				"res/shuaguang_02": { "y": 0.5, "width": 248, "height": 413 },
+				"res/shuaguang_03": { "y": 0.5, "width": 248, "height": 413 },
+				"res/shuaguang_04": { "y": 0.5, "width": 248, "height": 413 },
+				"res/shuaguang_05": { "y": 0.5, "width": 248, "height": 413 },
+				"res/shuaguang_06": { "y": 0.5, "width": 248, "height": 413 },
+				"res/shuaguang_07": { "y": 0.5, "width": 248, "height": 413 },
+				"res/shuaguang_08": { "y": 0.5, "width": 248, "height": 413 },
+				"res/shuaguang_09": { "y": 0.5, "width": 248, "height": 413 },
+				"res/shuaguang_10": { "y": 0.5, "width": 248, "height": 413 }
+			},
+			"res/xuanzhuan01": {
+				"res/xuanzhuan01": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan02": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan03": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan04": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan05": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan06": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan07": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan08": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan09": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan10": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan11": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan12": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan13": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan14": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan15": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan16": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan17": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan18": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan19": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan20": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 }
+			},
+			"res/xuanzhuan02": {
+				"res/xuanzhuan01": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan02": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan03": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan04": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan05": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan06": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan07": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan08": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan09": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan10": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan11": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan12": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan13": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan14": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan15": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan16": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan17": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan18": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan19": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan20": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 }
+			},
+			"res/xuanzhuan03": {
+				"res/xuanzhuan01": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan02": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan03": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan04": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan05": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan06": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan07": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan08": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan09": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan10": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan11": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan12": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan13": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan14": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan15": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan16": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan17": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan18": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan19": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan20": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 }
+			},
+			"res/xuanzhuan04": {
+				"res/xuanzhuan01": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan02": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan03": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan04": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan05": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan06": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan07": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan08": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan09": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan10": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan11": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan12": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan13": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan14": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan15": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan16": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan17": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan18": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan19": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan20": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 }
+			},
+			"res/xuanzhuan05": {
+				"res/xuanzhuan01": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan02": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan03": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan04": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan05": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan06": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan07": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan08": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan09": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan10": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan11": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan12": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan13": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan14": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan15": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan16": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan17": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan18": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan19": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 },
+				"res/xuanzhuan20": { "x": 0.5, "y": 0.5, "width": 249, "height": 413 }
+			}
+		}
+	}
+],
+"events": {
+	"change": {}
+},
+"animations": {
+	"card_run": {
+		"slots": {
+			"res/xuanzhuan01": {
+				"attachment": [
+					{ "name": "res/xuanzhuan01" },
+					{ "time": 0.0333, "name": "res/xuanzhuan02" },
+					{ "time": 0.0667, "name": "res/xuanzhuan03" },
+					{ "time": 0.1, "name": "res/xuanzhuan04" },
+					{ "time": 0.1333, "name": "res/xuanzhuan05" },
+					{ "time": 0.1667, "name": "res/xuanzhuan06" },
+					{ "time": 0.2, "name": "res/xuanzhuan07" },
+					{ "time": 0.2333, "name": "res/xuanzhuan08" },
+					{ "time": 0.2667, "name": "res/xuanzhuan09" },
+					{ "time": 0.3, "name": "res/xuanzhuan10" },
+					{ "time": 0.3333, "name": "res/xuanzhuan11" },
+					{ "time": 0.3667, "name": "res/xuanzhuan12" },
+					{ "time": 0.4, "name": "res/xuanzhuan13" },
+					{ "time": 0.4333, "name": "res/xuanzhuan14" },
+					{ "time": 0.4667, "name": "res/xuanzhuan15" },
+					{ "time": 0.5, "name": "res/xuanzhuan16" },
+					{ "time": 0.5333, "name": "res/xuanzhuan17" },
+					{ "time": 0.5667, "name": "res/xuanzhuan18" },
+					{ "time": 0.6, "name": "res/xuanzhuan19" },
+					{ "time": 0.6333, "name": "res/xuanzhuan20" },
+					{ "time": 0.6667, "name": "res/xuanzhuan01" }
+				]
+			},
+			"res/xuanzhuan02": {
+				"attachment": [
+					{ "name": "res/xuanzhuan16" },
+					{ "time": 0.0333, "name": "res/xuanzhuan17" },
+					{ "time": 0.0667, "name": "res/xuanzhuan18" },
+					{ "time": 0.1, "name": "res/xuanzhuan19" },
+					{ "time": 0.1333, "name": "res/xuanzhuan20" },
+					{ "time": 0.1667, "name": "res/xuanzhuan01" },
+					{ "time": 0.2, "name": "res/xuanzhuan02" },
+					{ "time": 0.2333, "name": "res/xuanzhuan03" },
+					{ "time": 0.2667, "name": "res/xuanzhuan04" },
+					{ "time": 0.3, "name": "res/xuanzhuan05" },
+					{ "time": 0.3333, "name": "res/xuanzhuan06" },
+					{ "time": 0.3667, "name": "res/xuanzhuan07" },
+					{ "time": 0.4, "name": "res/xuanzhuan08" },
+					{ "time": 0.4333, "name": "res/xuanzhuan09" },
+					{ "time": 0.4667, "name": "res/xuanzhuan10" },
+					{ "time": 0.5, "name": "res/xuanzhuan11" },
+					{ "time": 0.5333, "name": "res/xuanzhuan12" },
+					{ "time": 0.5667, "name": "res/xuanzhuan13" },
+					{ "time": 0.6, "name": "res/xuanzhuan14" },
+					{ "time": 0.6333, "name": "res/xuanzhuan15" },
+					{ "time": 0.6667, "name": "res/xuanzhuan16" }
+				]
+			},
+			"res/xuanzhuan03": {
+				"attachment": [
+					{ "name": "res/xuanzhuan08" },
+					{ "time": 0.0333, "name": "res/xuanzhuan09" },
+					{ "time": 0.0667, "name": "res/xuanzhuan10" },
+					{ "time": 0.1, "name": "res/xuanzhuan11" },
+					{ "time": 0.1333, "name": "res/xuanzhuan12" },
+					{ "time": 0.1667, "name": "res/xuanzhuan13" },
+					{ "time": 0.2, "name": "res/xuanzhuan14" },
+					{ "time": 0.2333, "name": "res/xuanzhuan15" },
+					{ "time": 0.2667, "name": "res/xuanzhuan16" },
+					{ "time": 0.3, "name": "res/xuanzhuan17" },
+					{ "time": 0.3333, "name": "res/xuanzhuan18" },
+					{ "time": 0.3667, "name": "res/xuanzhuan19" },
+					{ "time": 0.4, "name": "res/xuanzhuan20" },
+					{ "time": 0.4333, "name": "res/xuanzhuan01" },
+					{ "time": 0.4667, "name": "res/xuanzhuan02" },
+					{ "time": 0.5, "name": "res/xuanzhuan03" },
+					{ "time": 0.5333, "name": "res/xuanzhuan04" },
+					{ "time": 0.5667, "name": "res/xuanzhuan05" },
+					{ "time": 0.6, "name": "res/xuanzhuan06" },
+					{ "time": 0.6333, "name": "res/xuanzhuan07" },
+					{ "time": 0.6667, "name": "res/xuanzhuan08" }
+				]
+			},
+			"res/xuanzhuan04": {
+				"attachment": [
+					{ "name": "res/xuanzhuan12" },
+					{ "time": 0.0333, "name": "res/xuanzhuan13" },
+					{ "time": 0.0667, "name": "res/xuanzhuan14" },
+					{ "time": 0.1, "name": "res/xuanzhuan15" },
+					{ "time": 0.1333, "name": "res/xuanzhuan16" },
+					{ "time": 0.1667, "name": "res/xuanzhuan17" },
+					{ "time": 0.2, "name": "res/xuanzhuan18" },
+					{ "time": 0.2333, "name": "res/xuanzhuan19" },
+					{ "time": 0.2667, "name": "res/xuanzhuan20" },
+					{ "time": 0.3, "name": "res/xuanzhuan01" },
+					{ "time": 0.3333, "name": "res/xuanzhuan02" },
+					{ "time": 0.3667, "name": "res/xuanzhuan03" },
+					{ "time": 0.4, "name": "res/xuanzhuan04" },
+					{ "time": 0.4333, "name": "res/xuanzhuan05" },
+					{ "time": 0.4667, "name": "res/xuanzhuan06" },
+					{ "time": 0.5, "name": "res/xuanzhuan07" },
+					{ "time": 0.5333, "name": "res/xuanzhuan08" },
+					{ "time": 0.5667, "name": "res/xuanzhuan09" },
+					{ "time": 0.6, "name": "res/xuanzhuan10" },
+					{ "time": 0.6333, "name": "res/xuanzhuan11" },
+					{ "time": 0.6667, "name": "res/xuanzhuan12" }
+				]
+			},
+			"res/xuanzhuan05": {
+				"attachment": [
+					{ "name": "res/xuanzhuan18" },
+					{ "time": 0.0333, "name": "res/xuanzhuan19" },
+					{ "time": 0.0667, "name": "res/xuanzhuan20" },
+					{ "time": 0.1, "name": "res/xuanzhuan01" },
+					{ "time": 0.1333, "name": "res/xuanzhuan02" },
+					{ "time": 0.1667, "name": "res/xuanzhuan03" },
+					{ "time": 0.2, "name": "res/xuanzhuan04" },
+					{ "time": 0.2333, "name": "res/xuanzhuan05" },
+					{ "time": 0.2667, "name": "res/xuanzhuan06" },
+					{ "time": 0.3, "name": "res/xuanzhuan07" },
+					{ "time": 0.3333, "name": "res/xuanzhuan08" },
+					{ "time": 0.3667, "name": "res/xuanzhuan09" },
+					{ "time": 0.4, "name": "res/xuanzhuan10" },
+					{ "time": 0.4333, "name": "res/xuanzhuan11" },
+					{ "time": 0.4667, "name": "res/xuanzhuan12" },
+					{ "time": 0.5, "name": "res/xuanzhuan13" },
+					{ "time": 0.5333, "name": "res/xuanzhuan14" },
+					{ "time": 0.5667, "name": "res/xuanzhuan15" },
+					{ "time": 0.6, "name": "res/xuanzhuan16" },
+					{ "time": 0.6333, "name": "res/xuanzhuan17" },
+					{ "time": 0.6667, "name": "res/xuanzhuan18" }
+				]
+			}
+		}
+	},
+	"card_stop": {
+		"slots": {
+			"res/bai": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.3333, "color": "ffffff00" },
+					{ "time": 0.4, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffffff" },
+					{ "time": 0.8333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.3333, "name": "res/bai" },
+					{ "time": 1.5, "name": null }
+				]
+			},
+			"res/bai2": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.5, "color": "ffffff00" },
+					{ "time": 0.5667, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffffffff" },
+					{ "time": 1, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.5, "name": "res/bai" },
+					{ "time": 1.5, "name": null }
+				]
+			},
+			"res/bai3": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.6667, "color": "ffffff00" },
+					{ "time": 0.7333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.8333, "color": "ffffffff" },
+					{ "time": 1.1667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.6667, "name": "res/bai" },
+					{ "time": 1.5, "name": null }
+				]
+			},
+			"res/bai4": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.8333, "color": "ffffff00" },
+					{ "time": 0.9, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1, "color": "ffffffff" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.8333, "name": "res/bai" },
+					{ "time": 1.5, "name": null }
+				]
+			},
+			"res/bai5": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1, "color": "ffffff00" },
+					{ "time": 1.0667, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.1667, "color": "ffffffff" },
+					{ "time": 1.5, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": null },
+					{ "time": 1, "name": "res/bai" },
+					{ "time": 1.5, "name": null }
+				]
+			},
+			"res/xuanzhuan01": {
+				"attachment": [
+					{ "name": "res/xuanzhuan01" },
+					{ "time": 0.0333, "name": "res/xuanzhuan02" },
+					{ "time": 0.0667, "name": "res/xuanzhuan03" },
+					{ "time": 0.1, "name": "res/xuanzhuan04" },
+					{ "time": 0.1333, "name": "res/xuanzhuan05" },
+					{ "time": 0.1667, "name": "res/xuanzhuan06" },
+					{ "time": 0.2, "name": "res/xuanzhuan07" },
+					{ "time": 0.2333, "name": "res/xuanzhuan08" },
+					{ "time": 0.2667, "name": "res/xuanzhuan09" },
+					{ "time": 0.3, "name": "res/xuanzhuan10" },
+					{ "time": 0.3333, "name": "res/xuanzhuan11" },
+					{ "time": 0.3667, "name": "res/xuanzhuan12" },
+					{ "time": 0.4, "name": null },
+					{ "time": 1.5, "name": null }
+				]
+			},
+			"res/xuanzhuan02": {
+				"attachment": [
+					{ "name": "res/xuanzhuan16" },
+					{ "time": 0.0333, "name": "res/xuanzhuan17" },
+					{ "time": 0.0667, "name": "res/xuanzhuan18" },
+					{ "time": 0.1, "name": "res/xuanzhuan19" },
+					{ "time": 0.1333, "name": "res/xuanzhuan20" },
+					{ "time": 0.1667, "name": "res/xuanzhuan01" },
+					{ "time": 0.2, "name": "res/xuanzhuan02" },
+					{ "time": 0.2333, "name": "res/xuanzhuan03" },
+					{ "time": 0.2667, "name": "res/xuanzhuan04" },
+					{ "time": 0.3, "name": "res/xuanzhuan05" },
+					{ "time": 0.3333, "name": "res/xuanzhuan06" },
+					{ "time": 0.3667, "name": "res/xuanzhuan07" },
+					{ "time": 0.4, "name": "res/xuanzhuan08" },
+					{ "time": 0.4333, "name": "res/xuanzhuan09" },
+					{ "time": 0.4667, "name": "res/xuanzhuan10" },
+					{ "time": 0.5, "name": "res/xuanzhuan11" },
+					{ "time": 0.5333, "name": "res/xuanzhuan12" },
+					{ "time": 0.5667, "name": null },
+					{ "time": 1.5, "name": null }
+				]
+			},
+			"res/xuanzhuan03": {
+				"attachment": [
+					{ "name": "res/xuanzhuan08" },
+					{ "time": 0.0333, "name": "res/xuanzhuan09" },
+					{ "time": 0.0667, "name": "res/xuanzhuan10" },
+					{ "time": 0.1, "name": "res/xuanzhuan11" },
+					{ "time": 0.1333, "name": "res/xuanzhuan12" },
+					{ "time": 0.1667, "name": "res/xuanzhuan13" },
+					{ "time": 0.2, "name": "res/xuanzhuan14" },
+					{ "time": 0.2333, "name": "res/xuanzhuan15" },
+					{ "time": 0.2667, "name": "res/xuanzhuan16" },
+					{ "time": 0.3, "name": "res/xuanzhuan17" },
+					{ "time": 0.3333, "name": "res/xuanzhuan18" },
+					{ "time": 0.3667, "name": "res/xuanzhuan19" },
+					{ "time": 0.4, "name": "res/xuanzhuan20" },
+					{ "time": 0.4333, "name": "res/xuanzhuan01" },
+					{ "time": 0.4667, "name": "res/xuanzhuan02" },
+					{ "time": 0.5, "name": "res/xuanzhuan03" },
+					{ "time": 0.5333, "name": "res/xuanzhuan04" },
+					{ "time": 0.5667, "name": "res/xuanzhuan05" },
+					{ "time": 0.6, "name": "res/xuanzhuan06" },
+					{ "time": 0.6333, "name": "res/xuanzhuan07" },
+					{ "time": 0.6667, "name": "res/xuanzhuan08" },
+					{ "time": 0.7, "name": "res/xuanzhuan09" },
+					{ "time": 0.7333, "name": null },
+					{ "time": 1.5, "name": null }
+				]
+			},
+			"res/xuanzhuan04": {
+				"attachment": [
+					{ "name": "res/xuanzhuan12" },
+					{ "time": 0.0333, "name": "res/xuanzhuan13" },
+					{ "time": 0.0667, "name": "res/xuanzhuan14" },
+					{ "time": 0.1, "name": "res/xuanzhuan15" },
+					{ "time": 0.1333, "name": "res/xuanzhuan16" },
+					{ "time": 0.1667, "name": "res/xuanzhuan17" },
+					{ "time": 0.2, "name": "res/xuanzhuan18" },
+					{ "time": 0.2333, "name": "res/xuanzhuan19" },
+					{ "time": 0.2667, "name": "res/xuanzhuan20" },
+					{ "time": 0.3, "name": "res/xuanzhuan01" },
+					{ "time": 0.3333, "name": "res/xuanzhuan02" },
+					{ "time": 0.3667, "name": "res/xuanzhuan03" },
+					{ "time": 0.4, "name": "res/xuanzhuan04" },
+					{ "time": 0.4333, "name": "res/xuanzhuan05" },
+					{ "time": 0.4667, "name": "res/xuanzhuan06" },
+					{ "time": 0.5, "name": "res/xuanzhuan07" },
+					{ "time": 0.5333, "name": "res/xuanzhuan08" },
+					{ "time": 0.5667, "name": "res/xuanzhuan09" },
+					{ "time": 0.6, "name": "res/xuanzhuan10" },
+					{ "time": 0.6333, "name": "res/xuanzhuan11" },
+					{ "time": 0.6667, "name": "res/xuanzhuan12" },
+					{ "time": 0.7, "name": "res/xuanzhuan13" },
+					{ "time": 0.7333, "name": "res/xuanzhuan14" },
+					{ "time": 0.7667, "name": "res/xuanzhuan15" },
+					{ "time": 0.8, "name": "res/xuanzhuan16" },
+					{ "time": 0.8333, "name": "res/xuanzhuan17" },
+					{ "time": 0.8667, "name": "res/xuanzhuan18" },
+					{ "time": 0.9, "name": null },
+					{ "time": 1.5, "name": null }
+				]
+			},
+			"res/xuanzhuan05": {
+				"attachment": [
+					{ "name": "res/xuanzhuan18" },
+					{ "time": 0.0333, "name": "res/xuanzhuan19" },
+					{ "time": 0.0667, "name": "res/xuanzhuan20" },
+					{ "time": 0.1, "name": "res/xuanzhuan01" },
+					{ "time": 0.1333, "name": "res/xuanzhuan02" },
+					{ "time": 0.1667, "name": "res/xuanzhuan03" },
+					{ "time": 0.2, "name": "res/xuanzhuan04" },
+					{ "time": 0.2333, "name": "res/xuanzhuan05" },
+					{ "time": 0.2667, "name": "res/xuanzhuan06" },
+					{ "time": 0.3, "name": "res/xuanzhuan07" },
+					{ "time": 0.3333, "name": "res/xuanzhuan08" },
+					{ "time": 0.3667, "name": "res/xuanzhuan09" },
+					{ "time": 0.4, "name": "res/xuanzhuan10" },
+					{ "time": 0.4333, "name": "res/xuanzhuan11" },
+					{ "time": 0.4667, "name": "res/xuanzhuan12" },
+					{ "time": 0.5, "name": "res/xuanzhuan13" },
+					{ "time": 0.5333, "name": "res/xuanzhuan14" },
+					{ "time": 0.5667, "name": "res/xuanzhuan15" },
+					{ "time": 0.6, "name": "res/xuanzhuan16" },
+					{ "time": 0.6333, "name": "res/xuanzhuan17" },
+					{ "time": 0.6667, "name": "res/xuanzhuan18" },
+					{ "time": 0.7, "name": "res/xuanzhuan19" },
+					{ "time": 0.7333, "name": "res/xuanzhuan20" },
+					{ "time": 0.7667, "name": "res/xuanzhuan01" },
+					{ "time": 0.8, "name": "res/xuanzhuan02" },
+					{ "time": 0.8333, "name": "res/xuanzhuan03" },
+					{ "time": 0.8667, "name": "res/xuanzhuan04" },
+					{ "time": 0.9, "name": "res/xuanzhuan05" },
+					{ "time": 0.9333, "name": "res/xuanzhuan06" },
+					{ "time": 0.9667, "name": "res/xuanzhuan07" },
+					{ "time": 1, "name": "res/xuanzhuan08" },
+					{ "time": 1.0333, "name": "res/xuanzhuan09" },
+					{ "time": 1.0667, "name": null },
+					{ "time": 1.5, "name": null }
+				]
+			}
+		}
+	},
+	"card_up": {
+		"slots": {
+			"res/shengfang01": {
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.0333, "name": "res/shengfang01" },
+					{ "time": 0.0667, "name": "res/shengfang02" },
+					{ "time": 0.1, "name": "res/shengfang03" },
+					{ "time": 0.1333, "name": "res/shengfang04" },
+					{ "time": 0.1667, "name": "res/shengfang05" },
+					{ "time": 0.2, "name": "res/shengfang06" },
+					{ "time": 0.2333, "name": "res/shengfang07" },
+					{ "time": 0.2667, "name": "res/shengfang08" },
+					{ "time": 0.3, "name": "res/shengfang09" },
+					{ "time": 0.3333, "name": "res/shengfang10" },
+					{ "time": 0.3667, "name": "res/shengfang11" },
+					{ "time": 0.4, "name": "res/shengfang12" },
+					{ "time": 0.4333, "name": "res/shengfang13" },
+					{ "time": 0.4667, "name": "res/shengfang14" },
+					{ "time": 0.5, "name": "res/shengfang15" },
+					{ "time": 0.5333, "name": "res/shengfang16" },
+					{ "time": 0.5667, "name": "res/shengfang17" },
+					{ "time": 0.6, "name": "res/shengfang18" },
+					{ "time": 0.6333, "name": null },
+					{ "time": 0.9, "name": null }
+				]
+			},
+			"res/shengfang02": {
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.0333, "name": "res/shengfang01" },
+					{ "time": 0.0667, "name": "res/shengfang02" },
+					{ "time": 0.1, "name": "res/shengfang03" },
+					{ "time": 0.1333, "name": "res/shengfang04" },
+					{ "time": 0.1667, "name": "res/shengfang05" },
+					{ "time": 0.2, "name": "res/shengfang06" },
+					{ "time": 0.2333, "name": "res/shengfang07" },
+					{ "time": 0.2667, "name": "res/shengfang08" },
+					{ "time": 0.3, "name": "res/shengfang09" },
+					{ "time": 0.3333, "name": "res/shengfang10" },
+					{ "time": 0.3667, "name": "res/shengfang11" },
+					{ "time": 0.4, "name": "res/shengfang12" },
+					{ "time": 0.4333, "name": "res/shengfang13" },
+					{ "time": 0.4667, "name": "res/shengfang14" },
+					{ "time": 0.5, "name": "res/shengfang15" },
+					{ "time": 0.5333, "name": "res/shengfang16" },
+					{ "time": 0.5667, "name": "res/shengfang17" },
+					{ "time": 0.6, "name": "res/shengfang18" },
+					{ "time": 0.6333, "name": null },
+					{ "time": 0.9, "name": null }
+				]
+			},
+			"res/shengfang03": {
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.3, "name": "res/shengfang01" },
+					{ "time": 0.3333, "name": "res/shengfang02" },
+					{ "time": 0.3667, "name": "res/shengfang03" },
+					{ "time": 0.4, "name": "res/shengfang04" },
+					{ "time": 0.4333, "name": "res/shengfang05" },
+					{ "time": 0.4667, "name": "res/shengfang06" },
+					{ "time": 0.5, "name": "res/shengfang07" },
+					{ "time": 0.5333, "name": "res/shengfang08" },
+					{ "time": 0.5667, "name": "res/shengfang09" },
+					{ "time": 0.6, "name": "res/shengfang10" },
+					{ "time": 0.6333, "name": "res/shengfang11" },
+					{ "time": 0.6667, "name": "res/shengfang12" },
+					{ "time": 0.7, "name": "res/shengfang13" },
+					{ "time": 0.7333, "name": "res/shengfang14" },
+					{ "time": 0.7667, "name": "res/shengfang15" },
+					{ "time": 0.8, "name": "res/shengfang16" },
+					{ "time": 0.8333, "name": "res/shengfang17" },
+					{ "time": 0.8667, "name": "res/shengfang18" },
+					{ "time": 0.9, "name": null }
+				]
+			},
+			"res/shengfang04": {
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.3, "name": "res/shengfang01" },
+					{ "time": 0.3333, "name": "res/shengfang02" },
+					{ "time": 0.3667, "name": "res/shengfang03" },
+					{ "time": 0.4, "name": "res/shengfang04" },
+					{ "time": 0.4333, "name": "res/shengfang05" },
+					{ "time": 0.4667, "name": "res/shengfang06" },
+					{ "time": 0.5, "name": "res/shengfang07" },
+					{ "time": 0.5333, "name": "res/shengfang08" },
+					{ "time": 0.5667, "name": "res/shengfang09" },
+					{ "time": 0.6, "name": "res/shengfang10" },
+					{ "time": 0.6333, "name": "res/shengfang11" },
+					{ "time": 0.6667, "name": "res/shengfang12" },
+					{ "time": 0.7, "name": "res/shengfang13" },
+					{ "time": 0.7333, "name": "res/shengfang14" },
+					{ "time": 0.7667, "name": "res/shengfang15" },
+					{ "time": 0.8, "name": "res/shengfang16" },
+					{ "time": 0.8333, "name": "res/shengfang17" },
+					{ "time": 0.8667, "name": "res/shengfang18" },
+					{ "time": 0.9, "name": null }
+				]
+			},
+			"res/shuaguang_01": {
+				"attachment": [
+					{ "name": "res/shuaguang_01" },
+					{ "time": 0.0333, "name": "res/shuaguang_02" },
+					{ "time": 0.0667, "name": "res/shuaguang_03" },
+					{ "time": 0.1, "name": "res/shuaguang_04" },
+					{ "time": 0.1333, "name": "res/shuaguang_05" },
+					{ "time": 0.1667, "name": "res/shuaguang_06" },
+					{ "time": 0.2, "name": "res/shuaguang_07" },
+					{ "time": 0.2333, "name": "res/shuaguang_08" },
+					{ "time": 0.2667, "name": "res/shuaguang_09" },
+					{ "time": 0.3, "name": "res/shuaguang_10" },
+					{ "time": 0.3333, "name": null },
+					{ "time": 0.9, "name": null }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.1667, "name": "change" }
+		]
+	},
+	"deng_idle": {
+		"slots": {
+			"res/deng1": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng2": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng3": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng4": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng5": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng6": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng7": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng8": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng9": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng10": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng11": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng12": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng13": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng14": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng15": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng16": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng17": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng18": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng19": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng20": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng21": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng22": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng23": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng24": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng25": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng26": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng27": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng28": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng29": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng30": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng31": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng32": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng33": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng34": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng35": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng36": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng37": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng38": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng39": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng40": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng41": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng42": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng43": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng44": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng45": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng46": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng47": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng48": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng49": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng50": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng51": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng52": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng53": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng54": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng55": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng56": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng57": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng58": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng59": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng60": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng61": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng62": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng63": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng64": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng65": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng66": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng67": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng68": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng69": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng70": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng71": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng72": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng73": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng74": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng75": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng76": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng77": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng78": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng79": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng80": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng81": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng82": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng83": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng84": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng85": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng86": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng87": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng88": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng89": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng90": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng91": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng92": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng93": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng94": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng95": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng96": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng97": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng98": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng99": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng100": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng101": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.2333, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea84ff" },
+					{ "time": 0.7, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng102": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2333, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff4d" },
+					{ "time": 0.7, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng103": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.2333, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffea8400" },
+					{ "time": 0.7, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			},
+			"res/deng104": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.2333, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.4667, "color": "ffffff00" },
+					{ "time": 0.7, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.9333, "name": "res/deng" }
+				]
+			}
+		}
+	},
+	"deng_run": {
+		"slots": {
+			"res/deng1": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng2": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng3": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng4": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng5": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng6": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng7": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng8": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng9": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng10": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng11": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng12": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng13": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng14": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng15": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng16": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng17": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng18": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng19": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng20": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng21": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng22": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng23": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng24": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng25": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng26": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng27": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng28": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng29": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng30": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng31": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng32": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng33": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng34": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng35": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng36": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng37": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng38": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng39": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng40": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng41": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng42": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng43": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng44": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng45": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng46": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng47": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng48": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng49": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng50": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng51": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng52": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng53": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng54": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng55": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng56": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng57": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng58": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng59": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng60": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng61": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng62": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng63": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng64": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng65": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng66": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng67": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng68": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng69": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng70": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng71": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng72": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng73": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng74": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng75": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng76": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng77": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng78": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng79": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng80": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng81": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng82": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng83": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng84": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng85": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng86": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng87": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng88": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng89": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng90": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng91": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng92": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng93": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng94": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng95": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng96": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng97": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng98": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng99": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng100": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng101": {
+				"rgba": [
+					{ "color": "ffea8400" },
+					{ "time": 0.0667, "color": "ffea84ff", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea84ff" },
+					{ "time": 0.2, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea8400" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng102": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.0667, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff4d" },
+					{ "time": 0.2, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng103": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.0667, "color": "ffea8400", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			},
+			"res/deng104": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.0667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.1333, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d", "curve": "stepped" },
+					{ "time": 0.2667, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2667, "name": "res/deng" }
+				]
+			}
+		}
+	},
+	"deng_stop": {
+		"slots": {
+			"res/deng1": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng2": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng3": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng4": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng5": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng6": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng7": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng8": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng9": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng10": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng11": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng12": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng13": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng14": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng15": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng16": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng17": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng18": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng19": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng20": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng21": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng22": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng23": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng24": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng25": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng26": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng27": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng28": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng29": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng30": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng31": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng32": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng33": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng34": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng35": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng36": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng37": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng38": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng39": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng40": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng41": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng42": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng43": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng44": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng45": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng46": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng47": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng48": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng49": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng50": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng51": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng52": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng53": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng54": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng55": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng56": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng57": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng58": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng59": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng60": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng61": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng62": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng63": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng64": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng65": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng66": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng67": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng68": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng69": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng70": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng71": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng72": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng73": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng74": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng75": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng76": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng77": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng78": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng79": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng80": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng81": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng82": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng83": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng84": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng85": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng86": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng87": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng88": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng89": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng90": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng91": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng92": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng93": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng94": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng95": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng96": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng97": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng98": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng99": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng100": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng101": {
+				"rgba": [
+					{ "color": "ffea84ff" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84ff" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng102": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng103": {
+				"rgba": [
+					{ "color": "ffea84fa" },
+					{ "time": 0.1, "color": "ffea8400" },
+					{ "time": 0.2, "color": "ffea84fa" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			},
+			"res/deng104": {
+				"rgba": [
+					{ "color": "ffffff4d" },
+					{ "time": 0.1, "color": "ffffff00" },
+					{ "time": 0.2, "color": "ffffff4d" }
+				],
+				"attachment": [
+					{ "name": "res/deng" },
+					{ "time": 0.2, "name": "res/deng" }
+				]
+			}
+		}
+	}
+}
+}

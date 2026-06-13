@@ -1,0 +1,78 @@
+{
+"skeleton": {
+	"hash": "MpgYVFGyPhg",
+	"spine": "4.0.64",
+	"x": -52,
+	"y": -52,
+	"width": 104,
+	"height": 104,
+	"images": "",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root" }
+],
+"slots": [
+	{ "name": "res/klq1", "bone": "bone", "attachment": "res/klq16", "blend": "screen" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"res/klq1": {
+				"res/klq1": { "width": 104, "height": 104 },
+				"res/klq2": { "width": 104, "height": 104 },
+				"res/klq3": { "width": 104, "height": 104 },
+				"res/klq4": { "width": 104, "height": 104 },
+				"res/klq5": { "width": 104, "height": 104 },
+				"res/klq6": { "width": 104, "height": 104 },
+				"res/klq7": { "width": 104, "height": 104 },
+				"res/klq8": { "width": 104, "height": 104 },
+				"res/klq9": { "width": 104, "height": 104 },
+				"res/klq10": { "width": 104, "height": 104 },
+				"res/klq11": { "width": 104, "height": 104 },
+				"res/klq12": { "width": 104, "height": 104 },
+				"res/klq13": { "width": 104, "height": 104 },
+				"res/klq14": { "width": 104, "height": 104 },
+				"res/klq15": { "width": 104, "height": 104 },
+				"res/klq16": { "width": 104, "height": 104 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"res/klq1": {
+				"attachment": [
+					{ "name": "res/klq1" },
+					{ "time": 0.0667, "name": "res/klq2" },
+					{ "time": 0.1333, "name": "res/klq3" },
+					{ "time": 0.2, "name": "res/klq4" },
+					{ "time": 0.2667, "name": "res/klq5" },
+					{ "time": 0.3333, "name": "res/klq6" },
+					{ "time": 0.4, "name": "res/klq7" },
+					{ "time": 0.4667, "name": "res/klq8" },
+					{ "time": 0.5333, "name": "res/klq9" },
+					{ "time": 0.6, "name": "res/klq10" },
+					{ "time": 0.6667, "name": "res/klq11" },
+					{ "time": 0.7333, "name": "res/klq12" },
+					{ "time": 0.8, "name": "res/klq13" },
+					{ "time": 0.8667, "name": "res/klq14" },
+					{ "time": 0.9333, "name": "res/klq15" },
+					{ "time": 1, "name": "res/klq16" }
+				]
+			}
+		},
+		"bones": {
+			"bone": {
+				"scale": [
+					{ "x": 1.05, "y": 1.05, "curve": "stepped" },
+					{ "time": 1, "x": 1.05, "y": 1.05 }
+				]
+			}
+		}
+	}
+}
+}

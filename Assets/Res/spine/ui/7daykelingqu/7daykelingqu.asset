@@ -1,0 +1,78 @@
+{
+"skeleton": {
+	"hash": "BAEZF2/yfVg",
+	"spine": "4.0.64",
+	"x": -116,
+	"y": -75,
+	"width": 232,
+	"height": 151,
+	"images": "./res/",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root" },
+	{ "name": "bone2", "parent": "root" }
+],
+"slots": [
+	{ "name": "7daykelingqu_01", "bone": "bone", "color": "ffffff29", "attachment": "7daykelingqu_01" },
+	{ "name": "7daykelingqu_02", "bone": "bone", "color": "ffffff32", "attachment": "7daykelingqu_01", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"7daykelingqu_01": {
+				"7daykelingqu_01": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_02": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_03": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_04": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_05": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_06": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_07": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_08": { "y": 0.5, "width": 232, "height": 151 }
+			},
+			"7daykelingqu_02": {
+				"7daykelingqu_01": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_02": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_03": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_04": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_05": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_06": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_07": { "y": 0.5, "width": 232, "height": 151 },
+				"7daykelingqu_08": { "y": 0.5, "width": 232, "height": 151 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"7daykelingqu_01": {
+				"attachment": [
+					{ "name": "7daykelingqu_01" },
+					{ "time": 0.0667, "name": "7daykelingqu_02" },
+					{ "time": 0.1333, "name": "7daykelingqu_03" },
+					{ "time": 0.2, "name": "7daykelingqu_04" },
+					{ "time": 0.2667, "name": "7daykelingqu_05" },
+					{ "time": 0.3333, "name": "7daykelingqu_06" },
+					{ "time": 0.4, "name": "7daykelingqu_07" },
+					{ "time": 0.4667, "name": "7daykelingqu_08" }
+				]
+			},
+			"7daykelingqu_02": {
+				"attachment": [
+					{ "name": "7daykelingqu_01" },
+					{ "time": 0.0667, "name": "7daykelingqu_02" },
+					{ "time": 0.1333, "name": "7daykelingqu_03" },
+					{ "time": 0.2, "name": "7daykelingqu_04" },
+					{ "time": 0.2667, "name": "7daykelingqu_05" },
+					{ "time": 0.3333, "name": "7daykelingqu_06" },
+					{ "time": 0.4, "name": "7daykelingqu_07" },
+					{ "time": 0.4667, "name": "7daykelingqu_08" }
+				]
+			}
+		}
+	}
+}
+}

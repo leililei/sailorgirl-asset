@@ -1,0 +1,70 @@
+{
+"skeleton": {
+	"hash": "th4Lohr/AG0",
+	"spine": "4.0.64",
+	"x": -14,
+	"y": -14,
+	"width": 29,
+	"height": 29,
+	"images": "./res/",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root" }
+],
+"slots": [
+	{ "name": "up_01", "bone": "bone", "blend": "screen" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"up_01": {
+				"up_01": { "width": 42, "height": 42 },
+				"up_02": { "width": 42, "height": 42 },
+				"up_03": { "width": 42, "height": 42 },
+				"up_04": { "width": 42, "height": 42 },
+				"up_05": { "width": 42, "height": 42 },
+				"up_06": { "width": 42, "height": 42 },
+				"up_07": { "width": 42, "height": 42 },
+				"up_08": { "width": 42, "height": 42 },
+				"up_09": { "width": 42, "height": 42 },
+				"up_10": { "width": 42, "height": 42 },
+				"up_11": { "width": 42, "height": 42 },
+				"up_12": { "width": 42, "height": 42 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"up_01": {
+				"attachment": [
+					{ "name": "up_01" },
+					{ "time": 0.0667, "name": "up_02" },
+					{ "time": 0.1333, "name": "up_03" },
+					{ "time": 0.2, "name": "up_04" },
+					{ "time": 0.2667, "name": "up_05" },
+					{ "time": 0.3333, "name": "up_06" },
+					{ "time": 0.4, "name": "up_07" },
+					{ "time": 0.4667, "name": "up_08" },
+					{ "time": 0.5333, "name": "up_09" },
+					{ "time": 0.6, "name": "up_10" },
+					{ "time": 0.6667, "name": "up_11" },
+					{ "time": 0.7333, "name": "up_12" }
+				]
+			}
+		},
+		"bones": {
+			"bone": {
+				"translate": [
+					{ "y": 1.5, "curve": "stepped" },
+					{ "time": 0.7333, "y": 1.5 }
+				]
+			}
+		}
+	}
+}
+}

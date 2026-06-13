@@ -1,0 +1,84 @@
+{
+"skeleton": {
+	"hash": "08EmBvRy6Nk",
+	"spine": "4.0.64",
+	"x": -2254.79,
+	"y": -2112.55,
+	"width": 3981,
+	"height": 3572,
+	"images": "./res/",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "black", "parent": "root", "x": -264.79, "y": -326.55 },
+	{ "name": "bone", "parent": "root" }
+],
+"slots": [
+	{ "name": "bg", "bone": "bone" },
+	{ "name": "heihua", "bone": "black", "attachment": "heihua" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"heihua": {
+				"heihua": { "x": 0.5, "width": 3981, "height": 3572 }
+			}
+		}
+	}
+],
+"animations": {
+	"idle": {
+		"slots": {
+			"heihua": {
+				"attachment": [
+					{ "name": "heihua" },
+					{ "time": 0.3333, "name": "heihua" }
+				]
+			}
+		}
+	},
+	"level": {
+		"slots": {
+			"heihua": {
+				"attachment": [
+					{ "name": "heihua" },
+					{ "time": 0.3333, "name": "heihua" }
+				]
+			}
+		},
+		"bones": {
+			"black": {
+				"rotate": [
+					{ "value": -3.21, "curve": "stepped" },
+					{ "time": 0.3333, "value": -3.21 }
+				],
+				"translate": [
+					{ "x": 221.06, "y": 213.15, "curve": "stepped" },
+					{ "time": 0.3333, "x": 221.06, "y": 213.15 }
+				],
+				"scale": [
+					{ "x": 0.47, "y": 0.47, "curve": "stepped" },
+					{ "time": 0.3333, "x": 0.47, "y": 0.47 }
+				]
+			},
+			"bone": {
+				"translate": [
+					{ "x": 602.83 }
+				]
+			}
+		}
+	},
+	"touch": {
+		"slots": {
+			"heihua": {
+				"attachment": [
+					{ "name": "heihua" },
+					{ "time": 0.3333, "name": "heihua" }
+				]
+			}
+		}
+	}
+}
+}

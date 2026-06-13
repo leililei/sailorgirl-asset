@@ -1,0 +1,77 @@
+{
+"skeleton": { "hash": "0B7OxJVWm6A", "spine": "4.0.64", "images": "./res/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root" },
+	{ "name": "bone3", "parent": "root" }
+],
+"slots": [
+	{ "name": "guangkaxiangqing_01", "bone": "bone", "blend": "additive" },
+	{ "name": "shou", "bone": "bone3" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"guangkaxiangqing_01": {
+				"guangkaxiangqing_01": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_02": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_03": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_04": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_05": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_06": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_07": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_08": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_09": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_10": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_11": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_12": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_13": { "x": 0.5, "width": 129, "height": 139 },
+				"guangkaxiangqing_14": { "x": 0.5, "width": 129, "height": 139 }
+			},
+			"shou": {
+				"shou": { "x": 0.5, "y": 0.5, "width": 77, "height": 67 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"guangkaxiangqing_01": {
+				"attachment": [
+					{ "name": "guangkaxiangqing_01" },
+					{ "time": 0.0667, "name": "guangkaxiangqing_02" },
+					{ "time": 0.1333, "name": "guangkaxiangqing_03" },
+					{ "time": 0.2, "name": "guangkaxiangqing_04" },
+					{ "time": 0.2667, "name": "guangkaxiangqing_05" },
+					{ "time": 0.3333, "name": "guangkaxiangqing_06" },
+					{ "time": 0.4, "name": "guangkaxiangqing_07" },
+					{ "time": 0.4667, "name": "guangkaxiangqing_08" },
+					{ "time": 0.5333, "name": "guangkaxiangqing_09" },
+					{ "time": 0.6, "name": "guangkaxiangqing_10" },
+					{ "time": 0.6667, "name": "guangkaxiangqing_11" },
+					{ "time": 0.7333, "name": "guangkaxiangqing_12" },
+					{ "time": 0.8, "name": "guangkaxiangqing_13" },
+					{ "time": 0.8667, "name": "guangkaxiangqing_14" }
+				]
+			},
+			"shou": {
+				"attachment": [
+					{ "name": "shou" },
+					{ "time": 0.8667, "name": "shou" }
+				]
+			}
+		},
+		"bones": {
+			"bone3": {
+				"translate": [
+					{ "x": 61.95, "y": -16.44 },
+					{ "time": 0.3333, "x": 53.1, "y": -16.44 },
+					{ "time": 0.8667, "x": 61.95, "y": -16.44 }
+				]
+			}
+		}
+	}
+}
+}

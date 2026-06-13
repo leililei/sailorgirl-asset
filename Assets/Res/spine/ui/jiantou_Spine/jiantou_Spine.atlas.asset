@@ -1,0 +1,15 @@
+jiantou_Spine.png
+size:674,674
+filter:Linear,Linear
+res/daoju
+bounds:155,542,158,130
+offsets:0,1,158,131
+res/di
+bounds:2,362,670,178
+offsets:0,1,670,179
+res/jiantou
+bounds:2,628,44,47
+rotate:90
+res/mubiao
+bounds:51,614,102,58
+offsets:0,0,102,59

@@ -1,0 +1,74 @@
+{
+"skeleton": {
+	"hash": "ieC0/4PY0Lg",
+	"spine": "4.0.64",
+	"x": -2008.68,
+	"y": -1079.25,
+	"width": 4068.68,
+	"height": 2256,
+	"images": "",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "black", "parent": "root", "x": 379.71, "y": -137.05 }
+],
+"slots": [
+	{ "name": "bg", "bone": "root" },
+	{ "name": "res/black", "bone": "black", "attachment": "res/black" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"res/black": {
+				"res/black": { "x": -442.89, "y": 185.79, "width": 3891, "height": 2256 }
+			}
+		}
+	}
+],
+"animations": {
+	"idle": {
+		"slots": {
+			"res/black": {
+				"attachment": [
+					{ "name": "res/black" },
+					{ "time": 0.3333, "name": "res/black" }
+				]
+			}
+		}
+	},
+	"level": {
+		"slots": {
+			"res/black": {
+				"attachment": [
+					{ "name": "res/black" },
+					{ "time": 0.3333, "name": "res/black" }
+				]
+			}
+		},
+		"bones": {
+			"black": {
+				"translate": [
+					{ "x": 153.48, "y": -41.76, "curve": "stepped" },
+					{ "time": 0.3333, "x": 153.48, "y": -41.76 }
+				],
+				"scale": [
+					{ "x": 0.6, "y": 0.6, "curve": "stepped" },
+					{ "time": 0.3333, "x": 0.6, "y": 0.6 }
+				]
+			}
+		}
+	},
+	"touch": {
+		"slots": {
+			"res/black": {
+				"attachment": [
+					{ "name": "res/black" },
+					{ "time": 0.3333, "name": "res/black" }
+				]
+			}
+		}
+	}
+}
+}

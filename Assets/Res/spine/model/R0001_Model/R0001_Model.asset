@@ -1,0 +1,813 @@
+{
+"skeleton": {
+	"hash": "WGmeCKOEwSk",
+	"spine": "4.0.64",
+	"x": -128,
+	"y": -128,
+	"width": 256,
+	"height": 256,
+	"images": "./res/",
+	"audio": "D:/工作文件/2025.11/texiao"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "Effect", "parent": "root", "scaleX": 1.25, "scaleY": 1.25 },
+	{ "name": "lan", "parent": "Effect", "scaleX": 1.7, "scaleY": 1.7 },
+	{ "name": "lan2", "parent": "lan" },
+	{ "name": "icon", "parent": "root" },
+	{ "name": "lan3", "parent": "lan" },
+	{ "name": "lan7", "parent": "lan", "y": -200.49, "scaleX": 2.0875, "scaleY": 2.0875 }
+],
+"slots": [
+	{ "name": "andi_lan_00", "bone": "lan3" },
+	{ "name": "icon", "bone": "icon", "attachment": "R001_Q" },
+	{ "name": "lan_00", "bone": "lan2" },
+	{ "name": "yy", "bone": "lan7" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"andi_lan_00": {
+				"andi_lan_00": { "width": 200, "height": 200 },
+				"andi_lan_01": { "width": 200, "height": 200 },
+				"andi_lan_02": { "width": 200, "height": 200 },
+				"andi_lan_03": { "width": 200, "height": 200 },
+				"andi_lan_04": { "width": 200, "height": 200 },
+				"andi_lan_05": { "width": 200, "height": 200 },
+				"andi_lan_06": { "width": 200, "height": 200 },
+				"andi_lan_07": { "width": 200, "height": 200 },
+				"andi_lan_08": { "width": 200, "height": 200 },
+				"andi_lan_09": { "width": 200, "height": 200 },
+				"andi_lan_10": { "width": 200, "height": 200 },
+				"andi_lan_11": { "width": 200, "height": 200 },
+				"andi_lan_12": { "width": 200, "height": 200 },
+				"andi_lan_13": { "width": 200, "height": 200 },
+				"andi_lan_14": { "width": 200, "height": 200 },
+				"andi_lan_15": { "width": 200, "height": 200 },
+				"andi_lan_16": { "width": 200, "height": 200 },
+				"andi_lan_17": { "width": 200, "height": 200 },
+				"andi_lan_18": { "width": 200, "height": 200 },
+				"andi_lan_19": { "width": 200, "height": 200 }
+			},
+			"icon": {
+				"R001_Q": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 128, -128, -128, -128, -128, 128, 128, 128 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 256,
+					"height": 256
+				}
+			},
+			"lan_00": {
+				"lan_00": { "width": 200, "height": 200 },
+				"lan_01": { "width": 200, "height": 200 },
+				"lan_02": { "width": 200, "height": 200 },
+				"lan_03": { "width": 200, "height": 200 },
+				"lan_04": { "width": 200, "height": 200 },
+				"lan_05": { "width": 200, "height": 200 },
+				"lan_06": { "width": 200, "height": 200 },
+				"lan_07": { "width": 200, "height": 200 },
+				"lan_08": { "width": 200, "height": 200 },
+				"lan_09": { "width": 200, "height": 200 },
+				"lan_10": { "width": 200, "height": 200 },
+				"lan_11": { "width": 200, "height": 200 },
+				"lan_12": { "width": 200, "height": 200 },
+				"lan_13": { "width": 200, "height": 200 },
+				"lan_14": { "width": 200, "height": 200 },
+				"lan_15": { "width": 200, "height": 200 },
+				"lan_16": { "width": 200, "height": 200 },
+				"lan_17": { "width": 200, "height": 200 },
+				"lan_18": { "width": 200, "height": 200 },
+				"lan_19": { "width": 200, "height": 200 }
+			},
+			"yy": {
+				"yy": { "x": 0.24, "width": 123, "height": 36 }
+			}
+		}
+	}
+],
+"events": {
+	"dandao": {},
+	"Modelappear": {}
+},
+"animations": {
+	"attack_forward": {
+		"slots": {
+			"andi_lan_00": {
+				"attachment": [
+					{ "name": "andi_lan_00" },
+					{ "time": 0.0333, "name": "andi_lan_01" },
+					{ "time": 0.0667, "name": "andi_lan_02" },
+					{ "time": 0.1, "name": "andi_lan_03" },
+					{ "time": 0.1333, "name": "andi_lan_04" },
+					{ "time": 0.1667, "name": "andi_lan_05" },
+					{ "time": 0.2, "name": "andi_lan_06" },
+					{ "time": 0.2333, "name": "andi_lan_07" },
+					{ "time": 0.2667, "name": "andi_lan_08" },
+					{ "time": 0.3, "name": "andi_lan_09" },
+					{ "time": 0.3333, "name": "andi_lan_10" },
+					{ "time": 0.3667, "name": "andi_lan_11" },
+					{ "time": 0.4, "name": "andi_lan_12" },
+					{ "time": 0.4333, "name": "andi_lan_13" },
+					{ "time": 0.4667, "name": "andi_lan_14" },
+					{ "time": 0.5, "name": "andi_lan_15" },
+					{ "time": 0.5333, "name": "andi_lan_16" },
+					{ "time": 0.5667, "name": "andi_lan_17" },
+					{ "time": 0.6, "name": "andi_lan_18" },
+					{ "time": 0.6333, "name": "andi_lan_19" },
+					{ "time": 0.6667, "name": "andi_lan_00" }
+				]
+			},
+			"lan_00": {
+				"attachment": [
+					{ "name": "lan_00" },
+					{ "time": 0.0333, "name": "lan_01" },
+					{ "time": 0.0667, "name": "lan_02" },
+					{ "time": 0.1, "name": "lan_03" },
+					{ "time": 0.1333, "name": "lan_04" },
+					{ "time": 0.1667, "name": "lan_05" },
+					{ "time": 0.2, "name": "lan_06" },
+					{ "time": 0.2333, "name": "lan_07" },
+					{ "time": 0.2667, "name": "lan_08" },
+					{ "time": 0.3, "name": "lan_09" },
+					{ "time": 0.3333, "name": "lan_10" },
+					{ "time": 0.3667, "name": "lan_11" },
+					{ "time": 0.4, "name": "lan_12" },
+					{ "time": 0.4333, "name": "lan_13" },
+					{ "time": 0.4667, "name": "lan_14" },
+					{ "time": 0.5, "name": "lan_15" },
+					{ "time": 0.5333, "name": "lan_16" },
+					{ "time": 0.5667, "name": "lan_17" },
+					{ "time": 0.6, "name": "lan_18" },
+					{ "time": 0.6333, "name": "lan_19" },
+					{ "time": 0.6667, "name": "lan_00" }
+				]
+			},
+			"yy": {
+				"attachment": [
+					{ "name": "yy" },
+					{ "time": 0.6667, "name": "yy" }
+				]
+			}
+		},
+		"bones": {
+			"lan7": {
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 0.91, "y": 0.91 },
+					{ "time": 0.6667 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "dandao" }
+		]
+	},
+	"attack_reverse": {
+		"slots": {
+			"andi_lan_00": {
+				"attachment": [
+					{ "name": "andi_lan_00" },
+					{ "time": 0.0333, "name": "andi_lan_01" },
+					{ "time": 0.0667, "name": "andi_lan_02" },
+					{ "time": 0.1, "name": "andi_lan_03" },
+					{ "time": 0.1333, "name": "andi_lan_04" },
+					{ "time": 0.1667, "name": "andi_lan_05" },
+					{ "time": 0.2, "name": "andi_lan_06" },
+					{ "time": 0.2333, "name": "andi_lan_07" },
+					{ "time": 0.2667, "name": "andi_lan_08" },
+					{ "time": 0.3, "name": "andi_lan_09" },
+					{ "time": 0.3333, "name": "andi_lan_10" },
+					{ "time": 0.3667, "name": "andi_lan_11" },
+					{ "time": 0.4, "name": "andi_lan_12" },
+					{ "time": 0.4333, "name": "andi_lan_13" },
+					{ "time": 0.4667, "name": "andi_lan_14" },
+					{ "time": 0.5, "name": "andi_lan_15" },
+					{ "time": 0.5333, "name": "andi_lan_16" },
+					{ "time": 0.5667, "name": "andi_lan_17" },
+					{ "time": 0.6, "name": "andi_lan_18" },
+					{ "time": 0.6333, "name": "andi_lan_19" },
+					{ "time": 0.6667, "name": "andi_lan_00" }
+				]
+			},
+			"lan_00": {
+				"attachment": [
+					{ "name": "lan_00" },
+					{ "time": 0.0333, "name": "lan_01" },
+					{ "time": 0.0667, "name": "lan_02" },
+					{ "time": 0.1, "name": "lan_03" },
+					{ "time": 0.1333, "name": "lan_04" },
+					{ "time": 0.1667, "name": "lan_05" },
+					{ "time": 0.2, "name": "lan_06" },
+					{ "time": 0.2333, "name": "lan_07" },
+					{ "time": 0.2667, "name": "lan_08" },
+					{ "time": 0.3, "name": "lan_09" },
+					{ "time": 0.3333, "name": "lan_10" },
+					{ "time": 0.3667, "name": "lan_11" },
+					{ "time": 0.4, "name": "lan_12" },
+					{ "time": 0.4333, "name": "lan_13" },
+					{ "time": 0.4667, "name": "lan_14" },
+					{ "time": 0.5, "name": "lan_15" },
+					{ "time": 0.5333, "name": "lan_16" },
+					{ "time": 0.5667, "name": "lan_17" },
+					{ "time": 0.6, "name": "lan_18" },
+					{ "time": 0.6333, "name": "lan_19" },
+					{ "time": 0.6667, "name": "lan_00" }
+				]
+			},
+			"yy": {
+				"attachment": [
+					{ "name": "yy" },
+					{ "time": 0.6667, "name": "yy" }
+				]
+			}
+		},
+		"bones": {
+			"lan7": {
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 0.91, "y": 0.91 },
+					{ "time": 0.6667 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "dandao" }
+		]
+	},
+	"attack_stand": {
+		"slots": {
+			"andi_lan_00": {
+				"attachment": [
+					{ "name": "andi_lan_00" },
+					{ "time": 0.0333, "name": "andi_lan_01" },
+					{ "time": 0.0667, "name": "andi_lan_02" },
+					{ "time": 0.1, "name": "andi_lan_03" },
+					{ "time": 0.1333, "name": "andi_lan_04" },
+					{ "time": 0.1667, "name": "andi_lan_05" },
+					{ "time": 0.2, "name": "andi_lan_06" },
+					{ "time": 0.2333, "name": "andi_lan_07" },
+					{ "time": 0.2667, "name": "andi_lan_08" },
+					{ "time": 0.3, "name": "andi_lan_09" },
+					{ "time": 0.3333, "name": "andi_lan_10" },
+					{ "time": 0.3667, "name": "andi_lan_11" },
+					{ "time": 0.4, "name": "andi_lan_12" },
+					{ "time": 0.4333, "name": "andi_lan_13" },
+					{ "time": 0.4667, "name": "andi_lan_14" },
+					{ "time": 0.5, "name": "andi_lan_15" },
+					{ "time": 0.5333, "name": "andi_lan_16" },
+					{ "time": 0.5667, "name": "andi_lan_17" },
+					{ "time": 0.6, "name": "andi_lan_18" },
+					{ "time": 0.6333, "name": "andi_lan_19" },
+					{ "time": 0.6667, "name": "andi_lan_00" }
+				]
+			},
+			"lan_00": {
+				"attachment": [
+					{ "name": "lan_00" },
+					{ "time": 0.0333, "name": "lan_01" },
+					{ "time": 0.0667, "name": "lan_02" },
+					{ "time": 0.1, "name": "lan_03" },
+					{ "time": 0.1333, "name": "lan_04" },
+					{ "time": 0.1667, "name": "lan_05" },
+					{ "time": 0.2, "name": "lan_06" },
+					{ "time": 0.2333, "name": "lan_07" },
+					{ "time": 0.2667, "name": "lan_08" },
+					{ "time": 0.3, "name": "lan_09" },
+					{ "time": 0.3333, "name": "lan_10" },
+					{ "time": 0.3667, "name": "lan_11" },
+					{ "time": 0.4, "name": "lan_12" },
+					{ "time": 0.4333, "name": "lan_13" },
+					{ "time": 0.4667, "name": "lan_14" },
+					{ "time": 0.5, "name": "lan_15" },
+					{ "time": 0.5333, "name": "lan_16" },
+					{ "time": 0.5667, "name": "lan_17" },
+					{ "time": 0.6, "name": "lan_18" },
+					{ "time": 0.6333, "name": "lan_19" },
+					{ "time": 0.6667, "name": "lan_00" }
+				]
+			},
+			"yy": {
+				"attachment": [
+					{ "name": "yy" },
+					{ "time": 0.6667, "name": "yy" }
+				]
+			}
+		},
+		"bones": {
+			"lan7": {
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 0.91, "y": 0.91 },
+					{ "time": 0.6667 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "dandao" }
+		]
+	},
+	"die": {
+		"slots": {
+			"andi_lan_00": {
+				"attachment": [
+					{ "name": "andi_lan_00" },
+					{ "time": 0.0333, "name": "andi_lan_01" },
+					{ "time": 0.0667, "name": "andi_lan_02" },
+					{ "time": 0.1, "name": "andi_lan_03" },
+					{ "time": 0.1333, "name": "andi_lan_04" },
+					{ "time": 0.1667, "name": "andi_lan_05" },
+					{ "time": 0.2, "name": "andi_lan_06" },
+					{ "time": 0.2333, "name": "andi_lan_07" },
+					{ "time": 0.2667, "name": "andi_lan_08" },
+					{ "time": 0.3, "name": "andi_lan_09" },
+					{ "time": 0.3333, "name": "andi_lan_10" },
+					{ "time": 0.3667, "name": "andi_lan_11" },
+					{ "time": 0.4, "name": "andi_lan_12" },
+					{ "time": 0.4333, "name": "andi_lan_13" },
+					{ "time": 0.4667, "name": "andi_lan_14" },
+					{ "time": 0.5, "name": "andi_lan_15" },
+					{ "time": 0.5333, "name": "andi_lan_16" },
+					{ "time": 0.5667, "name": "andi_lan_17" },
+					{ "time": 0.6, "name": "andi_lan_18" },
+					{ "time": 0.6333, "name": "andi_lan_19" },
+					{ "time": 0.6667, "name": "andi_lan_00" }
+				]
+			},
+			"lan_00": {
+				"attachment": [
+					{ "name": "lan_00" },
+					{ "time": 0.0333, "name": "lan_01" },
+					{ "time": 0.0667, "name": "lan_02" },
+					{ "time": 0.1, "name": "lan_03" },
+					{ "time": 0.1333, "name": "lan_04" },
+					{ "time": 0.1667, "name": "lan_05" },
+					{ "time": 0.2, "name": "lan_06" },
+					{ "time": 0.2333, "name": "lan_07" },
+					{ "time": 0.2667, "name": "lan_08" },
+					{ "time": 0.3, "name": "lan_09" },
+					{ "time": 0.3333, "name": "lan_10" },
+					{ "time": 0.3667, "name": "lan_11" },
+					{ "time": 0.4, "name": "lan_12" },
+					{ "time": 0.4333, "name": "lan_13" },
+					{ "time": 0.4667, "name": "lan_14" },
+					{ "time": 0.5, "name": "lan_15" },
+					{ "time": 0.5333, "name": "lan_16" },
+					{ "time": 0.5667, "name": "lan_17" },
+					{ "time": 0.6, "name": "lan_18" },
+					{ "time": 0.6333, "name": "lan_19" },
+					{ "time": 0.6667, "name": "lan_00" }
+				]
+			},
+			"yy": {
+				"attachment": [
+					{ "name": "yy" },
+					{ "time": 0.6667, "name": "yy" }
+				]
+			}
+		},
+		"bones": {
+			"lan7": {
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 0.91, "y": 0.91 },
+					{ "time": 0.6667 }
+				]
+			}
+		}
+	},
+	"idle": {
+		"slots": {
+			"andi_lan_00": {
+				"attachment": [
+					{ "name": "andi_lan_00" },
+					{ "time": 0.0333, "name": "andi_lan_01" },
+					{ "time": 0.0667, "name": "andi_lan_02" },
+					{ "time": 0.1, "name": "andi_lan_03" },
+					{ "time": 0.1333, "name": "andi_lan_04" },
+					{ "time": 0.1667, "name": "andi_lan_05" },
+					{ "time": 0.2, "name": "andi_lan_06" },
+					{ "time": 0.2333, "name": "andi_lan_07" },
+					{ "time": 0.2667, "name": "andi_lan_08" },
+					{ "time": 0.3, "name": "andi_lan_09" },
+					{ "time": 0.3333, "name": "andi_lan_10" },
+					{ "time": 0.3667, "name": "andi_lan_11" },
+					{ "time": 0.4, "name": "andi_lan_12" },
+					{ "time": 0.4333, "name": "andi_lan_13" },
+					{ "time": 0.4667, "name": "andi_lan_14" },
+					{ "time": 0.5, "name": "andi_lan_15" },
+					{ "time": 0.5333, "name": "andi_lan_16" },
+					{ "time": 0.5667, "name": "andi_lan_17" },
+					{ "time": 0.6, "name": "andi_lan_18" },
+					{ "time": 0.6333, "name": "andi_lan_19" },
+					{ "time": 0.6667, "name": "andi_lan_00" }
+				]
+			},
+			"lan_00": {
+				"attachment": [
+					{ "name": "lan_00" },
+					{ "time": 0.0333, "name": "lan_01" },
+					{ "time": 0.0667, "name": "lan_02" },
+					{ "time": 0.1, "name": "lan_03" },
+					{ "time": 0.1333, "name": "lan_04" },
+					{ "time": 0.1667, "name": "lan_05" },
+					{ "time": 0.2, "name": "lan_06" },
+					{ "time": 0.2333, "name": "lan_07" },
+					{ "time": 0.2667, "name": "lan_08" },
+					{ "time": 0.3, "name": "lan_09" },
+					{ "time": 0.3333, "name": "lan_10" },
+					{ "time": 0.3667, "name": "lan_11" },
+					{ "time": 0.4, "name": "lan_12" },
+					{ "time": 0.4333, "name": "lan_13" },
+					{ "time": 0.4667, "name": "lan_14" },
+					{ "time": 0.5, "name": "lan_15" },
+					{ "time": 0.5333, "name": "lan_16" },
+					{ "time": 0.5667, "name": "lan_17" },
+					{ "time": 0.6, "name": "lan_18" },
+					{ "time": 0.6333, "name": "lan_19" },
+					{ "time": 0.6667, "name": "lan_00" }
+				]
+			},
+			"yy": {
+				"attachment": [
+					{ "name": "yy" },
+					{ "time": 0.6667, "name": "yy" }
+				]
+			}
+		},
+		"bones": {
+			"lan7": {
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 0.91, "y": 0.91 },
+					{ "time": 0.6667 }
+				]
+			}
+		}
+	},
+	"Modelappear": {
+		"slots": {
+			"andi_lan_00": {
+				"attachment": [
+					{ "name": "andi_lan_00" },
+					{ "time": 0.0333, "name": "andi_lan_01" },
+					{ "time": 0.0667, "name": "andi_lan_02" },
+					{ "time": 0.1, "name": "andi_lan_03" },
+					{ "time": 0.1333, "name": "andi_lan_04" },
+					{ "time": 0.1667, "name": "andi_lan_05" },
+					{ "time": 0.2, "name": "andi_lan_06" },
+					{ "time": 0.2333, "name": "andi_lan_07" },
+					{ "time": 0.2667, "name": "andi_lan_08" },
+					{ "time": 0.3, "name": "andi_lan_09" },
+					{ "time": 0.3333, "name": "andi_lan_10" },
+					{ "time": 0.3667, "name": "andi_lan_11" },
+					{ "time": 0.4, "name": "andi_lan_12" },
+					{ "time": 0.4333, "name": "andi_lan_13" },
+					{ "time": 0.4667, "name": "andi_lan_14" },
+					{ "time": 0.5, "name": "andi_lan_15" },
+					{ "time": 0.5333, "name": "andi_lan_16" },
+					{ "time": 0.5667, "name": "andi_lan_17" },
+					{ "time": 0.6, "name": "andi_lan_18" },
+					{ "time": 0.6333, "name": "andi_lan_19" },
+					{ "time": 0.6667, "name": "andi_lan_00" }
+				]
+			},
+			"lan_00": {
+				"attachment": [
+					{ "name": "lan_00" },
+					{ "time": 0.0333, "name": "lan_01" },
+					{ "time": 0.0667, "name": "lan_02" },
+					{ "time": 0.1, "name": "lan_03" },
+					{ "time": 0.1333, "name": "lan_04" },
+					{ "time": 0.1667, "name": "lan_05" },
+					{ "time": 0.2, "name": "lan_06" },
+					{ "time": 0.2333, "name": "lan_07" },
+					{ "time": 0.2667, "name": "lan_08" },
+					{ "time": 0.3, "name": "lan_09" },
+					{ "time": 0.3333, "name": "lan_10" },
+					{ "time": 0.3667, "name": "lan_11" },
+					{ "time": 0.4, "name": "lan_12" },
+					{ "time": 0.4333, "name": "lan_13" },
+					{ "time": 0.4667, "name": "lan_14" },
+					{ "time": 0.5, "name": "lan_15" },
+					{ "time": 0.5333, "name": "lan_16" },
+					{ "time": 0.5667, "name": "lan_17" },
+					{ "time": 0.6, "name": "lan_18" },
+					{ "time": 0.6333, "name": "lan_19" },
+					{ "time": 0.6667, "name": "lan_00" }
+				]
+			},
+			"yy": {
+				"attachment": [
+					{ "name": "yy" },
+					{ "time": 0.6667, "name": "yy" }
+				]
+			}
+		},
+		"bones": {
+			"lan7": {
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 0.91, "y": 0.91 },
+					{ "time": 0.6667 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.0333, "name": "Modelappear" }
+		]
+	},
+	"run1_forward": {
+		"slots": {
+			"andi_lan_00": {
+				"attachment": [
+					{ "name": "andi_lan_00" },
+					{ "time": 0.0333, "name": "andi_lan_01" },
+					{ "time": 0.0667, "name": "andi_lan_02" },
+					{ "time": 0.1, "name": "andi_lan_03" },
+					{ "time": 0.1333, "name": "andi_lan_04" },
+					{ "time": 0.1667, "name": "andi_lan_05" },
+					{ "time": 0.2, "name": "andi_lan_06" },
+					{ "time": 0.2333, "name": "andi_lan_07" },
+					{ "time": 0.2667, "name": "andi_lan_08" },
+					{ "time": 0.3, "name": "andi_lan_09" },
+					{ "time": 0.3333, "name": "andi_lan_10" },
+					{ "time": 0.3667, "name": "andi_lan_11" },
+					{ "time": 0.4, "name": "andi_lan_12" },
+					{ "time": 0.4333, "name": "andi_lan_13" },
+					{ "time": 0.4667, "name": "andi_lan_14" },
+					{ "time": 0.5, "name": "andi_lan_15" },
+					{ "time": 0.5333, "name": "andi_lan_16" },
+					{ "time": 0.5667, "name": "andi_lan_17" },
+					{ "time": 0.6, "name": "andi_lan_18" },
+					{ "time": 0.6333, "name": "andi_lan_19" },
+					{ "time": 0.6667, "name": "andi_lan_00" }
+				]
+			},
+			"lan_00": {
+				"attachment": [
+					{ "name": "lan_00" },
+					{ "time": 0.0333, "name": "lan_01" },
+					{ "time": 0.0667, "name": "lan_02" },
+					{ "time": 0.1, "name": "lan_03" },
+					{ "time": 0.1333, "name": "lan_04" },
+					{ "time": 0.1667, "name": "lan_05" },
+					{ "time": 0.2, "name": "lan_06" },
+					{ "time": 0.2333, "name": "lan_07" },
+					{ "time": 0.2667, "name": "lan_08" },
+					{ "time": 0.3, "name": "lan_09" },
+					{ "time": 0.3333, "name": "lan_10" },
+					{ "time": 0.3667, "name": "lan_11" },
+					{ "time": 0.4, "name": "lan_12" },
+					{ "time": 0.4333, "name": "lan_13" },
+					{ "time": 0.4667, "name": "lan_14" },
+					{ "time": 0.5, "name": "lan_15" },
+					{ "time": 0.5333, "name": "lan_16" },
+					{ "time": 0.5667, "name": "lan_17" },
+					{ "time": 0.6, "name": "lan_18" },
+					{ "time": 0.6333, "name": "lan_19" },
+					{ "time": 0.6667, "name": "lan_00" }
+				]
+			},
+			"yy": {
+				"attachment": [
+					{ "name": "yy" },
+					{ "time": 0.6667, "name": "yy" }
+				]
+			}
+		},
+		"bones": {
+			"lan7": {
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 0.91, "y": 0.91 },
+					{ "time": 0.6667 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "dandao" }
+		]
+	},
+	"run1_reverse": {
+		"slots": {
+			"andi_lan_00": {
+				"attachment": [
+					{ "name": "andi_lan_00" },
+					{ "time": 0.0333, "name": "andi_lan_01" },
+					{ "time": 0.0667, "name": "andi_lan_02" },
+					{ "time": 0.1, "name": "andi_lan_03" },
+					{ "time": 0.1333, "name": "andi_lan_04" },
+					{ "time": 0.1667, "name": "andi_lan_05" },
+					{ "time": 0.2, "name": "andi_lan_06" },
+					{ "time": 0.2333, "name": "andi_lan_07" },
+					{ "time": 0.2667, "name": "andi_lan_08" },
+					{ "time": 0.3, "name": "andi_lan_09" },
+					{ "time": 0.3333, "name": "andi_lan_10" },
+					{ "time": 0.3667, "name": "andi_lan_11" },
+					{ "time": 0.4, "name": "andi_lan_12" },
+					{ "time": 0.4333, "name": "andi_lan_13" },
+					{ "time": 0.4667, "name": "andi_lan_14" },
+					{ "time": 0.5, "name": "andi_lan_15" },
+					{ "time": 0.5333, "name": "andi_lan_16" },
+					{ "time": 0.5667, "name": "andi_lan_17" },
+					{ "time": 0.6, "name": "andi_lan_18" },
+					{ "time": 0.6333, "name": "andi_lan_19" },
+					{ "time": 0.6667, "name": "andi_lan_00" }
+				]
+			},
+			"lan_00": {
+				"attachment": [
+					{ "name": "lan_00" },
+					{ "time": 0.0333, "name": "lan_01" },
+					{ "time": 0.0667, "name": "lan_02" },
+					{ "time": 0.1, "name": "lan_03" },
+					{ "time": 0.1333, "name": "lan_04" },
+					{ "time": 0.1667, "name": "lan_05" },
+					{ "time": 0.2, "name": "lan_06" },
+					{ "time": 0.2333, "name": "lan_07" },
+					{ "time": 0.2667, "name": "lan_08" },
+					{ "time": 0.3, "name": "lan_09" },
+					{ "time": 0.3333, "name": "lan_10" },
+					{ "time": 0.3667, "name": "lan_11" },
+					{ "time": 0.4, "name": "lan_12" },
+					{ "time": 0.4333, "name": "lan_13" },
+					{ "time": 0.4667, "name": "lan_14" },
+					{ "time": 0.5, "name": "lan_15" },
+					{ "time": 0.5333, "name": "lan_16" },
+					{ "time": 0.5667, "name": "lan_17" },
+					{ "time": 0.6, "name": "lan_18" },
+					{ "time": 0.6333, "name": "lan_19" },
+					{ "time": 0.6667, "name": "lan_00" }
+				]
+			},
+			"yy": {
+				"attachment": [
+					{ "name": "yy" },
+					{ "time": 0.6667, "name": "yy" }
+				]
+			}
+		},
+		"bones": {
+			"lan7": {
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 0.91, "y": 0.91 },
+					{ "time": 0.6667 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "dandao" }
+		]
+	},
+	"run2_forward": {
+		"slots": {
+			"andi_lan_00": {
+				"attachment": [
+					{ "name": "andi_lan_00" },
+					{ "time": 0.0333, "name": "andi_lan_01" },
+					{ "time": 0.0667, "name": "andi_lan_02" },
+					{ "time": 0.1, "name": "andi_lan_03" },
+					{ "time": 0.1333, "name": "andi_lan_04" },
+					{ "time": 0.1667, "name": "andi_lan_05" },
+					{ "time": 0.2, "name": "andi_lan_06" },
+					{ "time": 0.2333, "name": "andi_lan_07" },
+					{ "time": 0.2667, "name": "andi_lan_08" },
+					{ "time": 0.3, "name": "andi_lan_09" },
+					{ "time": 0.3333, "name": "andi_lan_10" },
+					{ "time": 0.3667, "name": "andi_lan_11" },
+					{ "time": 0.4, "name": "andi_lan_12" },
+					{ "time": 0.4333, "name": "andi_lan_13" },
+					{ "time": 0.4667, "name": "andi_lan_14" },
+					{ "time": 0.5, "name": "andi_lan_15" },
+					{ "time": 0.5333, "name": "andi_lan_16" },
+					{ "time": 0.5667, "name": "andi_lan_17" },
+					{ "time": 0.6, "name": "andi_lan_18" },
+					{ "time": 0.6333, "name": "andi_lan_19" },
+					{ "time": 0.6667, "name": "andi_lan_00" }
+				]
+			},
+			"lan_00": {
+				"attachment": [
+					{ "name": "lan_00" },
+					{ "time": 0.0333, "name": "lan_01" },
+					{ "time": 0.0667, "name": "lan_02" },
+					{ "time": 0.1, "name": "lan_03" },
+					{ "time": 0.1333, "name": "lan_04" },
+					{ "time": 0.1667, "name": "lan_05" },
+					{ "time": 0.2, "name": "lan_06" },
+					{ "time": 0.2333, "name": "lan_07" },
+					{ "time": 0.2667, "name": "lan_08" },
+					{ "time": 0.3, "name": "lan_09" },
+					{ "time": 0.3333, "name": "lan_10" },
+					{ "time": 0.3667, "name": "lan_11" },
+					{ "time": 0.4, "name": "lan_12" },
+					{ "time": 0.4333, "name": "lan_13" },
+					{ "time": 0.4667, "name": "lan_14" },
+					{ "time": 0.5, "name": "lan_15" },
+					{ "time": 0.5333, "name": "lan_16" },
+					{ "time": 0.5667, "name": "lan_17" },
+					{ "time": 0.6, "name": "lan_18" },
+					{ "time": 0.6333, "name": "lan_19" },
+					{ "time": 0.6667, "name": "lan_00" }
+				]
+			},
+			"yy": {
+				"attachment": [
+					{ "name": "yy" },
+					{ "time": 0.6667, "name": "yy" }
+				]
+			}
+		},
+		"bones": {
+			"lan7": {
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 0.91, "y": 0.91 },
+					{ "time": 0.6667 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "dandao" }
+		]
+	},
+	"run2_reverse": {
+		"slots": {
+			"andi_lan_00": {
+				"attachment": [
+					{ "name": "andi_lan_00" },
+					{ "time": 0.0333, "name": "andi_lan_01" },
+					{ "time": 0.0667, "name": "andi_lan_02" },
+					{ "time": 0.1, "name": "andi_lan_03" },
+					{ "time": 0.1333, "name": "andi_lan_04" },
+					{ "time": 0.1667, "name": "andi_lan_05" },
+					{ "time": 0.2, "name": "andi_lan_06" },
+					{ "time": 0.2333, "name": "andi_lan_07" },
+					{ "time": 0.2667, "name": "andi_lan_08" },
+					{ "time": 0.3, "name": "andi_lan_09" },
+					{ "time": 0.3333, "name": "andi_lan_10" },
+					{ "time": 0.3667, "name": "andi_lan_11" },
+					{ "time": 0.4, "name": "andi_lan_12" },
+					{ "time": 0.4333, "name": "andi_lan_13" },
+					{ "time": 0.4667, "name": "andi_lan_14" },
+					{ "time": 0.5, "name": "andi_lan_15" },
+					{ "time": 0.5333, "name": "andi_lan_16" },
+					{ "time": 0.5667, "name": "andi_lan_17" },
+					{ "time": 0.6, "name": "andi_lan_18" },
+					{ "time": 0.6333, "name": "andi_lan_19" },
+					{ "time": 0.6667, "name": "andi_lan_00" }
+				]
+			},
+			"lan_00": {
+				"attachment": [
+					{ "name": "lan_00" },
+					{ "time": 0.0333, "name": "lan_01" },
+					{ "time": 0.0667, "name": "lan_02" },
+					{ "time": 0.1, "name": "lan_03" },
+					{ "time": 0.1333, "name": "lan_04" },
+					{ "time": 0.1667, "name": "lan_05" },
+					{ "time": 0.2, "name": "lan_06" },
+					{ "time": 0.2333, "name": "lan_07" },
+					{ "time": 0.2667, "name": "lan_08" },
+					{ "time": 0.3, "name": "lan_09" },
+					{ "time": 0.3333, "name": "lan_10" },
+					{ "time": 0.3667, "name": "lan_11" },
+					{ "time": 0.4, "name": "lan_12" },
+					{ "time": 0.4333, "name": "lan_13" },
+					{ "time": 0.4667, "name": "lan_14" },
+					{ "time": 0.5, "name": "lan_15" },
+					{ "time": 0.5333, "name": "lan_16" },
+					{ "time": 0.5667, "name": "lan_17" },
+					{ "time": 0.6, "name": "lan_18" },
+					{ "time": 0.6333, "name": "lan_19" },
+					{ "time": 0.6667, "name": "lan_00" }
+				]
+			},
+			"yy": {
+				"attachment": [
+					{ "name": "yy" },
+					{ "time": 0.6667, "name": "yy" }
+				]
+			}
+		},
+		"bones": {
+			"lan7": {
+				"scale": [
+					{},
+					{ "time": 0.3333, "x": 0.91, "y": 0.91 },
+					{ "time": 0.6667 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "dandao" }
+		]
+	}
+}
+}

@@ -1,0 +1,81 @@
+{
+"skeleton": { "hash": "hul+XAT/SRo", "spine": "4.0.64", "images": "./res/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "kelingqu", "parent": "root" }
+],
+"slots": [
+	{ "name": "zgg01", "bone": "kelingqu", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"zgg01": {
+				"zgg01": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg02": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg03": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg04": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg05": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg06": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg07": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg08": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg09": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg10": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg11": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg12": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg13": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg14": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg15": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg16": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg17": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg18": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg19": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg20": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg21": { "y": 0.5, "width": 74, "height": 73 },
+				"zgg22": { "y": 0.5, "width": 74, "height": 73 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"zgg01": {
+				"attachment": [
+					{ "name": "zgg01" },
+					{ "time": 0.0667, "name": "zgg02" },
+					{ "time": 0.1333, "name": "zgg03" },
+					{ "time": 0.2, "name": "zgg04" },
+					{ "time": 0.2667, "name": "zgg05" },
+					{ "time": 0.3333, "name": "zgg06" },
+					{ "time": 0.4, "name": "zgg07" },
+					{ "time": 0.4667, "name": "zgg08" },
+					{ "time": 0.5333, "name": "zgg09" },
+					{ "time": 0.6, "name": "zgg10" },
+					{ "time": 0.6667, "name": "zgg11" },
+					{ "time": 0.7333, "name": "zgg12" },
+					{ "time": 0.8, "name": "zgg13" },
+					{ "time": 0.8667, "name": "zgg14" },
+					{ "time": 0.9333, "name": "zgg15" },
+					{ "time": 1, "name": "zgg16" },
+					{ "time": 1.0667, "name": "zgg17" },
+					{ "time": 1.1333, "name": "zgg18" },
+					{ "time": 1.2, "name": "zgg19" },
+					{ "time": 1.2667, "name": "zgg20" },
+					{ "time": 1.3333, "name": "zgg21" },
+					{ "time": 1.4, "name": "zgg22" }
+				]
+			}
+		},
+		"bones": {
+			"kelingqu": {
+				"scale": [
+					{ "x": 1.3, "y": 1.3, "curve": "stepped" },
+					{ "time": 1.4, "x": 1.3, "y": 1.3 }
+				]
+			}
+		}
+	}
+}
+}

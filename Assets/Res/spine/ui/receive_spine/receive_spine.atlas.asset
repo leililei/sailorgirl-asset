@@ -1,0 +1,8 @@
+receive_spine.png
+size:220,220
+filter:Linear,Linear
+res/q1
+bounds:2,104,110,114
+res/q2
+bounds:2,2,100,104
+rotate:90

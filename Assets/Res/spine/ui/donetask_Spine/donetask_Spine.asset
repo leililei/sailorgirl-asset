@@ -1,0 +1,87 @@
+{
+"skeleton": { "hash": "PTnDsW1Bl7E", "spine": "4.0.64", "images": "./res/", "audio": "D:/ROGEL項目/UI動畫/任務領取完成" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root", "x": 427.56 },
+	{ "name": "bone2", "parent": "root", "x": 7, "y": -1.5 },
+	{ "name": "bone4", "parent": "root" }
+],
+"slots": [
+	{ "name": "zhedang", "bone": "bone4" },
+	{ "name": "g", "bone": "bone2" },
+	{ "name": "l_01", "bone": "bone", "blend": "screen" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"g": {
+				"g": { "y": 0.5, "width": 1274, "height": 275 }
+			},
+			"l_01": {
+				"l_02": { "width": 303, "height": 283 },
+				"l_03": { "width": 303, "height": 283 },
+				"l_04": { "width": 303, "height": 283 },
+				"l_05": { "path": "l_04", "x": 0.5, "y": 0.5, "width": 303, "height": 283 }
+			},
+			"zhedang": {
+				"zhedang": { "y": 0.5, "width": 1154, "height": 175 }
+			}
+		}
+	}
+],
+"events": {
+	"xiaoshi": {}
+},
+"animations": {
+	"task_Spine": {
+		"slots": {
+			"g": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2667, "color": "ffffffff" },
+					{ "time": 0.4333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "g" }
+				]
+			},
+			"l_01": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2667, "color": "ffffffff" },
+					{ "time": 0.4333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "l_02" },
+					{ "time": 0.1333, "name": "l_03" },
+					{ "time": 0.2667, "name": "l_04" },
+					{ "time": 0.4333, "name": "l_05" }
+				]
+			},
+			"zhedang": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.2667, "color": "ffffffff" },
+					{ "time": 0.4333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "zhedang" },
+					{ "time": 0.4333, "name": "zhedang" }
+				]
+			}
+		},
+		"bones": {
+			"bone": {
+				"scale": [
+					{},
+					{ "time": 0.4333, "x": 1.5, "y": 1.5 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "xiaoshi" }
+		]
+	}
+}
+}

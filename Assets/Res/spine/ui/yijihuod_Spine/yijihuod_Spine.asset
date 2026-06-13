@@ -1,0 +1,45 @@
+{
+"skeleton": { "hash": "ThHwdYXCfkU", "spine": "4.0.64", "images": "./res/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root" }
+],
+"slots": [
+	{ "name": "yijihuo", "bone": "bone" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"yijihuo": {
+				"yijihuo": { "x": 0.5, "y": 0.5, "width": 173, "height": 173 }
+			}
+		}
+	}
+],
+"animations": {
+	"yijihuod_Spine": {
+		"slots": {
+			"yijihuo": {
+				"attachment": [
+					{ "name": "yijihuo" },
+					{ "time": 2, "name": "yijihuo" }
+				]
+			}
+		},
+		"bones": {
+			"bone": {
+				"rotate": [
+					{},
+					{ "time": 2, "value": 360 }
+				],
+				"scale": [
+					{},
+					{ "time": 1, "x": 1.15, "y": 1.15 },
+					{ "time": 2 }
+				]
+			}
+		}
+	}
+}
+}

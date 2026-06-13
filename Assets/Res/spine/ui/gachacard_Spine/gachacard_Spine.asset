@@ -1,0 +1,49 @@
+{
+"skeleton": { "hash": "C//bpGlvvAI", "spine": "4.0.64", "images": "./res/", "audio": "D:/ROGEL項目/UI動畫/gacha年卡" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root" }
+],
+"slots": [
+	{ "name": "card1", "bone": "bone", "color": "ce7effc3", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"card1": {
+				"card1": { "x": 0.5, "y": 0.5, "width": 1149, "height": 413 },
+				"card2": { "x": 0.5, "y": 0.5, "width": 1149, "height": 413 },
+				"card3": { "x": 0.5, "y": 0.5, "width": 1149, "height": 413 },
+				"card4": { "x": 0.5, "y": 0.5, "width": 1149, "height": 413 },
+				"card5": { "x": 0.5, "y": 0.5, "width": 1149, "height": 413 },
+				"card6": { "x": 0.5, "y": 0.5, "width": 1149, "height": 413 },
+				"card7": { "x": 0.5, "y": 0.5, "width": 1149, "height": 413 },
+				"card8": { "x": 0.5, "y": 0.5, "width": 1149, "height": 413 }
+			}
+		}
+	}
+],
+"animations": {
+	"gachacard_Spine": {
+		"slots": {
+			"card1": {
+				"rgba": [
+					{ "color": "ce7effba", "curve": "stepped" },
+					{ "time": 0.7, "color": "ce7effba" }
+				],
+				"attachment": [
+					{ "name": "card1" },
+					{ "time": 0.1, "name": "card2" },
+					{ "time": 0.2, "name": "card3" },
+					{ "time": 0.3, "name": "card4" },
+					{ "time": 0.4, "name": "card5" },
+					{ "time": 0.5, "name": "card6" },
+					{ "time": 0.6, "name": "card7" },
+					{ "time": 0.7, "name": "card8" }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,80 @@
+{
+"skeleton": {
+	"hash": "/T6dostXctk",
+	"spine": "4.0.64",
+	"x": -246.5,
+	"y": -84.5,
+	"width": 493,
+	"height": 169,
+	"images": "",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root", "x": 3.94, "y": -2.95 }
+],
+"slots": [
+	{ "name": "gacha_btn4", "bone": "root" },
+	{ "name": "res/anniu01", "bone": "bone", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"res/anniu01": {
+				"res/anniu01": { "width": 490, "height": 164 },
+				"res/anniu02": { "width": 490, "height": 164 },
+				"res/anniu03": { "width": 490, "height": 164 },
+				"res/anniu04": { "width": 490, "height": 164 },
+				"res/anniu05": { "width": 490, "height": 164 },
+				"res/anniu06": { "width": 490, "height": 164 },
+				"res/anniu07": { "width": 490, "height": 164 },
+				"res/anniu08": { "width": 490, "height": 164 },
+				"res/anniu09": { "width": 490, "height": 164 },
+				"res/anniu10": { "width": 490, "height": 164 },
+				"res/anniu11": { "width": 490, "height": 164 },
+				"res/anniu12": { "width": 490, "height": 164 },
+				"res/anniu13": { "width": 490, "height": 164 },
+				"res/anniu14": { "width": 490, "height": 164 },
+				"res/anniu15": { "width": 490, "height": 164 },
+				"res/anniu16": { "width": 490, "height": 164 },
+				"res/anniu17": { "width": 490, "height": 164 },
+				"res/anniu18": { "width": 490, "height": 164 },
+				"res/anniu19": { "width": 490, "height": 164 },
+				"res/anniu20": { "width": 490, "height": 164 }
+			}
+		}
+	}
+],
+"animations": {
+	"idle": {
+		"slots": {
+			"res/anniu01": {
+				"attachment": [
+					{ "name": "res/anniu01" },
+					{ "time": 0.0667, "name": "res/anniu02" },
+					{ "time": 0.1333, "name": "res/anniu03" },
+					{ "time": 0.2, "name": "res/anniu04" },
+					{ "time": 0.2667, "name": "res/anniu05" },
+					{ "time": 0.3333, "name": "res/anniu06" },
+					{ "time": 0.4, "name": "res/anniu07" },
+					{ "time": 0.4667, "name": "res/anniu08" },
+					{ "time": 0.5333, "name": "res/anniu09" },
+					{ "time": 0.6, "name": "res/anniu10" },
+					{ "time": 0.6667, "name": "res/anniu11" },
+					{ "time": 0.7333, "name": "res/anniu12" },
+					{ "time": 0.8, "name": "res/anniu13" },
+					{ "time": 0.8667, "name": "res/anniu14" },
+					{ "time": 0.9333, "name": "res/anniu15" },
+					{ "time": 1, "name": "res/anniu16" },
+					{ "time": 1.0667, "name": "res/anniu17" },
+					{ "time": 1.1333, "name": "res/anniu18" },
+					{ "time": 1.2, "name": "res/anniu19" },
+					{ "time": 1.2667, "name": "res/anniu20" },
+					{ "time": 1.3333, "name": "res/anniu01" }
+				]
+			}
+		}
+	}
+}
+}

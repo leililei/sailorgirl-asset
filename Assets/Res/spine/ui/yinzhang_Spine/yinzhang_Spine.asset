@@ -1,0 +1,56 @@
+{
+"skeleton": { "hash": "2iwpkNW3EMI", "spine": "4.0.64", "images": "./res/", "audio": "D:/ROGEL項目/UI動畫/yinzhang" },
+"bones": [
+	{ "name": "yinzhang" }
+],
+"slots": [
+	{ "name": "yinzhang_1", "bone": "yinzhang", "color": "ffb0efff", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"yinzhang_1": {
+				"yinzhang_01": { "width": 80, "height": 80 },
+				"yinzhang_02": { "width": 80, "height": 80 },
+				"yinzhang_03": { "width": 80, "height": 80 },
+				"yinzhang_04": { "width": 80, "height": 80 },
+				"yinzhang_05": { "width": 80, "height": 80 },
+				"yinzhang_06": { "width": 80, "height": 80 },
+				"yinzhang_07": { "width": 80, "height": 80 },
+				"yinzhang_08": { "width": 80, "height": 80 },
+				"yinzhang_09": { "width": 80, "height": 80 },
+				"yinzhang_10": { "width": 80, "height": 80 },
+				"yinzhang_11": { "width": 80, "height": 80 },
+				"yinzhang_12": { "width": 80, "height": 80 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"yinzhang_1": {
+				"rgba": [
+					{ "color": "e072caff", "curve": "stepped" },
+					{ "time": 0.7333, "color": "e072caff" }
+				],
+				"attachment": [
+					{ "name": "yinzhang_01" },
+					{ "time": 0.0667, "name": "yinzhang_02" },
+					{ "time": 0.1333, "name": "yinzhang_03" },
+					{ "time": 0.2, "name": "yinzhang_04" },
+					{ "time": 0.2667, "name": "yinzhang_05" },
+					{ "time": 0.3333, "name": "yinzhang_06" },
+					{ "time": 0.4, "name": "yinzhang_07" },
+					{ "time": 0.4667, "name": "yinzhang_08" },
+					{ "time": 0.5333, "name": "yinzhang_09" },
+					{ "time": 0.6, "name": "yinzhang_10" },
+					{ "time": 0.6667, "name": "yinzhang_11" },
+					{ "time": 0.7333, "name": "yinzhang_12" }
+				]
+			}
+		}
+	}
+}
+}

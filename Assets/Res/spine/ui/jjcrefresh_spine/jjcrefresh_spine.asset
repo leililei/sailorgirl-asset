@@ -1,0 +1,212 @@
+{
+"skeleton": {
+	"hash": "IzJx4bhvMsE",
+	"spine": "4.0.64",
+	"x": -2223.47,
+	"y": -950.98,
+	"width": 2800,
+	"height": 1280,
+	"images": "",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "rx", "parent": "root", "scaleX": 2, "scaleY": 2 },
+	{ "name": "fz", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "微信图片_20250712174803_502", "bone": "root" },
+	{ "name": "res/rx01", "bone": "rx", "blend": "additive" },
+	{ "name": "res/fz01", "bone": "fz", "color": "ffffff66" },
+	{ "name": "res/fz02", "bone": "fz", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"res/fz01": {
+				"res/fz01": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz02": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz03": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz04": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz05": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz06": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz07": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz08": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz09": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz10": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz11": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz12": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz13": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz14": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz15": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz16": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz17": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz18": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz19": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz20": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz21": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz22": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz23": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz24": { "x": 0.5, "width": 495, "height": 180 }
+			},
+			"res/fz02": {
+				"res/fz01": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz02": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz03": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz04": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz05": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz06": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz07": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz08": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz09": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz10": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz11": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz12": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz13": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz14": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz15": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz16": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz17": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz18": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz19": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz20": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz21": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz22": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz23": { "x": 0.5, "width": 495, "height": 180 },
+				"res/fz24": { "x": 0.5, "width": 495, "height": 180 }
+			},
+			"res/rx01": {
+				"res/rx01": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx02": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx03": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx04": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx05": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx06": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx07": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx08": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx09": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx10": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx11": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx12": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx13": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx14": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx15": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx16": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx17": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx18": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx19": { "x": 0.5, "width": 415, "height": 102 },
+				"res/rx20": { "x": 0.5, "width": 415, "height": 102 }
+			}
+		}
+	}
+],
+"events": {
+	"appear": {}
+},
+"animations": {
+	"appear": {
+		"slots": {
+			"res/fz01": {
+				"rgba": [
+					{ "color": "ffffff66", "curve": "stepped" },
+					{ "time": 0.5333, "color": "ffffff66" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.5333, "name": "res/fz01" },
+					{ "time": 0.5667, "name": "res/fz02" },
+					{ "time": 0.6, "name": "res/fz03" },
+					{ "time": 0.6333, "name": "res/fz04" },
+					{ "time": 0.6667, "name": "res/fz05" },
+					{ "time": 0.7, "name": "res/fz06" },
+					{ "time": 0.7333, "name": "res/fz07" },
+					{ "time": 0.7667, "name": "res/fz08" },
+					{ "time": 0.8, "name": "res/fz09" },
+					{ "time": 0.8333, "name": "res/fz10" },
+					{ "time": 0.8667, "name": "res/fz11" },
+					{ "time": 0.9, "name": "res/fz12" },
+					{ "time": 0.9333, "name": "res/fz13" },
+					{ "time": 0.9667, "name": "res/fz14" },
+					{ "time": 1, "name": "res/fz15" },
+					{ "time": 1.0333, "name": "res/fz16" },
+					{ "time": 1.0667, "name": "res/fz17" },
+					{ "time": 1.1, "name": "res/fz18" },
+					{ "time": 1.1333, "name": "res/fz19" },
+					{ "time": 1.1667, "name": "res/fz20" },
+					{ "time": 1.2, "name": "res/fz21" },
+					{ "time": 1.2333, "name": "res/fz22" },
+					{ "time": 1.2667, "name": "res/fz23" },
+					{ "time": 1.3, "name": "res/fz24" },
+					{ "time": 1.3333, "name": null }
+				]
+			},
+			"res/fz02": {
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.5333, "name": "res/fz01" },
+					{ "time": 0.5667, "name": "res/fz02" },
+					{ "time": 0.6, "name": "res/fz03" },
+					{ "time": 0.6333, "name": "res/fz04" },
+					{ "time": 0.6667, "name": "res/fz05" },
+					{ "time": 0.7, "name": "res/fz06" },
+					{ "time": 0.7333, "name": "res/fz07" },
+					{ "time": 0.7667, "name": "res/fz08" },
+					{ "time": 0.8, "name": "res/fz09" },
+					{ "time": 0.8333, "name": "res/fz10" },
+					{ "time": 0.8667, "name": "res/fz11" },
+					{ "time": 0.9, "name": "res/fz12" },
+					{ "time": 0.9333, "name": "res/fz13" },
+					{ "time": 0.9667, "name": "res/fz14" },
+					{ "time": 1, "name": "res/fz15" },
+					{ "time": 1.0333, "name": "res/fz16" },
+					{ "time": 1.0667, "name": "res/fz17" },
+					{ "time": 1.1, "name": "res/fz18" },
+					{ "time": 1.1333, "name": "res/fz19" },
+					{ "time": 1.1667, "name": "res/fz20" },
+					{ "time": 1.2, "name": "res/fz21" },
+					{ "time": 1.2333, "name": "res/fz22" },
+					{ "time": 1.2667, "name": "res/fz23" },
+					{ "time": 1.3, "name": "res/fz24" },
+					{ "time": 1.3333, "name": null }
+				]
+			},
+			"res/rx01": {
+				"rgba": [
+					{ "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.6333, "color": "ffffffff" },
+					{ "time": 1, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.3333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "res/rx01" },
+					{ "time": 0.0333, "name": "res/rx02" },
+					{ "time": 0.0667, "name": "res/rx03" },
+					{ "time": 0.1, "name": "res/rx04" },
+					{ "time": 0.1333, "name": "res/rx05" },
+					{ "time": 0.1667, "name": "res/rx06" },
+					{ "time": 0.2, "name": "res/rx07" },
+					{ "time": 0.2333, "name": "res/rx08" },
+					{ "time": 0.2667, "name": "res/rx09" },
+					{ "time": 0.3, "name": "res/rx10" },
+					{ "time": 0.3333, "name": "res/rx11" },
+					{ "time": 0.3667, "name": "res/rx12" },
+					{ "time": 0.4, "name": "res/rx13" },
+					{ "time": 0.4333, "name": "res/rx14" },
+					{ "time": 0.4667, "name": "res/rx15" },
+					{ "time": 0.5, "name": "res/rx16" },
+					{ "time": 0.5333, "name": "res/rx17" },
+					{ "time": 0.5667, "name": "res/rx18" },
+					{ "time": 0.6, "name": "res/rx19" },
+					{ "time": 0.6333, "name": "res/rx20" },
+					{ "time": 1.3333, "name": null }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.6333, "name": "appear" }
+		]
+	}
+}
+}

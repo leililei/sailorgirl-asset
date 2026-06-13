@@ -1,0 +1,166 @@
+{
+"skeleton": { "hash": "ABDHH8yn1a0", "spine": "4.0.64", "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "box", "parent": "root" },
+	{ "name": "box1", "parent": "box", "x": -0.91, "y": 40.41 },
+	{ "name": "box2", "parent": "box", "x": -3.59, "y": 44.76 }
+],
+"slots": [
+	{ "name": "res/box1", "bone": "box" },
+	{ "name": "res/box1_01", "bone": "box1", "color": "fffbf4d4" },
+	{ "name": "res/box1_02", "bone": "box1", "color": "fffbf491", "blend": "additive" },
+	{ "name": "res/box2_01", "bone": "box2", "color": "ffffff5a" },
+	{ "name": "res/box2_02", "bone": "box2", "color": "ffffffcf", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"res/box1": {
+				"res/box1": { "x": 0.5, "width": 45, "height": 48 },
+				"res/box2": { "y": 0.5, "width": 42, "height": 51 }
+			},
+			"res/box1_01": {
+				"res/box1_01": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_02": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_03": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_04": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_05": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_06": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_07": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_08": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_09": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_10": { "x": 0.5, "width": 62, "height": 123 }
+			},
+			"res/box1_02": {
+				"res/box1_01": { "x": 0.67, "y": -0.16, "width": 62, "height": 123 },
+				"res/box1_02": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_03": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_04": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_05": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_06": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_07": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_08": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_09": { "x": 0.5, "width": 62, "height": 123 },
+				"res/box1_10": { "x": 0.5, "width": 62, "height": 123 }
+			},
+			"res/box2_01": {
+				"res/box2_01": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_02": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_03": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_04": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_05": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_06": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_07": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_08": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_09": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_10": { "x": 0.5, "width": 61, "height": 134 }
+			},
+			"res/box2_02": {
+				"res/box2_01": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_02": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_03": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_04": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_05": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_06": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_07": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_08": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_09": { "x": 0.5, "width": 61, "height": 134 },
+				"res/box2_10": { "x": 0.5, "width": 61, "height": 134 }
+			}
+		}
+	}
+],
+"events": {
+	"hit": {}
+},
+"animations": {
+	"idle1": {
+		"slots": {
+			"res/box1": {
+				"attachment": [
+					{ "name": "res/box1" },
+					{ "time": 0.6667, "name": "res/box1" }
+				]
+			},
+			"res/box1_01": {
+				"attachment": [
+					{ "name": "res/box1_01" },
+					{ "time": 0.0667, "name": "res/box1_02" },
+					{ "time": 0.1333, "name": "res/box1_03" },
+					{ "time": 0.2, "name": "res/box1_04" },
+					{ "time": 0.2667, "name": "res/box1_05" },
+					{ "time": 0.3333, "name": "res/box1_06" },
+					{ "time": 0.4, "name": "res/box1_07" },
+					{ "time": 0.4667, "name": "res/box1_08" },
+					{ "time": 0.5333, "name": "res/box1_09" },
+					{ "time": 0.6, "name": "res/box1_10" },
+					{ "time": 0.6667, "name": "res/box1_01" }
+				]
+			},
+			"res/box1_02": {
+				"attachment": [
+					{ "name": "res/box1_01" },
+					{ "time": 0.0667, "name": "res/box1_02" },
+					{ "time": 0.1333, "name": "res/box1_03" },
+					{ "time": 0.2, "name": "res/box1_04" },
+					{ "time": 0.2667, "name": "res/box1_05" },
+					{ "time": 0.3333, "name": "res/box1_06" },
+					{ "time": 0.4, "name": "res/box1_07" },
+					{ "time": 0.4667, "name": "res/box1_08" },
+					{ "time": 0.5333, "name": "res/box1_09" },
+					{ "time": 0.6, "name": "res/box1_10" },
+					{ "time": 0.6667, "name": "res/box1_01" }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "hit" }
+		]
+	},
+	"idle2": {
+		"slots": {
+			"res/box1": {
+				"attachment": [
+					{ "name": "res/box2" },
+					{ "time": 0.6667, "name": "res/box2" }
+				]
+			},
+			"res/box2_01": {
+				"attachment": [
+					{ "name": "res/box2_01" },
+					{ "time": 0.0667, "name": "res/box2_02" },
+					{ "time": 0.1333, "name": "res/box2_03" },
+					{ "time": 0.2, "name": "res/box2_04" },
+					{ "time": 0.2667, "name": "res/box2_05" },
+					{ "time": 0.3333, "name": "res/box2_06" },
+					{ "time": 0.4, "name": "res/box2_07" },
+					{ "time": 0.4667, "name": "res/box2_08" },
+					{ "time": 0.5333, "name": "res/box2_09" },
+					{ "time": 0.6, "name": "res/box2_10" },
+					{ "time": 0.6667, "name": "res/box2_01" }
+				]
+			},
+			"res/box2_02": {
+				"attachment": [
+					{ "name": "res/box2_01" },
+					{ "time": 0.0667, "name": "res/box2_02" },
+					{ "time": 0.1333, "name": "res/box2_03" },
+					{ "time": 0.2, "name": "res/box2_04" },
+					{ "time": 0.2667, "name": "res/box2_05" },
+					{ "time": 0.3333, "name": "res/box2_06" },
+					{ "time": 0.4, "name": "res/box2_07" },
+					{ "time": 0.4667, "name": "res/box2_08" },
+					{ "time": 0.5333, "name": "res/box2_09" },
+					{ "time": 0.6, "name": "res/box2_10" },
+					{ "time": 0.6667, "name": "res/box2_01" }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.3333, "name": "hit" }
+		]
+	}
+}
+}

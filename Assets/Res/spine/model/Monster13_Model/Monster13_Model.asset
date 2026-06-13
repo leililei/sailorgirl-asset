@@ -1,0 +1,50 @@
+{
+"skeleton": {
+	"hash": "v5yiF5Kg2vw",
+	"spine": "4.0.64",
+	"x": -116,
+	"y": -116,
+	"width": 233,
+	"height": 233,
+	"images": "",
+	"audio": ""
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone", "parent": "root" }
+],
+"slots": [
+	{ "name": "satellite", "bone": "bone", "attachment": "satellite" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"satellite": {
+				"satellite": { "x": 0.5, "y": 0.5, "width": 233, "height": 233 }
+			}
+		}
+	}
+],
+"events": {
+	"hit": {}
+},
+"animations": {
+	"idle": {
+		"bones": {
+			"bone": {
+				"rotate": [
+					{ "value": 360 },
+					{ "time": 0.0667, "value": 270 },
+					{ "time": 0.1333, "value": 180 },
+					{ "time": 0.2, "value": 90 },
+					{ "time": 0.2667 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.1333, "name": "hit" }
+		]
+	}
+}
+}
