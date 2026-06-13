@@ -1,0 +1,3982 @@
+{
+  "contain": {
+    "1": {
+      "no": 1,
+      "cv_id": "R001",
+      "type": 1,
+      "language": "Good morning. That girl is a sleepyhead, so it’s me for now.\n…Are you dissatisfied? Hehe, just kidding…"
+    },
+    "2": {
+      "no": 2,
+      "cv_id": "R001",
+      "type": 2,
+      "language": "Hello! Greetings from the mirror~! I'm Kyo-chan~!\nCome on, don't make that face, let's get going with full energy~!"
+    },
+    "3": {
+      "no": 3,
+      "cv_id": "R001",
+      "type": 3,
+      "language": "Good evening. …You look tired, Savior.\nYou shouldn’t overwork yourself. Please rest early today."
+    },
+    "4": {
+      "no": 4,
+      "cv_id": "R001",
+      "type": 4,
+      "language": "This outfit? It’s not my choice…\nThat girl forced me to wear it. …If you have complaints, please take them to her"
+    },
+    "5": {
+      "no": 5,
+      "cv_id": "R001",
+      "type": 5,
+      "language": "Did my sexy pose totally captivate you~?\nMhm, mhm, no need to hold back, it’s all okay!\nYou can hug me anytime~! Come on, come on!"
+    },
+    "6": {
+      "no": 6,
+      "cv_id": "R001",
+      "type": 6,
+      "language": "Me or that girl… who would you like to keep you company?\nHehe, wanting both of us at the same time… you’re such a greedy savior♥\nAlright then… tonight, you’ll be keeping both of us entertained♥"
+    },
+    "7": {
+      "no": 7,
+      "cv_id": "R001",
+      "type": 7,
+      "language": "Oh my~ how naughty~♥\nYou really want to touch Kyoka’s perfect body that much?♥\nWell, I guess I have no choice~♥ Let’s have a little secret naughty playtime… just the two of us♥"
+    },
+    "8": {
+      "no": 8,
+      "cv_id": "R001",
+      "type": 8,
+      "language": "Yaaawn~ Kyoka is finally up~!\n…Wait, it’s the Savior~!\nCould it be that I interrupted you two~?♥"
+    },
+    "9": {
+      "no": 9,
+      "cv_id": "R001",
+      "type": 9,
+      "language": "I’m not sure if ‘energy’ is necessary, but staying ‘as usual’ might be essential.\nThat way, you can calmly handle unexpected situations, and more importantly, avoid unnecessary emotional turmoil.\nSo… being here with you like this is also necessary to recreate that sense of normalcy."
+    },
+    "10": {
+      "no": 10,
+      "cv_id": "R001",
+      "type": 10,
+      "language": "Eh~! Spend more time playing with Kyoka~! I won’t allow you to go to sleep already~!\nThe fun and exciting night is just getting started!\nCome on! Let’s party time!"
+    },
+    "11": {
+      "no": 11,
+      "cv_id": "R001",
+      "type": 11,
+      "language": "Nice to meet you. I’m Uzuki Kyoka.\nAnd this here is Kyoka-chan~! Even though it’s two of us, we count as one, so please take care of us~♥\nAnyway, looking forward to working with you!"
+    },
+    "12": {
+      "no": 12,
+      "cv_id": "R002",
+      "type": 1,
+      "language": "Hey, good morning! …Huh? What's up?\nStill half-asleep? Come on, snap out of it!"
+    },
+    "13": {
+      "no": 13,
+      "cv_id": "R002",
+      "type": 2,
+      "language": "Oh, we meet again.\nNo need to be so on guard… I’m not trying to scare you or anything…"
+    },
+    "14": {
+      "no": 14,
+      "cv_id": "R002",
+      "type": 3,
+      "language": "eeping me waiting, huh… you’ve got some nerve.\nYou’d better work extra hard to make up for the time I waited!"
+    },
+    "15": {
+      "no": 15,
+      "cv_id": "R002",
+      "type": 4,
+      "language": "Don't touch me out of nowhere!\nIt'll spill over… you know… all sorts of things…"
+    },
+    "16": {
+      "no": 16,
+      "cv_id": "R002",
+      "type": 5,
+      "language": "Curious about this…?\nIt’s a restraint to keep my powers from going out of control.\nWithout it, I’d end up breaking everything around me."
+    },
+    "17": {
+      "no": 17,
+      "cv_id": "R002",
+      "type": 6,
+      "language": "You really never learn, do you…? If you want to touch me that badly…\nThen grab me firmly, like a real man… ♥\nWhen you’re all slow and clingy like that, it makes me feel all… squirmy and… ugh, what the hell are you making me say?!"
+    },
+    "18": {
+      "no": 18,
+      "cv_id": "R002",
+      "type": 7,
+      "language": "Mm… ah♥ Why are you… always focusing on my chest… ah♥ Idiot!\nIf you keep teasing me like that… I mean… my underwear is going to…\nNo, my clothes will… get wet or something… Idiot! You’re such a real idiot!"
+    },
+    "19": {
+      "no": 19,
+      "cv_id": "R002",
+      "type": 8,
+      "language": "You better eat your breakfast properly! It’s the start of the day!\nEat well and work hard! Now, let’s head to the cafeteria!"
+    },
+    "20": {
+      "no": 20,
+      "cv_id": "R002",
+      "type": 9,
+      "language": "So, stop being so defensive...\nCalling me a violent woman or something… that honestly hurts…\nI mean, I am still a girl, you know..."
+    },
+    "21": {
+      "no": 21,
+      "cv_id": "R002",
+      "type": 10,
+      "language": "Huh? What are you dawdling around for? They're getting tired of waiting!\nYou're the 'Savior,' aren't you? Hurry up and go save the world!"
+    },
+    "22": {
+      "no": 22,
+      "cv_id": "R002",
+      "type": 11,
+      "language": "Yo! Kazuki Saihara!\nLeave the smashing to me! It’s my specialty!\nSo... nice to meet you!"
+    },
+    "23": {
+      "no": 23,
+      "cv_id": "R003",
+      "type": 1,
+      "language": "Test subject~! A wonderful morning has arrived~!\nHmm-hmm, you look to be in one piece again today...\nI see, I should make a note of this..."
+    },
+    "24": {
+      "no": 24,
+      "cv_id": "R003",
+      "type": 2,
+      "language": "Oh, what’s this~? Did you come to see me~?\nHuh, you didn’t? That’s a shock...\nBut… since you’re already here… how about a little shot?"
+    },
+    "25": {
+      "no": 25,
+      "cv_id": "R003",
+      "type": 3,
+      "language": "Experiment subject~♥ It's time for your medicine~♥\nIt’s a special formula I made that’ll make you feel soooo good~♥\nHey, don’t run away! Experiment subject~!"
+    },
+    "26": {
+      "no": 26,
+      "cv_id": "R003",
+      "type": 4,
+      "language": "I'm not obsessed with medicine, you know? It's just that medicine happens to be the means to satisfy my curiosity♪\nHow people change, how they descend into madness...\nJust imagining it makes my heart race...♥"
+    },
+    "27": {
+      "no": 27,
+      "cv_id": "R003",
+      "type": 5,
+      "language": "Mmm~♥ This sensation of the potent poison coursing through my entire body!\nI can't wait to see what kind of reaction it causes♥\nExperiment boy, why don't you join me?♥"
+    },
+    "28": {
+      "no": 28,
+      "cv_id": "R003",
+      "type": 6,
+      "language": "What’s this? Are you really that eager to do something naughty with me?♥\nOh, I won’t resist… but in return, could you drink this special aphrodisiac I made?\nDon’t worry, it only has the effect of making you unable to stop climaxing♥"
+    },
+    "29": {
+      "no": 29,
+      "cv_id": "R003",
+      "type": 7,
+      "language": "Ufufu♥ I really, really love you, my little test subject♥ You even get excited over someone like me~♥\nSo innocent, so adorable... and that’s exactly why I want to see you cry♪"
+    },
+    "30": {
+      "no": 30,
+      "cv_id": "R003",
+      "type": 8,
+      "language": "I have to keep detailed activity logs of my little test subject...\nAfter all, it would annoy me to no end if someone else hurt you♪\nSo... today, I’ll make sure to tease you a whole lot more♥"
+    },
+    "31": {
+      "no": 31,
+      "cv_id": "R003",
+      "type": 9,
+      "language": "I'm really happy to have met you♥\nHmm... it hurts a little when you react like that, even though I was just expressing my feelings honestly...\nI think you need to learn more about a girl’s heart, my dear test subject!"
+    },
+    "32": {
+      "no": 32,
+      "cv_id": "R003",
+      "type": 10,
+      "language": "I won’t forgive you even if you touch me with those naughty hands~♪\nYou’ll have to properly pay for running away from me... with your body, of course~♥"
+    },
+    "33": {
+      "no": 33,
+      "cv_id": "R003",
+      "type": 11,
+      "language": "Hey there, test subject~♪ Long time no see~♪\nWe’re allies now, so let’s put the past behind us~...\nWait... don’t be so defensive~♪"
+    },
+    "34": {
+      "no": 34,
+      "cv_id": "R004",
+      "type": 1,
+      "language": "Good morning, my servant~♥\nDon’t start the day with such a boring face~...\nYou can devote yourself to Miro-chan even more~♥"
+    },
+    "35": {
+      "no": 35,
+      "cv_id": "R004",
+      "type": 2,
+      "language": "Servant~♥ Miro-chan has come to see you again~♥\nEven if you burst into tears of joy, I’ll forgive you~♥"
+    },
+    "36": {
+      "no": 36,
+      "cv_id": "R004",
+      "type": 3,
+      "language": "Good evening~♥ Hmm, are you feeling a bit tired~?\nWere you lonely because you couldn’t see Miro-chan?"
+    },
+    "37": {
+      "no": 37,
+      "cv_id": "R004",
+      "type": 4,
+      "language": "Hmph~! I like to toy with others, but…\nBeing toyed with is a big no-no!\nSo, servant, don’t touch me so casually~!"
+    },
+    "38": {
+      "no": 38,
+      "cv_id": "R004",
+      "type": 5,
+      "language": "Are you that interested in Miro-chan...?\nCould it be... that you're a lolicon~♥\nKya~! I'm being ravished~♥"
+    },
+    "39": {
+      "no": 39,
+      "cv_id": "R004",
+      "type": 6,
+      "language": "Being touched like this... Miro might just flip her switch~ ♥\nGo ahead... you can touch more, you know? ♥\n...Haha ♥ Did you really take me seriously? You're such a cute little servant ♥"
+    },
+    "40": {
+      "no": 40,
+      "cv_id": "R004",
+      "type": 7,
+      "language": "Mm-mm-mm! No touching my chest! It’s still a work in progress!\nIt’s going to grow bigger, I promise! Huh... you’ll help it grow...?\nW-Well… in that case… I guess I’ll rely on you… ♥"
+    },
+    "41": {
+      "no": 41,
+      "cv_id": "R004",
+      "type": 8,
+      "language": "Touching me first thing in the morning...♥\nYou really are a hopeless perverted lolicon~♥\n...Kya~♥ The sex offender is angry~♥"
+    },
+    "42": {
+      "no": 42,
+      "cv_id": "R004",
+      "type": 9,
+      "language": "Come on, hurry up and let’s go!\nWhere to? …Obviously wherever Miro wants to go~ ♥\nYou’ll follow me anywhere, won’t you? Because you’re my servant… ♥"
+    },
+    "43": {
+      "no": 43,
+      "cv_id": "R004",
+      "type": 10,
+      "language": "Kyaa~ ♥ Leaning on someone younger… aren’t you embarrassed~ ♥\nBut I guess it makes sense~ ♥ Taking care of my servant is part of my duty as a master~ ♥\nCome on, today you can rely on Miro as much as you want~ ♥"
+    },
+    "44": {
+      "no": 44,
+      "cv_id": "R004",
+      "type": 11,
+      "language": "Miro has arrived~ ♥ From today on, you’re Miro’s servant!\nThe right to refuse? Nope, that doesn’t exist… ♥ I’m going to work you hard as my little errand boy~ ♥\nBetter be ready for it♥"
+    },
+    "45": {
+      "no": 45,
+      "cv_id": "R027",
+      "type": 1,
+      "language": "Master, what a pure morning…\nI’ll support you from the shadows all day today as well…"
+    },
+    "46": {
+      "no": 46,
+      "cv_id": "R027",
+      "type": 2,
+      "language": "You mustn’t skip lunch!\nEven if you're busy, make sure to eat a proper meal with soup and main dishes!\nIt’s a promise with me..."
+    },
+    "47": {
+      "no": 47,
+      "cv_id": "R027",
+      "type": 3,
+      "language": "Master… the moon is beautiful tonight…\nHmph… don’t tell me it didn’t get through to you…\nYou really are quite oblivious… well… that’s part of what I like…"
+    },
+    "48": {
+      "no": 48,
+      "cv_id": "R027",
+      "type": 4,
+      "language": "Hehe, that's just an afterimage♪\nA ninja doesn’t let themselves get touched so easily...\nBut... if you wish for it, master... I suppose it’s fine♥"
+    },
+    "49": {
+      "no": 49,
+      "cv_id": "R027",
+      "type": 5,
+      "language": "Spying is a ninja's specialty.\nHiding in the shadows, infiltrating enemy territory, and retrieving secret documents...\n...Well, in modern times, secret documents are rare, so what we usually retrieve are digital data files."
+    },
+    "50": {
+      "no": 50,
+      "cv_id": "R027",
+      "type": 6,
+      "language": "Nngh… the back of my neck is a little sensitive…♥\nBut rather than there… I think there are other places you should be touching…♥\nCould it be that you possess a truly unique fetish, my dear master? ♥"
+    },
+    "51": {
+      "no": 51,
+      "cv_id": "R027",
+      "type": 7,
+      "language": "Hehe, that's just an afterimage♪\nA ninja doesn’t let themselves get touched so easily...\nBut... if you wish for it, master... I suppose it’s fine♥"
+    },
+    "52": {
+      "no": 52,
+      "cv_id": "R027",
+      "type": 8,
+      "language": "Maintaining my ninja tools is essential♪\nYou never know when Master might be in danger…\nA ninja must always be prepared for battle!"
+    },
+    "53": {
+      "no": 53,
+      "cv_id": "R027",
+      "type": 9,
+      "language": "Hehe, that's just an afterimage♪\nA ninja doesn’t let themselves get touched so easily...\nBut... if you wish for it, master... I suppose it’s fine♥"
+    },
+    "54": {
+      "no": 54,
+      "cv_id": "R027",
+      "type": 10,
+      "language": "You’re so oblivious, master… There are nights when I want to be spoiled too…\nAnd yet you… Even a shinobi—Kurama is still a girl, you know?\nOr… do I have no charm…?"
+    },
+    "55": {
+      "no": 55,
+      "cv_id": "R027",
+      "type": 11,
+      "language": "Leave information gathering and infiltration to me.\nI, Kurama, will carry it out with all my body and soul…"
+    },
+    "56": {
+      "no": 56,
+      "cv_id": "R006",
+      "type": 1,
+      "language": "Good morning, Savior.\nYou’re waking up quite late this morning…\nCould it be that you overslept?"
+    },
+    "57": {
+      "no": 57,
+      "cv_id": "R006",
+      "type": 2,
+      "language": "Hehe, I will always protect you, Savior.\nEven if the whole world becomes your enemy…\nOh, was that a bit too cliché…?"
+    },
+    "58": {
+      "no": 58,
+      "cv_id": "R006",
+      "type": 3,
+      "language": "Savior? Hehe, you seem a bit tired.\nIf you'd like… how about a special massage? ♥"
+    },
+    "59": {
+      "no": 59,
+      "cv_id": "R006",
+      "type": 4,
+      "language": "Are you interested in this sword? I actually summoned it using my ability.\nThat said, I'm not very good at handling swords…\nBut I'm quite skilled at using a shield to block attacks."
+    },
+    "60": {
+      "no": 60,
+      "cv_id": "R006",
+      "type": 5,
+      "language": "What kind of girl do you like, Savior?\nHmm… a homely type of girl… is that right?\nGot it, I'll try learning how to cook next time♪"
+    },
+    "61": {
+      "no": 61,
+      "cv_id": "R006",
+      "type": 6,
+      "language": "As always, Savior, you're quite popular…\nThey say 'heroes love beauty,' so I don't mind♪\nBut… sometimes, please shower some love on my body too…♥"
+    },
+    "62": {
+      "no": 62,
+      "cv_id": "R006",
+      "type": 7,
+      "language": "Touching me there…♥ Ah…♥\nI won’t be able to hold back…♥\nOr are you willing to take responsibility for making me so aroused…?♥"
+    },
+    "63": {
+      "no": 63,
+      "cv_id": "R006",
+      "type": 8,
+      "language": "Shall we go back to sleep together?\nThe blanket is sure to be soft and cozy—feels amazing!\n…But if we keep fooling around like this, we’ll end up being late…"
+    },
+    "64": {
+      "no": 64,
+      "cv_id": "R006",
+      "type": 9,
+      "language": "I used to worry about what it meant for me to become an empowered individual…\nBut now, I’m fine!\nThis power… I’m truly grateful that it allows me to protect my friends!"
+    },
+    "65": {
+      "no": 65,
+      "cv_id": "R006",
+      "type": 10,
+      "language": "I’m a girl too, you know… ♥\nIf you touch me like that, I might get the wrong idea… ♥\nOr maybe… you don’t mind if I misunderstand… ♥"
+    },
+    "66": {
+      "no": 66,
+      "cv_id": "R006",
+      "type": 11,
+      "language": "Savior! I look forward to working with you from now on.\nI-I’ll do my best not to cause you any trouble!"
+    },
+    "67": {
+      "no": 67,
+      "cv_id": "R007",
+      "type": 1,
+      "language": "Hmm... ugh... the sun is already up.\nI’d like to relax a bit longer...\nHow about it? Care to indulge in a little more laziness with me?"
+    },
+    "68": {
+      "no": 68,
+      "cv_id": "R007",
+      "type": 2,
+      "language": "What? It's already noon... Oh no, I missed breakfast...\nHey, you there... bring lunch for your adorable mistress...\nI'll just take another nap..."
+    },
+    "69": {
+      "no": 69,
+      "cv_id": "R007",
+      "type": 3,
+      "language": "Ah, so the day has already come to an end...\nI feel like there was something I needed to do, but... oh well...\nI can leave it for tomorrow... unless you'd like to help me...?"
+    },
+    "70": {
+      "no": 70,
+      "cv_id": "R007",
+      "type": 4,
+      "language": "I’ve lived for a long time, so I do have quite a bit of knowledge, you know…\nWhat’s that? Did you think I was just some useless shut-in NEET…?\nUgh… that’s a serious problem… Looks like I’ll have to work on improving my image…"
+    },
+    "71": {
+      "no": 71,
+      "cv_id": "R007",
+      "type": 5,
+      "language": "I’m quite confident in my figure…\nBut could it be that you prefer the smaller ones…?\nWhat’s that? You like the big ones too…? What do you mean by too!? Explain yourself!"
+    },
+    "72": {
+      "no": 72,
+      "cv_id": "R007",
+      "type": 6,
+      "language": "How rude! Do not touch such places so suddenly!\nC-could it be… that you also wish to mate with me…? ♥\nW-well… if you insist… ♥ Come, let us retire to my chambers… ♥"
+    },
+    "73": {
+      "no": 73,
+      "cv_id": "R007",
+      "type": 7,
+      "language": "Hehe, are you curious about this fluffy tail of mine…?\nOr perhaps… you're more interested in its base…? ♥\nYou pervert♥ It's fine… go ahead, check it out… ♥"
+    },
+    "74": {
+      "no": 74,
+      "cv_id": "R007",
+      "type": 8,
+      "language": "You feel compelled to spoil me~...\nHmph, it didn’t work… You’re quite impressive… not falling for my sweet words…\nAs expected of someone with the qualities of a savior…"
+    },
+    "75": {
+      "no": 75,
+      "cv_id": "R007",
+      "type": 9,
+      "language": "The human world is truly fascinating... I can see why you'd want to protect it...\nVast nature, thriving cities, hearts striving for discipline...\nAnd above all... the food and wine are simply exquisite... ♥"
+    },
+    "76": {
+      "no": 76,
+      "cv_id": "R007",
+      "type": 10,
+      "language": "Though I’ve grown tired of being doted on like a butterfly or a flower...\nThat doesn’t mean you can treat me carelessly...\nSo, may I indulge and lean on you a little... just this once? ♥"
+    },
+    "77": {
+      "no": 77,
+      "cv_id": "R007",
+      "type": 11,
+      "language": "You, I have arrived... Hmm? Why don’t you seem happy to see me?\nI went out of my way to visit you...\nHehe, just kidding... Come, let’s wander through the human world together, shall we?"
+    },
+    "78": {
+      "no": 78,
+      "cv_id": "R008",
+      "type": 1,
+      "language": "Yaaawn... Good morning... Partner, you're up so early...\nMmhmm... That's impressive~... Snooze snooze...\n...Ah! No, I can't, I'm still sleepy... I'll go wash my face..."
+    },
+    "79": {
+      "no": 79,
+      "cv_id": "R008",
+      "type": 2,
+      "language": "Sigh~ Lunch can just be something simple, right?\nAs long as it's nutritious, you won't die...\nNo, I didn’t say I wouldn’t go with you... Fine, fine, I’ll go!"
+    },
+    "80": {
+      "no": 80,
+      "cv_id": "R008",
+      "type": 3,
+      "language": "Phew~ I'm so exhausted today~... Fought too many battles and I'm completely worn out~...\nPartner, you're way too demanding... making me fight so intensely...\nHey, give me a foot massage~!"
+    },
+    "81": {
+      "no": 81,
+      "cv_id": "R008",
+      "type": 4,
+      "language": "Hmm~... You should probably stop touching before I chop off your wrist, partner.\nIs it really something you want to touch so badly...? It's just a lump of fat, after all...\nBut... being desired... does make me a little happy...♥"
+    },
+    "82": {
+      "no": 82,
+      "cv_id": "R008",
+      "type": 5,
+      "language": "Sigh~... I really want to get a new sword... but it's so expensive...\nHey, partner~♪ How much money do you have on you right now~?\nCould you lend me just a little bit~? I promise I'll pay you back right away~! Please~!"
+    },
+    "83": {
+      "no": 83,
+      "cv_id": "R008",
+      "type": 6,
+      "language": "Geez... After everything we did yesterday, you're still not satisfied?\nAs long as it's not in public, I'll let you touch as much as you want... ♥\nSo, behave and wait until tonight... ♥ Honestly, you're so hopeless... ♥"
+    },
+    "84": {
+      "no": 84,
+      "cv_id": "R008",
+      "type": 7,
+      "language": "Stop staring at my legs and look at my face too... ♥\nI think I’m pretty attractive, don’t you?\nMaybe I should grow my hair longer after all..."
+    },
+    "85": {
+      "no": 85,
+      "cv_id": "R008",
+      "type": 8,
+      "language": "Alright! You're finally awake! What are you standing around for?\nWe’ve got a mission to get to! Come on, partner!"
+    },
+    "86": {
+      "no": 86,
+      "cv_id": "R008",
+      "type": 9,
+      "language": "Hmm… Partner, what do you feel like eating?\nSandwiches, burgers, sushi, tempura?\nAnything’s fine, but hurry up and decide, okay"
+    },
+    "87": {
+      "no": 87,
+      "cv_id": "R008",
+      "type": 10,
+      "language": "Ah… right there, right there♥ I’ve been on my feet all day…\nMy legs are so swollen… mmh♥ Ahh~ it feels amazing…♥\nPartner, you really have a knack for massage~… I might start asking you every night from now on…♥"
+    },
+    "88": {
+      "no": 88,
+      "cv_id": "R008",
+      "type": 11,
+      "language": "Oh~... so you’re my new employer?\nThen, from today, you’re my partner~♥\nAs a swordswoman, I’ll handle the fighting… but everything else is up to you~♥"
+    },
+    "89": {
+      "no": 89,
+      "cv_id": "R009",
+      "type": 1,
+      "language": "It’s already way past morning~! They say, ‘The early bird catches the worm,’ you know!\nIf you’re free, help me clean my guns...\nHandling both at once takes quite a bit of time on my own…"
+    },
+    "90": {
+      "no": 90,
+      "cv_id": "R009",
+      "type": 2,
+      "language": "Yup, things are moving along nicely! Let’s keep up this pace and push a little further!\nIt might be arrogant to think our efforts could make the whole world better...\nBut at the very least, I believe we can make it a bit more livable!"
+    },
+    "91": {
+      "no": 91,
+      "cv_id": "R009",
+      "type": 3,
+      "language": "Good job today! You worked hard all day long!\nNow, here’s your reward for today... Thanks for your patronage!\nAnd here comes the special service... a nighttime shootout... ready for it?♥"
+    },
+    "92": {
+      "no": 92,
+      "cv_id": "R009",
+      "type": 4,
+      "language": "I wonder what it's like to be an empowered individual...\nJust having a bit of power makes you stand out and draws strange looks from others...\nIf it were me, I don't think I could handle it... So you're amazing...\nYou're much stronger than someone like me..."
+    },
+    "93": {
+      "no": 93,
+      "cv_id": "R009",
+      "type": 5,
+      "language": "Curious about this outfit? Well, I need to move around a lot...\nTo avoid getting snagged by enemy attacks, I keep the fabric minimal...\nBut still, don’t you think it’s a bit too revealing...?"
+    },
+    "94": {
+      "no": 94,
+      "cv_id": "R009",
+      "type": 6,
+      "language": "Mmm♥ Should I charge extra for touching?♥\nJust kidding, I don’t actually dislike naughty things♥\nIn fact… I might really like them. So… shall we head to the bed?♥"
+    },
+    "95": {
+      "no": 95,
+      "cv_id": "R009",
+      "type": 7,
+      "language": "Do I look like the kind of girl who would give herself to just anyone?\nA girl only wants to be held by someone she likes♥\nYou… don’t need me to spell it out, do you?♥"
+    },
+    "96": {
+      "no": 96,
+      "cv_id": "R009",
+      "type": 8,
+      "language": "Yup, perfect! Proper gun maintenance is a must!\nIf it jams at a critical moment, that’d be the worst!\nThat said, revolvers rarely have any issues anyway♪"
+    },
+    "97": {
+      "no": 97,
+      "cv_id": "R009",
+      "type": 9,
+      "language": "There are always people who cause trouble just to satisfy their own desires...\nNot that I can’t understand their feelings, but...\nWith so many strong individuals around the world, it kind of kills the urge to stir up trouble."
+    },
+    "98": {
+      "no": 98,
+      "cv_id": "R009",
+      "type": 10,
+      "language": "I think it’s really important to reward yourself for the hard work you’ve done.\nBecause it makes you go, 'Ah, I’ll give it my best again tomorrow!'\nThat’s how you get through each day and keep moving forward..."
+    },
+    "99": {
+      "no": 99,
+      "cv_id": "R009",
+      "type": 11,
+      "language": "Hello! You’re the client, right?\n…Got it! I’ll start shooting down targets one after another!\nI’ll leave the finer details to you!"
+    },
+    "100": {
+      "no": 100,
+      "cv_id": "R010",
+      "type": 1,
+      "language": "Oh, it’s you… What is it? The sun’s already up…?\nMy apologies… Seems I’ve been working through the night…\nHeh, don’t worry about me. I won’t falter over something like this."
+    },
+    "101": {
+      "no": 101,
+      "cv_id": "R010",
+      "type": 2,
+      "language": "I can't afford to say I'm tired...\nYou're fine if I step away from my post for a bit, right?\nIt’s nothing major… Just need to handle a small matter."
+    },
+    "102": {
+      "no": 102,
+      "cv_id": "R010",
+      "type": 3,
+      "language": "Ah, I may have pushed myself a bit too hard… I’ll turn in early tonight.\nI suggest you take it easy for once as well…\nWhat’s this? Surely you’re not expecting me to keep you company tonight, are you?"
+    },
+    "103": {
+      "no": 103,
+      "cv_id": "R010",
+      "type": 4,
+      "language": "I don’t mind you touching me so casually, but this coat is quite the luxury item, you know?\nI doubt your salary could cover the dry-cleaning bill… Haha, just kidding.\nThat said, touching a lady without her consent isn’t exactly praiseworthy."
+    },
+    "104": {
+      "no": 104,
+      "cv_id": "R010",
+      "type": 5,
+      "language": "One cannot gain much without diving into danger.\nAll the more so when one's remaining days are numbered… Hah, I am but a mere empowered individual myself… Eventually, I too will fall into corruption.\nBefore that happens, I thought I’d take as many as I could down with me…"
+    },
+    "105": {
+      "no": 105,
+      "cv_id": "R010",
+      "type": 6,
+      "language": "Curious about this outfit?\nA woman’s body can be quite the weapon during negotiations.\nAnd judging by your posture, it seems to be working on you♥"
+    },
+    "106": {
+      "no": 106,
+      "cv_id": "R010",
+      "type": 7,
+      "language": "Touching such places, my dear, even I can’t help but be conscious of it.\nI’ve been so busy lately that I haven’t had time to take care of certain needs...\nAt this rate, I might just end up pouncing on you♥"
+    },
+    "107": {
+      "no": 107,
+      "cv_id": "R010",
+      "type": 8,
+      "language": "Hmm... To think I’d end up being worried about by a younger boy.\nBut, well... it’s not so bad, surprisingly.\nHeh, perhaps I should take better care of myself for a change. I can’t have you worrying about me any further, can I?"
+    },
+    "108": {
+      "no": 108,
+      "cv_id": "R010",
+      "type": 9,
+      "language": "My dear, even if you tug at my sleeve, I still have to go...\nBut when you look at me with those childlike eyes... ugh, it makes me feel like the villain here!\n...Fine, I understand. I’ll cancel my work. In return, cheer up for me, will you?"
+    },
+    "109": {
+      "no": 109,
+      "cv_id": "R010",
+      "type": 10,
+      "language": "I never thought you'd actually be expecting me to share your bed...\nHave you forgotten that I am a woman too?\nWhen you express your feelings so directly, even I can't help but feel stirred up♥"
+    },
+    "110": {
+      "no": 110,
+      "cv_id": "R010",
+      "type": 11,
+      "language": "Hunting empowered individuals is my mission...\nBut if that’s not what you desire, then so be it.\nThis time, I’ll focus on working behind the scenes. You can count on me to handle the weapon procurement."
+    },
+    "111": {
+      "no": 111,
+      "cv_id": "R011",
+      "type": 1,
+      "language": "Hey, hey, if you don’t get up soon, you’re going to be late!\nIf you don’t want to wake up with a zap, then get up!♪\n…Hehe, good morning♪ Now, go wash your face already♪"
+    },
+    "112": {
+      "no": 112,
+      "cv_id": "R011",
+      "type": 2,
+      "language": "Lunch is a bento~♪ Want to try my homemade rolled omelet?\nHehe, I make it every day~♪ Practice makes perfect, right?\nBy the way… are you looking for a girlfriend who’s good at cooking?"
+    },
+    "113": {
+      "no": 113,
+      "cv_id": "R011",
+      "type": 3,
+      "language": "Good evening~♪ The sun’s completely set, huh…\nHmm… are you really planning to let a girl walk alone at night~?\nCome on, link arms with me… Now you can feel at ease, right?♪ Let’s go~♪"
+    },
+    "114": {
+      "no": 114,
+      "cv_id": "R011",
+      "type": 4,
+      "language": "Ugh… my hair’s all messy from static electricity…\nAbilities are convenient, but they’re not very accommodating in situations like this~…\nOh well, I guess I can just blame my powers if my hairstyle doesn’t look good♪"
+    },
+    "115": {
+      "no": 115,
+      "cv_id": "R011",
+      "type": 5,
+      "language": "Can you endure a little bit of electric shock? Hmm... Then should we give it a try?\nEven with the output of a stun gun, there are many accidents where people die from shock...♪\nI think it's better not to underestimate the power of electricity～♪"
+    },
+    "116": {
+      "no": 116,
+      "cv_id": "R011",
+      "type": 6,
+      "language": "Kya♥ Ugh~... Stop touching only those places!\nI made a weird sound... Even I have weak spots, you know...\nBesides, openly sexually harassing me is not cool!"
+    },
+    "117": {
+      "no": 117,
+      "cv_id": "R011",
+      "type": 7,
+      "language": "I'm wearing safety panties today, so it's okay even if my skirt gets flipped up～♪\nIf you're going to wear a short skirt, you definitely need some precautions, right?♪\nEh... Don't be so obviously disappointed... Next time, I'll secretly show you my panties...♥"
+    },
+    "118": {
+      "no": 118,
+      "cv_id": "R011",
+      "type": 8,
+      "language": "Muu~, flipping my skirt first thing in the morning? That's not very nice～....\nIf you keep being so persistent, I might just take off your pants in front of everyone～♪\nThen the police will come, and you'll definitely be late～♪"
+    },
+    "119": {
+      "no": 119,
+      "cv_id": "R011",
+      "type": 9,
+      "language": "I love cooking♪ If I can make something delicious, it can make people smile, right?♪\nWhen people are worried or feeling down, it's usually because they're hungry♪\nIf they eat their fill and calm down... I hope they'll feel better～♪"
+    },
+    "120": {
+      "no": 120,
+      "cv_id": "R011",
+      "type": 10,
+      "language": "Night date～♪ Will the other girls be jealous if they see us?\nBut, but if that happens, we can all get together and go to karaoke or something～♪\nI'm really a genius, right? Right, I'm a genius♪"
+    },
+    "121": {
+      "no": 121,
+      "cv_id": "R011",
+      "type": 11,
+      "language": "You and I... we're supposed to be rivals, you know～♪\nBut oh well, I'll join your team♪\nAs a temporary member... you can look forward to it♪"
+    },
+    "122": {
+      "no": 122,
+      "cv_id": "R012",
+      "type": 1,
+      "language": "Have you already awakened?\nYou could have rested a bit more....\nHehe, since I am a freeloader... at least let me prepare breakfast for you."
+    },
+    "123": {
+      "no": 123,
+      "cv_id": "R012",
+      "type": 2,
+      "language": "It's so peaceful... Eh, boring... you say?\nThe time you can spend just zoning out without thinking about anything is invaluable and precious, you know?\nEnjoying leisure time... I think that's nice once in a while!"
+    },
+    "124": {
+      "no": 124,
+      "cv_id": "R012",
+      "type": 3,
+      "language": "Ooh, the night breeze is a bit chilly... On days like this, I really want to drink some piping hot sake...♥\nEven I need to take a break sometimes! I'm always dealing with troubles, you know!\nHmph... Besides, you could warm me up too, you know!"
+    },
+    "125": {
+      "no": 125,
+      "cv_id": "R012",
+      "type": 4,
+      "language": "These tights? ...The clothes of a 'hermit' have a short hem...\nSo, it gets cold... around the feet... ugh... I want to make the hem longer too...\nIt's just, there's a custom... and the princess says this looks cuter..."
+    },
+    "126": {
+      "no": 126,
+      "cv_id": "R012",
+      "type": 5,
+      "language": "Eek! No, anything indecent is absolutely off-limits!\nI really can’t afford to let my guard down… Ah, could it be that even the princess has fallen victim to that venomous fang?!\nIf anything happens, I’ll be the one who gets scolded!"
+    },
+    "127": {
+      "no": 127,
+      "cv_id": "R012",
+      "type": 6,
+      "language": "Ugh... I already said no... but if you really want to touch me that much...\nAt least, please do it somewhere out of sight...\nBeing watched by others like this... well, it’s just too embarrassing to handle... ♥"
+    },
+    "128": {
+      "no": 128,
+      "cv_id": "R012",
+      "type": 7,
+      "language": "A dignified immortal who values etiquette doing something so indecent... ngh♥\nBut somehow, it feels so good... ahh♥\nAfter all, being touched by the one I love... it’s only natural that I would feel this way, isn’t it?!"
+    },
+    "129": {
+      "no": 129,
+      "cv_id": "R012",
+      "type": 8,
+      "language": "Morning hours are said to be the most precious time of the day for focus.\nSo... let's take it easy in the morning and not overexert ourselves♪\nFocusing on resting isn't something you can usually do, so it's bound to be efficient!"
+    },
+    "130": {
+      "no": 130,
+      "cv_id": "R012",
+      "type": 9,
+      "language": "Peach Blossom Sanctuary doesn’t change much, so it generally has a laid-back and relaxed atmosphere.\nI suppose that’s why the princess found it boring and left...\nLately, more and more people seem to share that sentiment, causing quite a bit of trouble for the academy."
+    },
+    "131": {
+      "no": 131,
+      "cv_id": "R012",
+      "type": 10,
+      "language": "Isn't it fine for an immortal to enjoy alcohol?\nTroubles and hardships alike can simply melt away and be forgotten!\n...Well, occasionally, even memories that shouldn't be forgotten tend to disappear too..."
+    },
+    "132": {
+      "no": 132,
+      "cv_id": "R012",
+      "type": 11,
+      "language": "I am Yasen, the 'Immortal.'\nThis place is… well, very lively, isn't it? Oh, no, I mean that in a good way! Definitely in a good way!\nAhem… Anyway, I look forward to working with you."
+    },
+    "133": {
+      "no": 133,
+      "cv_id": "R013",
+      "type": 1,
+      "language": "Ugh... Morning already...? It's so bright... Please don't open the curtains yet...\nNo, I'm still sleepy... Just a little more... Just five more minutes... Zzz..."
+    },
+    "134": {
+      "no": 134,
+      "cv_id": "R013",
+      "type": 2,
+      "language": "Greetings... Though meeting you has somewhat spoiled my mood...\nHehe, just kidding... I don't dislike you at all...\nAfter all, you're one of the few who dares to approach me... So there's no way I could hate you without reason... ♥"
+    },
+    "135": {
+      "no": 135,
+      "cv_id": "R013",
+      "type": 3,
+      "language": "I'm not very fond of the night... It feels as if the darkness might swallow everything...\nHehe, but now you're here... ♥\nEven if you were an enemy... you'd still protect me, wouldn't you...?\nThat's one of the things I like about you... ♥"
+    },
+    "136": {
+      "no": 136,
+      "cv_id": "R013",
+      "type": 4,
+      "language": "Are you curious about my familiar...? Well, I do like animals...\nBut that's just because they're excellent as familiars...\nWith proper training, they obey perfectly... and they don't irrationally fear me, either..."
+    },
+    "137": {
+      "no": 137,
+      "cv_id": "R013",
+      "type": 5,
+      "language": "Yes, I can handle most black magic... Though it's not exactly the type of magic that leaves a good impression...\nBlack magic is the magic of 'desire'... destruction, decay, stasis... It's only natural for others to fear it...\nLosing control and becoming savage is inevitable... But isn't that just the surface? Human nature beneath the facade is much the same, don't you think...?"
+    },
+    "138": {
+      "no": 138,
+      "cv_id": "R013",
+      "type": 6,
+      "language": "No matter how much you touch them, these wings don't have any sensation...\nThey're only temporarily created with magic...\nSo... if you're going to touch, touch here instead... They're small, but I think they're quite sensitive...♥"
+    },
+    "139": {
+      "no": 139,
+      "cv_id": "R013",
+      "type": 7,
+      "language": "Nn♥ Your hand movements are so naughty... And look, you're getting hard down there...♥ To get aroused by such a small body... You must be quite the pervert... or perhaps, a lolicon?♥"
+    },
+    "140": {
+      "no": 140,
+      "cv_id": "R013",
+      "type": 8,
+      "language": "Don’t treat me like a child... I can wake up on my own without relying on you...\nYour unnecessary meddling has ruined my mood...\nIf you want to make it up to me, here, tie my hair for me...♥"
+    },
+    "141": {
+      "no": 141,
+      "cv_id": "R013",
+      "type": 9,
+      "language": "By the way, are you in a good mood...?\nYou seem busy running around everywhere...\nNot that I’m worried about you... I just don’t like seeing you being used by those empowered individuals..."
+    },
+    "142": {
+      "no": 142,
+      "cv_id": "R013",
+      "type": 10,
+      "language": "You’re not the kind of person who breaks down from being caught up in a fight...\nAnd more importantly, you’re never afraid of me when I’m fighting...\nSo... if you’re willing, you can come with me... That would make me really happy..."
+    },
+    "143": {
+      "no": 143,
+      "cv_id": "R013",
+      "type": 11,
+      "language": "Greetings...\nOh my, you’re not afraid of me at all...?\nThen, I’ll keep you company for a little while..."
+    },
+    "144": {
+      "no": 144,
+      "cv_id": "R014",
+      "type": 1,
+      "language": "Hmm… Big brother? Good morning…?\nYeah, I’m fine… Maybe still a bit drowsy… Yeah, I’ll do my best…"
+    },
+    "145": {
+      "no": 145,
+      "cv_id": "R014",
+      "type": 2,
+      "language": "Hello…\nIt’s already noon today…\nLet’s keep going for the rest of the day…"
+    },
+    "146": {
+      "no": 146,
+      "cv_id": "R014",
+      "type": 3,
+      "language": "Good evening… big brother\nHehe… you’re so warm…"
+    },
+    "147": {
+      "no": 147,
+      "cv_id": "R014",
+      "type": 4,
+      "language": "Abilities… they’re really hard to understand, aren’t they?\nUh-huh… I heard there’s something called ‘charm’ ability…\nBut how exactly am I supposed to use it…?"
+    },
+    "148": {
+      "no": 148,
+      "cv_id": "R014",
+      "type": 5,
+      "language": "After leaving the Peach Blossom Sanctuary… I was a bit anxious…\nBut everyone is so kind… I like it…"
+    },
+    "149": {
+      "no": 149,
+      "cv_id": "R014",
+      "type": 6,
+      "language": "Haa… Mmm ❤ My ears… are sensitive…\nDoes it feel good to touch?\nDo you… want to touch more…?"
+    },
+    "150": {
+      "no": 150,
+      "cv_id": "R014",
+      "type": 7,
+      "language": "Mmm… ❤ Do you like stroking places other than my head…?\nHmmm… if it's you, big brother… it's okay ❤"
+    },
+    "151": {
+      "no": 151,
+      "cv_id": "R014",
+      "type": 8,
+      "language": "I want to sleep more… but I'll hold back…\nGoodbye, dear blanket."
+    },
+    "152": {
+      "no": 152,
+      "cv_id": "R014",
+      "type": 9,
+      "language": "Lunch… Have you already eaten, big brother…?\nAs for Ui… I'm full… warm and cozy… zzz…"
+    },
+    "153": {
+      "no": 153,
+      "cv_id": "R014",
+      "type": 10,
+      "language": "Today is almost over, isn't it…?\nHey… Big brother…\nCan I… sleep with you tonight…?"
+    },
+    "154": {
+      "no": 154,
+      "cv_id": "R014",
+      "type": 11,
+      "language": "I'm from Peach Blossom Sanctuary… My name is Ui…\nUmm… It's a little embarrassing…\nBut you seem kind, big brother… I'll do my best too…!"
+    },
+    "155": {
+      "no": 155,
+      "cv_id": "R015",
+      "type": 1,
+      "language": "Good morning~!\nAlright, let's head to the table with full energy today!\nHow will you place your bet?"
+    },
+    "156": {
+      "no": 156,
+      "cv_id": "R015",
+      "type": 2,
+      "language": "Hey there! It's lunchtime!\nSince we met, how about betting on today's Lunch?\nOh, no? Guess not…"
+    },
+    "157": {
+      "no": 157,
+      "cv_id": "R015",
+      "type": 3,
+      "language": "Alright, it's nighttime...\nThe real game starts now!\nGot your chips ready?"
+    },
+    "158": {
+      "no": 158,
+      "cv_id": "R015",
+      "type": 4,
+      "language": "My, my, if it isn’t the Savior!\nIf you’ve touched me, lend me a little of your luck!\nI’ve got a small wager coming up soon!"
+    },
+    "159": {
+      "no": 159,
+      "cv_id": "R015",
+      "type": 5,
+      "language": "Hmm? Are you bothered by how revealing my outfit is?\nWell, it’s stylish, don’t you think?\nBesides, you don’t dislike it, do you?"
+    },
+    "160": {
+      "no": 160,
+      "cv_id": "R015",
+      "type": 6,
+      "language": "Oh? Is the great Savior curious about these breasts?\nHere, here~ ❤ Do you like these~? ❤\nIf you want to touch more, try winning a bet against me ❤"
+    },
+    "161": {
+      "no": 161,
+      "cv_id": "R015",
+      "type": 7,
+      "language": "Mmm❤ You're surprisingly bold with your touches❤\nIt's okay❤ Today, it's a special service❤\nSo, where will you touch next?❤"
+    },
+    "162": {
+      "no": 162,
+      "cv_id": "R015",
+      "type": 8,
+      "language": "Hey, Savior.\nHow about we settle it with a coin toss? The loser takes over today's lessons."
+    },
+    "163": {
+      "no": 163,
+      "cv_id": "R015",
+      "type": 9,
+      "language": "Studying is such a hassle...\nWouldn’t it be great if winning a bet meant I didn’t have to study?\nGuess that’s not gonna happen, huh.."
+    },
+    "164": {
+      "no": 164,
+      "cv_id": "R015",
+      "type": 10,
+      "language": "Nighttime is perfect for some gambling since there are no classes!\nWant to join in, Savior?\nI’m sure it’ll be fun!"
+    },
+    "165": {
+      "no": 165,
+      "cv_id": "R015",
+      "type": 11,
+      "language": "Hehehe... Yes, I am the secret ruler of this academy, Luna Hourai!\n...Huh? You think I’m up to something shady and want to report me to the headmistress...?\nWaaaah!! Wait, wait, wait!!!"
+    },
+    "166": {
+      "no": 166,
+      "cv_id": "R016",
+      "type": 1,
+      "language": "It’s time to wake up...\nI need to get up and prepare Jack’s breakfast..."
+    },
+    "167": {
+      "no": 167,
+      "cv_id": "R016",
+      "type": 2,
+      "language": "You... you're not slacking off on your duties, are you?\nOur efforts could very well change the situation.\nIf you understand, then get moving."
+    },
+    "168": {
+      "no": 168,
+      "cv_id": "R016",
+      "type": 3,
+      "language": "The sun has set...\nLet’s finish the mission quickly—it’s better for both of us, don’t you think?\nOr would you rather go for a nighttime stroll?"
+    },
+    "169": {
+      "no": 169,
+      "cv_id": "R016",
+      "type": 4,
+      "language": "Hm? Do you need something?\nWe may be allies, but that doesn't mean you can touch me carelessly.\nTouching someone of the opposite sex so casually could easily lead to misunderstandings, you know?"
+    },
+    "170": {
+      "no": 170,
+      "cv_id": "R016",
+      "type": 5,
+      "language": "You… are you trying to get my attention?\nWhat a troublesome one you are… Wait a bit…\nOnce I finish this task, I'll make some time for you."
+    },
+    "171": {
+      "no": 171,
+      "cv_id": "R016",
+      "type": 6,
+      "language": "Mm❤ Hey! Don’t get carried away!\nYou're not some animal in heat, so don’t come at me anywhere and anytime.\nAt least hold back until the mission is over!"
+    },
+    "172": {
+      "no": 172,
+      "cv_id": "R016",
+      "type": 7,
+      "language": "You… if you go that far, I won’t be able to hold back, you know? ❤\nI’m not a machine; I might give in to the temptation…\nAnd when that happens, you’ll have to take responsibility, alright? ❤"
+    },
+    "173": {
+      "no": 173,
+      "cv_id": "R016",
+      "type": 8,
+      "language": "The current tracking target is… hmm…\nI might request your assistance…\nWhen the time comes, I’ll be counting on you."
+    },
+    "174": {
+      "no": 174,
+      "cv_id": "R016",
+      "type": 9,
+      "language": "Oh, are you taking a break too?\nIt’s not really my place to say, but make sure to rest when needed.\nYou won’t be much help if you can’t move when it matters."
+    },
+    "175": {
+      "no": 175,
+      "cv_id": "R016",
+      "type": 10,
+      "language": "A nighttime stroll can be quite charming, don’t you think?\nEven more so if you’re with someone you like.\n...Do you get what I mean?"
+    },
+    "176": {
+      "no": 176,
+      "cv_id": "R016",
+      "type": 11,
+      "language": "Phew... Starting today, I’m Natsumi Hayakawa, dispatched as your collaborator.\nI’m not here to babysit, so don’t cause me any trouble.\nWell, nice to meet you."
+    },
+    "177": {
+      "no": 177,
+      "cv_id": "R017",
+      "type": 1,
+      "language": "Ugh... Morning already...?\nWhat a hassle, but I guess I have to get up...\nNow then, time for breakfast."
+    },
+    "178": {
+      "no": 178,
+      "cv_id": "R017",
+      "type": 2,
+      "language": "The weather at sea is crucial.\nIf the sun's too harsh, people might collapse, and if the sea gets rough, it could damage the ship.\nBut hey, if it's up to me, I can handle even the wildest waves."
+    },
+    "179": {
+      "no": 179,
+      "cv_id": "R017",
+      "type": 3,
+      "language": "When the sun sets, most people settle down to sleep, but pirates aren't like that.\nSome sleep, while others gamble, brawl, or drink.\nHow about it, Savior boy? Care for a drink?"
+    },
+    "180": {
+      "no": 180,
+      "cv_id": "R017",
+      "type": 4,
+      "language": "Once in a while, it's nice to come ashore.\nYou know… sinking my teeth into a big chunk of meat would be great.\nDo you know any good places?"
+    },
+    "181": {
+      "no": 181,
+      "cv_id": "R017",
+      "type": 5,
+      "language": "Staying on land all the time throws me off a bit.\nThe sea really suits me better.\nWhy don’t you give it a try sometime…?"
+    },
+    "182": {
+      "no": 182,
+      "cv_id": "R017",
+      "type": 6,
+      "language": "Hmm...? Interested in this, are you?\nI don’t mind if you look. The guys stare all the time anyway.\n...Want to touch it, perhaps? ❤"
+    },
+    "183": {
+      "no": 183,
+      "cv_id": "R017",
+      "type": 7,
+      "language": "Hahaha... You’re quite bold with your touch, aren’t you? ❤\nI don’t really mind... but it’s a bit unfair if it’s all one-sided.\nHow about I return the favor...❤"
+    },
+    "184": {
+      "no": 184,
+      "cv_id": "R017",
+      "type": 8,
+      "language": "What do you have for breakfast, Savior?\nAs for me, it’s always meat and booze, no matter the time.\nThough, I do eat some veggies too, you know?"
+    },
+    "185": {
+      "no": 185,
+      "cv_id": "R017",
+      "type": 9,
+      "language": "Napping under the shade of a tree is quite the luxury.\nYou don't get chances like this on a ship.\nCare to join me?"
+    },
+    "186": {
+      "no": 186,
+      "cv_id": "R017",
+      "type": 10,
+      "language": "On land, nighttime might just be for sleeping, but it's a bit different on the sea.\nYou look at the stars, find your position, and confirm the path ahead...\nDo you have such a guide in your life?"
+    },
+    "187": {
+      "no": 187,
+      "cv_id": "R017",
+      "type": 11,
+      "language": "Welcome aboard my ship, Savior.\nYou've got guts recruiting a pirate like me.\nHow about flipping the tables and joining my crew instead?"
+    },
+    "188": {
+      "no": 188,
+      "cv_id": "R018",
+      "type": 1,
+      "language": "Good morning!\nOh no, it's already time!!\nHurry up, hurry, let's go!!"
+    },
+    "189": {
+      "no": 189,
+      "cv_id": "R018",
+      "type": 2,
+      "language": "Hey, hey, the sun's still up!\nHave you eaten? Had a break?\nAlright, let's go!!"
+    },
+    "190": {
+      "no": 190,
+      "cv_id": "R018",
+      "type": 3,
+      "language": "It's night already~. How do you want to spend the rest of the day?\nTake a bath and head to bed?\nOr… do something else? ❤"
+    },
+    "191": {
+      "no": 191,
+      "cv_id": "R018",
+      "type": 4,
+      "language": "Oh? What's this? Are you going out?\nAlways going out for missions can be exhausting,\nso why not take a little break and have some fun?"
+    },
+    "192": {
+      "no": 192,
+      "cv_id": "R018",
+      "type": 5,
+      "language": "We're usually with others,\nso how about spending some time alone with me for a change?\nCome on, it'll be nice, right?"
+    },
+    "193": {
+      "no": 193,
+      "cv_id": "R018",
+      "type": 6,
+      "language": "What's this? What's going on?\nOh, could it be... you want to? ❤\nHehehe~... What should I do~? ❤"
+    },
+    "194": {
+      "no": 194,
+      "cv_id": "R018",
+      "type": 7,
+      "language": "Oh my, oh my, are you that curious about me? ❤\nBut for now, you'll have to settle for just touching ❤\nI'll make you feel good later ❤"
+    },
+    "195": {
+      "no": 195,
+      "cv_id": "R018",
+      "type": 8,
+      "language": "Hey, are you ready?\nNot yet? If not, I can help you.\nLet’s do our best today too!"
+    },
+    "196": {
+      "no": 196,
+      "cv_id": "R018",
+      "type": 9,
+      "language": "Lunchtime~! Lunchtime~!\nYou can’t do anything on an empty stomach! So, what’s for lunch today?\nHey, what do you feel like eating?"
+    },
+    "197": {
+      "no": 197,
+      "cv_id": "R018",
+      "type": 10,
+      "language": "Nighttime is kind of inconvenient, isn’t it?\nRunning around can be dangerous since you can’t see what’s ahead!\nWhat do you think?"
+    },
+    "198": {
+      "no": 198,
+      "cv_id": "R018",
+      "type": 11,
+      "language": "Hey! Did you call for me?\nCome on, let’s get moving!\nLooking forward to working with you today!"
+    },
+    "199": {
+      "no": 199,
+      "cv_id": "R019",
+      "type": 1,
+      "language": "It’s morning, wake up…\nTime is limited… It’s not something to waste…\nEven for those who can manipulate it slightly, this remains the same…"
+    },
+    "200": {
+      "no": 200,
+      "cv_id": "R019",
+      "type": 2,
+      "language": "I feel even taking a break is a waste of time…\nBut I suppose I have no choice… I’ll rest for a bit…"
+    },
+    "201": {
+      "no": 201,
+      "cv_id": "R019",
+      "type": 3,
+      "language": "Night, huh... No matter how much time there is, it’s never enough...\nAre you still planning to stay active...?\nDon’t push yourself too hard…"
+    },
+    "202": {
+      "no": 202,
+      "cv_id": "R019",
+      "type": 4,
+      "language": "The daily life of empowered individuals... is merciless...\nThat’s why there are so many who seek salvation, and their numbers keep growing...\nThe academy was established for their sake..."
+    },
+    "203": {
+      "no": 203,
+      "cv_id": "R019",
+      "type": 5,
+      "language": "It’s good to see you getting along well with the other academy students…\nI’m not someone who can often be on the field…\nAll of you, make it back safely…"
+    },
+    "204": {
+      "no": 204,
+      "cv_id": "R019",
+      "type": 6,
+      "language": "What’s wrong…? Staring at me like that…\nHmm… Is it because the lines of the outfit are seductive…?\nEven though there’s no real exposure… just looking at it excites you—could that be a trait of the savior…?"
+    },
+    "205": {
+      "no": 205,
+      "cv_id": "R019",
+      "type": 7,
+      "language": "Don’t rush so much…\nOnce this is done, I’ll make time for you… just wait a little…\nYou’d like to take your time and enjoy it too, wouldn’t you…? ❤"
+    },
+    "206": {
+      "no": 206,
+      "cv_id": "R019",
+      "type": 8,
+      "language": "What are your plans for today’s activities…?\nIf you have free time, make sure your equipment and condition are in order…\nIt could be the moment that determines your fate…"
+    },
+    "207": {
+      "no": 207,
+      "cv_id": "R019",
+      "type": 9,
+      "language": "You… need something…?\nBringing food…? Hmm…\nNow that you mention it, I haven’t eaten yet… Thank you…"
+    },
+    "208": {
+      "no": 208,
+      "cv_id": "R019",
+      "type": 10,
+      "language": "Phew… As expected, my eyes get tired at this hour…\nHm? You’re here…?\nWell… If you’re free, keep me company while I rest…"
+    },
+    "209": {
+      "no": 209,
+      "cv_id": "R019",
+      "type": 11,
+      "language": "I am Haru Tokiyomi, the headmistress of the Academy of Superpowers. You may call me \"Headmistress.\"\nWhile I am not exactly free, I will offer my assistance whenever possible...\nI have high expectations for you..."
+    },
+    "210": {
+      "no": 210,
+      "cv_id": "R022",
+      "type": 1,
+      "language": "Ugh... morning already...?\nI’m so sleepy, can’t I just sleep a bit longer?\nHumans say something like 'Sleeping through the dawn,' right?"
+    },
+    "211": {
+      "no": 211,
+      "cv_id": "R022",
+      "type": 2,
+      "language": "I wonder what’s for lunch today~.\nI’d be happy if they have the same fruit as yesterday...\nThey didn’t have anything like that over there, though~."
+    },
+    "212": {
+      "no": 212,
+      "cv_id": "R022",
+      "type": 3,
+      "language": "Nighttime is our time.\nGood kids should already be asleep by now...\nBut for naughty kids who stay up... I’ll have to play a little prank on you~❤"
+    },
+    "213": {
+      "no": 213,
+      "cv_id": "R022",
+      "type": 4,
+      "language": "My hometown? It's such a boring place.\nThis place, on the other hand, is so much fun!\nJust a little charm, and I can get all the tasty treats I want♪"
+    },
+    "214": {
+      "no": 214,
+      "cv_id": "R022",
+      "type": 5,
+      "language": "Why doesn't my charm work on you?\nWould you mind letting me try a few things…?"
+    },
+    "215": {
+      "no": 215,
+      "cv_id": "R022",
+      "type": 6,
+      "language": "Oh? Are you curious about my chest?\nHuman men really seem to love these, huh?\nGo ahead ❤ Want to give it a touch? ❤"
+    },
+    "216": {
+      "no": 216,
+      "cv_id": "R022",
+      "type": 7,
+      "language": "Does this outfit of mine catch your eye?\nI like it because it's easy to move in, but was it a bit too tempting for you?\nIf you want to touch it, I'll let you have your fill later ❤"
+    },
+    "217": {
+      "no": 217,
+      "cv_id": "R022",
+      "type": 8,
+      "language": "Humans are so good at waking up in the morning, aren't they?\nAren't you sleepy? I'm still sleepy, so I'm going back to bed.\nGood luck~."
+    },
+    "218": {
+      "no": 218,
+      "cv_id": "R022",
+      "type": 9,
+      "language": "Hmm... If charm worked on you, you'd bring me lunch too.\nWell, I guess walking there myself might be fun once in a while.\nDo you want to come with me?"
+    },
+    "219": {
+      "no": 219,
+      "cv_id": "R022",
+      "type": 10,
+      "language": "Oh? You're still awake even though it's nighttime?\nIf you can't sleep, shall I cuddle with you?\nYou might just have a very fun dream... maybe?"
+    },
+    "220": {
+      "no": 220,
+      "cv_id": "R022",
+      "type": 11,
+      "language": "I am Rielle Aldarte, just an ordinary demon.\n...You? Not affected by my charm? How unusual.\nYou seem interesting—mind if I tag along with you?"
+    },
+    "221": {
+      "no": 221,
+      "cv_id": "R020",
+      "type": 1,
+      "language": "Morning, is it...\nI’ll be retreating to my lab, so please do not disturb me, alright?\nOr perhaps... may I study you instead?"
+    },
+    "222": {
+      "no": 222,
+      "cv_id": "R020",
+      "type": 2,
+      "language": "A meal... you say? I’m at a critical point in my research, but...\nI suppose I can spare some time... just a little.\nIn return, you must assist me with my research later, alright?"
+    },
+    "223": {
+      "no": 223,
+      "cv_id": "R020",
+      "type": 3,
+      "language": "The moon is out, I see... Shall we take a little stroll?\nWould you care to join me?\nA moonlit walk has its own charm, don’t you think?"
+    },
+    "224": {
+      "no": 224,
+      "cv_id": "R020",
+      "type": 4,
+      "language": "Progress in my research is rather slow...\nOh my, you’re here at just the right time.\nWould you mind if I collected a small tissue sample from you?"
+    },
+    "225": {
+      "no": 225,
+      "cv_id": "R020",
+      "type": 5,
+      "language": "I feel a bit sleepy...\nHm? You’re asking when I usually sleep?\nWell... come to think of it, when do I ever sleep?"
+    },
+    "226": {
+      "no": 226,
+      "cv_id": "R020",
+      "type": 6,
+      "language": "It seems many people in the world are utterly captivated by the union between men and women, doesn’t it?\nI’ve never been particularly interested in it myself…\nBut… would you mind teaching me about it…? ❤"
+    },
+    "227": {
+      "no": 227,
+      "cv_id": "R020",
+      "type": 7,
+      "language": "My outfit…?\nIf you’re that curious, you’re welcome to touch it.\nCome closer and take a good look. ❤"
+    },
+    "228": {
+      "no": 228,
+      "cv_id": "R020",
+      "type": 8,
+      "language": "Sunlight is such a bother...\nOh no, it’s not that my kind is inherently weak to sunlight.\nIt’s just that I don’t usually see it, you see?"
+    },
+    "229": {
+      "no": 229,
+      "cv_id": "R020",
+      "type": 9,
+      "language": "Please refrain from taking me out during the day.\nUnder the sunlight, I’m not capable of much."
+    },
+    "230": {
+      "no": 230,
+      "cv_id": "R020",
+      "type": 10,
+      "language": "Oh, my dear… good day to you.\nWhat was I doing, you ask? Just my routine moonbathing.\nWould you like to lie down here with me?"
+    },
+    "231": {
+      "no": 231,
+      "cv_id": "R020",
+      "type": 11,
+      "language": "I heard there was a rare research subject here...\nOh, pardon me. I am Selena, a mage.\nAre you the Savior the Headmaster mentioned?"
+    },
+    "232": {
+      "no": 232,
+      "cv_id": "R021",
+      "type": 1,
+      "language": "Good morning.\nWake up.\nLet’s do our best today as well."
+    },
+    "233": {
+      "no": 233,
+      "cv_id": "R021",
+      "type": 2,
+      "language": "Hmm!\nI’ve finished cleaning, so…\nShall we go out somewhere together?"
+    },
+    "234": {
+      "no": 234,
+      "cv_id": "R021",
+      "type": 3,
+      "language": "Fwaa~\nOh, my, you caught me at an embarrassing moment.\nPlease, let this remain our little secret, okay?"
+    },
+    "235": {
+      "no": 235,
+      "cv_id": "R021",
+      "type": 4,
+      "language": "Huh? Umm...\nI was planning to do the laundry, but where is the washboard?"
+    },
+    "236": {
+      "no": 236,
+      "cv_id": "R021",
+      "type": 5,
+      "language": "This outfit?\nWell... someone insisted this would be the best choice...\nUm... is my... behind showing?"
+    },
+    "237": {
+      "no": 237,
+      "cv_id": "R021",
+      "type": 6,
+      "language": "Mm...❤ Are you touching my horn?\nHehe, it tickles a little❤"
+    },
+    "238": {
+      "no": 238,
+      "cv_id": "R021",
+      "type": 7,
+      "language": "U-um... if you keep touching me like that...\nI won't be able to hold myself back anymore…❤\nIf we continue, let's do it in the bedroom... okay?❤"
+    },
+    "239": {
+      "no": 239,
+      "cv_id": "R021",
+      "type": 8,
+      "language": "Good morning, Master,\nbreakfast is already ready for you♪"
+    },
+    "240": {
+      "no": 240,
+      "cv_id": "R021",
+      "type": 9,
+      "language": "Good work.\nWould you like to come over and have lunch with me?"
+    },
+    "241": {
+      "no": 241,
+      "cv_id": "R021",
+      "type": 10,
+      "language": "Welcome back, Master.\nYou must be tired from today.\nWould you like a bath? Dinner? Or perhaps...♡"
+    },
+    "242": {
+      "no": 242,
+      "cv_id": "R021",
+      "type": 11,
+      "language": "Nice to meet you. I am Amaka, here to serve you, my Master.\nI humbly ask for your guidance and support from this day forward."
+    },
+    "243": {
+      "no": 243,
+      "cv_id": "R023",
+      "type": 1,
+      "language": "How long are you planning to sleep?\nIt's already bright and sunny outside~♪\nMake sure to give it your all as a producer today too~♪"
+    },
+    "244": {
+      "no": 244,
+      "cv_id": "R023",
+      "type": 2,
+      "language": "Performing live really gets me pumped up!\nI just love dancing and singing to cute songs!\nThough… I might be a little off-key sometimes…"
+    },
+    "245": {
+      "no": 245,
+      "cv_id": "R023",
+      "type": 3,
+      "language": "Phew, I’m all sweaty… but the concert was so much fun~♪\nMy singing might still need work, but I’ll make the next concert even better♪\nSo, you’d better join me for practice again starting tomorrow♪"
+    },
+    "246": {
+      "no": 246,
+      "cv_id": "R023",
+      "type": 4,
+      "language": "Hmm... doesn’t this outfit seem like it’s missing a few frills?\nHey, hey, what do you think~?\nIt’s an idol’s duty to never stop striving to look cute for everyone."
+    },
+    "247": {
+      "no": 247,
+      "cv_id": "R023",
+      "type": 5,
+      "language": "Being a modern idol isn’t just about being cute, you know?\nYou also need to be fun and strong—it’s super important!\nMy dream is to become a top idol who can give courage and energy to all my fans♪"
+    },
+    "248": {
+      "no": 248,
+      "cv_id": "R023",
+      "type": 6,
+      "language": "Eek! Hmph... Touching an idol, are we...?\nYou shouldn't look at idols with those kinds of eyes!\nThat sort of thing... is only for when we’re alone together... okay?"
+    },
+    "249": {
+      "no": 249,
+      "cv_id": "R023",
+      "type": 7,
+      "language": "Mm...♥ Ah, inside my skirt... No...♥\nHehe... I felt so good when you touched my important place...♥\nEven my overpants are getting wet...\nIf this keeps up, all my fans will notice...♥"
+    },
+    "250": {
+      "no": 250,
+      "cv_id": "R023",
+      "type": 8,
+      "language": "Come on, come on, you have to eat breakfast properly!\nToday's lessons and live performances are packed to the brim!\nOh, of course, you'll be coming along as my producer, right?"
+    },
+    "251": {
+      "no": 251,
+      "cv_id": "R023",
+      "type": 9,
+      "language": "Did you fall for little Kira-chan? Oh, I’m sorry~♪\nKirara is everyone’s idol… but if you really insist,\nI might consider giving you a little kiss♥"
+    },
+    "252": {
+      "no": 252,
+      "cv_id": "R023",
+      "type": 10,
+      "language": "Eek! Oh, come on... I haven’t even showered yet, so no way!\nHuh, you like me like this...? Eh~... Could it be you’re a pervert...?"
+    },
+    "253": {
+      "no": 253,
+      "cv_id": "R023",
+      "type": 11,
+      "language": "Kirara-chan on stage!\nYou’re going to make me a top idol, right?\nMake sure you produce me properly!"
+    },
+    "254": {
+      "no": 254,
+      "cv_id": "R001_01",
+      "type": 20,
+      "language": " (You don't have to hold back~ ♥) ...Ah, this is embarrassing!"
+    },
+    "255": {
+      "no": 255,
+      "cv_id": "R001",
+      "type": 16,
+      "language": "Ugh...\n(Come on, let's do it already♥)"
+    },
+    "256": {
+      "no": 256,
+      "cv_id": "R001",
+      "type": 17,
+      "language": "....Ah♥ Wowwww!?♥ Mm, ah, aaaahhh~!♥\n(Hey, we're finally having some loving fun, so make sure I climax, okay~♥)"
+    },
+    "257": {
+      "no": 257,
+      "cv_id": "R001",
+      "type": 18,
+      "language": "Kyou-chan too... that girl also likes you--\n(--Ah!?♥ Oh, aaaah!?♥ Hey, wait... nngh!♥)"
+    },
+    "258": {
+      "no": 258,
+      "cv_id": "R001",
+      "type": 19,
+      "language": "Ah, ah, aaaah!♥ ...Ohhh!♥ Ahh!♥ Aaaahhhh!♥\n(Ahi!?♥ Oh, mm, huh, huh!♥ Mm, aahh!♥)"
+    },
+    "259": {
+      "no": 259,
+      "cv_id": "R002",
+      "type": 16,
+      "language": "Well, can't help it..."
+    },
+    "260": {
+      "no": 260,
+      "cv_id": "R002",
+      "type": 17,
+      "language": "Haah, haah...♥ Mmm♥ Mmm♥... Mmm♥ Come on♥ Come on...♥ Mmm♥ Mmmah♥"
+    },
+    "261": {
+      "no": 261,
+      "cv_id": "R002",
+      "type": 18,
+      "language": "Mmm♥ Again♥ You're releasing too much... such lewd juices...♥"
+    },
+    "262": {
+      "no": 262,
+      "cv_id": "R002",
+      "type": 19,
+      "language": "...Mmm... Mmm♥ Ah♥ Haah... Haaah♥"
+    },
+    "263": {
+      "no": 263,
+      "cv_id": "R003_01",
+      "type": 20,
+      "language": "Whoops! ♥ Oh, whoa! ♥ Here it comes, here it comes, here it comes! ♥"
+    },
+    "264": {
+      "no": 264,
+      "cv_id": "R004",
+      "type": 12,
+      "language": "Oh my, that's naughty~♥ Pupupu♥"
+    },
+    "265": {
+      "no": 265,
+      "cv_id": "R004",
+      "type": 13,
+      "language": "Come on, come on~♥ Nn, nn♥ Nn aaa a♥...... Hic, ha......♥ Nn, hot"
+    },
+    "266": {
+      "no": 266,
+      "cv_id": "R004",
+      "type": 14,
+      "language": "Nn aaa a♥ Ha, nn, aha, nn♥ Nnnn♥"
+    },
+    "267": {
+      "no": 267,
+      "cv_id": "R004",
+      "type": 15,
+      "language": "Ha, nn, ha, nn, ngo, guu♥ Foo, ha, ha, ahihi♥ Nn, ohhooo♥ Nnhooooo♥"
+    },
+    "268": {
+      "no": 268,
+      "cv_id": "R007_01",
+      "type": 20,
+      "language": "Ah...♥ Ah... uh... a, a, aah, aah...♥ Ohhh...♥ Ahhhhh...♥♥"
+    },
+    "269": {
+      "no": 269,
+      "cv_id": "R007_01",
+      "type": 21,
+      "language": "Guh, haah, haah, hee... ahfoo...♥"
+    },
+    "270": {
+      "no": 270,
+      "cv_id": "R007_01",
+      "type": 22,
+      "language": "Ah, oh, ohhh♥ hic♥ squelch squelch, slosh slosh♥ ohh♥ haa, hic, ha, haa, aoooh♥ ahh... haa, haa..."
+    },
+    "271": {
+      "no": 271,
+      "cv_id": "R007_02",
+      "type": 20,
+      "language": "Hehe, you there~♥"
+    },
+    "272": {
+      "no": 272,
+      "cv_id": "R007_02",
+      "type": 21,
+      "language": "Come now, come now♥ Hurry up... do it quickly♥"
+    },
+    "273": {
+      "no": 273,
+      "cv_id": "R007",
+      "type": 12,
+      "language": "Haah, haah... haah, haah haah...!"
+    },
+    "274": {
+      "no": 274,
+      "cv_id": "R007",
+      "type": 13,
+      "language": "Hic... mmgaaahh♥ Aghiiiieeeaaahhh♥"
+    },
+    "275": {
+      "no": 275,
+      "cv_id": "R007",
+      "type": 14,
+      "language": "Oh, oh, ooohhh~!?♥♥ A-ah, nghii, hahii, ohh gooood♥ Oooohhh♥"
+    },
+    "276": {
+      "no": 276,
+      "cv_id": "R007",
+      "type": 15,
+      "language": "Oh, ooohhh~♥ Ohoooohhh♥ I-kyuu, I-kyuuu, I-kyuuuuuhhh♥"
+    },
+    "277": {
+      "no": 277,
+      "cv_id": "R007",
+      "type": 16,
+      "language": "Ah, aahh♥ Oooh, oooohhhh…♥♥"
+    },
+    "278": {
+      "no": 278,
+      "cv_id": "R007",
+      "type": 17,
+      "language": "Ugh, ooohh♥ Oh♥ Ha, ha, ha, ha, ahi…♥"
+    },
+    "279": {
+      "no": 279,
+      "cv_id": "R007",
+      "type": 18,
+      "language": "Ah, gihi♥ Oh♥ Ha, hi, ha, ha, ha, aooohhh♥ Hahi♥ Afuoohh♥ Ah, ahi♥"
+    },
+    "280": {
+      "no": 280,
+      "cv_id": "R007",
+      "type": 19,
+      "language": "Mmphooohh♥ Oh, oooohhh~♥ Ohhh♥ I'm cumming, cumming, cummiiing♥"
+    },
+    "281": {
+      "no": 281,
+      "cv_id": "R008_01",
+      "type": 20,
+      "language": "Ah, ahhh! ♥ N-ah, ahhh, ah! ♥ Ngh, huh, ahh... ♥"
+    },
+    "282": {
+      "no": 282,
+      "cv_id": "R008_01",
+      "type": 21,
+      "language": "Haa, hahhh! ♥ Mmm, huh, ah, ahhhh! ♥ Ahh, ahhhh~... ♥"
+    },
+    "283": {
+      "no": 283,
+      "cv_id": "R008",
+      "type": 12,
+      "language": "Hmm~ hmm~..."
+    },
+    "284": {
+      "no": 284,
+      "cv_id": "R008",
+      "type": 13,
+      "language": "Huu, huu...♥ Ahh♥ Ah, haaah!♥ Mmmah, ha, aaaah!♥ Mmm, huu, fua, aaaaaah!♥"
+    },
+    "285": {
+      "no": 285,
+      "cv_id": "R008",
+      "type": 14,
+      "language": "Mmm♥ Huu, huu...♥ Huu, fua...♥"
+    },
+    "286": {
+      "no": 286,
+      "cv_id": "R008",
+      "type": 15,
+      "language": "Look, you came♥ Came♥ Came!♥ Haah, aaaah!♥"
+    },
+    "287": {
+      "no": 287,
+      "cv_id": "R009",
+      "type": 12,
+      "language": "Sniff sniff, inhale, exhale……♥"
+    },
+    "288": {
+      "no": 288,
+      "cv_id": "R009",
+      "type": 13,
+      "language": "Ah, ah……♥ Mmm♥ Ah, ah……♥ Ah, ah~……♥"
+    },
+    "289": {
+      "no": 289,
+      "cv_id": "R009",
+      "type": 14,
+      "language": "Mmm, ha, hi-ha……ya-ha♥ Hyaa♥ Hya, a-hit, ah, ah, ah……♥"
+    },
+    "290": {
+      "no": 290,
+      "cv_id": "R009",
+      "type": 15,
+      "language": "Ah, ngu-gu, a-gu, ngu, ju, ju-bo, n-fuu♥ Ah, ah, n-ju, mmm♥ Mmm…, mmm♥ Hii, no, haa……, ha, gu, u-ju♥ Ah, ah, n-bu-ju, haa……♥"
+    },
+    "291": {
+      "no": 291,
+      "cv_id": "R010_01",
+      "type": 20,
+      "language": "Ngiii!?♥ Nna, aaaahh!♥"
+    },
+    "292": {
+      "no": 292,
+      "cv_id": "R010_01",
+      "type": 21,
+      "language": "Nfuu!♥ Nna, haa, aa, aaaahh~! Foo, nna, aaaahhhh~~!!♥♥"
+    },
+    "293": {
+      "no": 293,
+      "cv_id": "R010",
+      "type": 12,
+      "language": "Haah, haah... Fuu, fuu...!! ♥"
+    },
+    "294": {
+      "no": 294,
+      "cv_id": "R010",
+      "type": 13,
+      "language": "Haah... haah... Nku! ♥ Fua, haah, haah! ♥ Ahh, right there... Uu, ku, haaa... ♥"
+    },
+    "295": {
+      "no": 295,
+      "cv_id": "R010",
+      "type": 14,
+      "language": "Haah... N-ooooh ♥ Haah ♥ Oh, on! ♥ Ngh, haah, aah, aaaah! ♥ Haahh! ♥"
+    },
+    "296": {
+      "no": 296,
+      "cv_id": "R010",
+      "type": 15,
+      "language": "Hauuuuuh!? ♥ Ngh, nku! ♥ Fuuu, uu, ngh, ngh, nnnnnn~~!! ♥♥"
+    },
+    "297": {
+      "no": 297,
+      "cv_id": "R011_01",
+      "type": 20,
+      "language": "……tch, haah, foooo♥ oh nooo……♥"
+    },
+    "298": {
+      "no": 298,
+      "cv_id": "R011_01",
+      "type": 21,
+      "language": "Mmm~♥ mhah♥ ahh♥ …mm♥"
+    },
+    "299": {
+      "no": 299,
+      "cv_id": "R011",
+      "type": 12,
+      "language": "Haaah...♥ Fuu...♥"
+    },
+    "300": {
+      "no": 300,
+      "cv_id": "R011",
+      "type": 13,
+      "language": "It's bubbling up~ sooo~ hah, haa, haa~ Both my cock and pussy feel amazing when they rub together~♥♥"
+    },
+    "301": {
+      "no": 301,
+      "cv_id": "R011",
+      "type": 14,
+      "language": "Hah! Ohho!♥ Haa, haa, hya, ahhi!♥♥"
+    },
+    "302": {
+      "no": 302,
+      "cv_id": "R011",
+      "type": 15,
+      "language": "O-oh! O-oh! Ohhn!♥ Fwooooh!♥ I'm gonna~ I'm gonna...!♥ Nngh! Uuuh! Nnaaah! Ooooh!♥"
+    },
+    "303": {
+      "no": 303,
+      "cv_id": "R011",
+      "type": 16,
+      "language": "Ah, oh...♥ Ahii...♥"
+    },
+    "304": {
+      "no": 304,
+      "cv_id": "R011",
+      "type": 17,
+      "language": "Ahh♥ Oh♥ Hoo, oh, ohh♥ Fohhh♥ Ohfu♥ Nho♥ My pussy is cumming...♥♥"
+    },
+    "305": {
+      "no": 305,
+      "cv_id": "R011",
+      "type": 18,
+      "language": "Ku♥ Haa, fuhah, nhaa♥ Nku♥ Oh♥"
+    },
+    "306": {
+      "no": 306,
+      "cv_id": "R011",
+      "type": 19,
+      "language": "Ku, uu♥ Mo, I'm cumming♥ I'm cumming♥ Fuah♥ ...Agu♥"
+    },
+    "307": {
+      "no": 307,
+      "cv_id": "R012_01",
+      "type": 20,
+      "language": "Mm, haa, haa, mhahh♥ oh, huh, mm, fo, ohh♥ oh♥"
+    },
+    "308": {
+      "no": 308,
+      "cv_id": "R012_01",
+      "type": 21,
+      "language": "Ah, ah... ahi, agh, ah, ah~♥"
+    },
+    "309": {
+      "no": 309,
+      "cv_id": "R012_02",
+      "type": 20,
+      "language": "I feel good...♥ Princess..."
+    },
+    "310": {
+      "no": 310,
+      "cv_id": "R012_02",
+      "type": 21,
+      "language": "Ah, uh, mm♥ mm♥ higu♥ mhmm♥ ahh♥ mm, ah, ahh!... ahi, agi, ah, a~♥ mhmm♥"
+    },
+    "311": {
+      "no": 311,
+      "cv_id": "R012_02",
+      "type": 22,
+      "language": "Hya, haa♥ ...ah, ah, ahi, mm, hi, ahaa♥ agu, uu, uu♥ mhaaa♥ ohah, oooh♥ mm, fooh, ohoh♥ oooh"
+    },
+    "312": {
+      "no": 312,
+      "cv_id": "R012",
+      "type": 12,
+      "language": "Ah, uh...♥ Mmm...♥ ...Mmm♥"
+    },
+    "313": {
+      "no": 313,
+      "cv_id": "R012",
+      "type": 13,
+      "language": "I'm not drunk or anything...♥"
+    },
+    "314": {
+      "no": 314,
+      "cv_id": "R012",
+      "type": 14,
+      "language": "Haa, mm, haa, my stomach, higuu♥"
+    },
+    "315": {
+      "no": 315,
+      "cv_id": "R012",
+      "type": 15,
+      "language": "Ahi, agi, ah, aaah♥ Mmmah♥ Ah, uh, fuu♥ Mmm, haa, haa, mmfoooh♥ Oh, ooh♥ I'm, I'm cumming♥ Ah, aaah♥"
+    },
+    "316": {
+      "no": 316,
+      "cv_id": "R013_01",
+      "type": 20,
+      "language": "Nuuu...♥ Fu, ah... haah...♥"
+    },
+    "317": {
+      "no": 317,
+      "cv_id": "R013_01",
+      "type": 21,
+      "language": "Hauuu!♥ Nn, fuuu...!!♥ Nn, haah...♥"
+    },
+    "318": {
+      "no": 318,
+      "cv_id": "R013",
+      "type": 12,
+      "language": "Ah... ♥ ...Ah! ♥ Aah... ♥"
+    },
+    "319": {
+      "no": 319,
+      "cv_id": "R013",
+      "type": 13,
+      "language": "Phew, phew! ♥ No, no...! ♥ Ah, aah... ♥ Uh, ah, ah... fuh, aaaah...! ♥"
+    },
+    "320": {
+      "no": 320,
+      "cv_id": "R013",
+      "type": 14,
+      "language": "Aah!? ♥ Ah, ngh, fuh, aah! ♥ Nngh! ♥ Nfuu, phew, ngh, haaan! ♥"
+    },
+    "321": {
+      "no": 321,
+      "cv_id": "R013",
+      "type": 15,
+      "language": "Fuh, fuh, ah, aah! ♥ Ah, aah! ♥ I'm...! ♥ I'm...!! ♥ Ngh, phew! ♥ Fuh, haa, aaaah! ♥♥"
+    },
+    "322": {
+      "no": 322,
+      "cv_id": "R014_01",
+      "type": 20,
+      "language": "...Haah♥ Haah…♥ Fuah, fuahh, mm, haaahhn!♥ Ugh..."
+    },
+    "323": {
+      "no": 323,
+      "cv_id": "R014_01",
+      "type": 21,
+      "language": "Ahi, nhi!♥ Ahi, ahiii!♥ Big bro!♥ Big bro!♥ Aahh, fuah, aaaahhh!♥"
+    },
+    "324": {
+      "no": 324,
+      "cv_id": "R014_01",
+      "type": 22,
+      "language": "Ahhh... ahiiii! ♥"
+    },
+    "325": {
+      "no": 325,
+      "cv_id": "R014",
+      "type": 12,
+      "language": "Umm...♥ Haa, haaa...♥"
+    },
+    "326": {
+      "no": 326,
+      "cv_id": "R014",
+      "type": 13,
+      "language": "Haaa...♥ More♥ Do more♥ Fua, fuua, haaan!♥"
+    },
+    "327": {
+      "no": 327,
+      "cv_id": "R014",
+      "type": 14,
+      "language": "Unn♥ Nhi!♥ Hi, hi, fuu!♥ Fua, fuua, n!♥ Nnn!♥"
+    },
+    "328": {
+      "no": 328,
+      "cv_id": "R014",
+      "type": 15,
+      "language": "N♥ N♥ N, Onii-san!♥ Onii-san!♥ Aaa, fua, aaa!♥"
+    },
+    "329": {
+      "no": 329,
+      "cv_id": "R015_01",
+      "type": 20,
+      "language": "Ah...♥ Ah...♥ Ah, ahhh...♥"
+    },
+    "330": {
+      "no": 330,
+      "cv_id": "R015_01",
+      "type": 21,
+      "language": "Ahhaaa...♥ Ngu...♥ Agu, hagu...♥ Aahh...♥"
+    },
+    "331": {
+      "no": 331,
+      "cv_id": "R016_01",
+      "type": 20,
+      "language": "Ah, aheeee...♥ Agu, ahi, hi... kuu, uh...♥♥"
+    },
+    "332": {
+      "no": 332,
+      "cv_id": "R016_01",
+      "type": 21,
+      "language": "Naaah...♥ Ha, ha, nya, no, oo... fooooo...♥♥"
+    },
+    "333": {
+      "no": 333,
+      "cv_id": "R016",
+      "type": 12,
+      "language": "Hahh... hahh... haahh... aaahhh...♥♥"
+    },
+    "334": {
+      "no": 334,
+      "cv_id": "R016",
+      "type": 13,
+      "language": "Hiiih... hyaahh♥ I-I'm coming! C-cumming! Aaahh♥ Nnngh... oooohh... fuaaahhh...♥♥ Aahh... aahh... haaah... haaah..."
+    },
+    "335": {
+      "no": 335,
+      "cv_id": "R016",
+      "type": 14,
+      "language": "Nnnhoooohhh♥ Nnhooo~♥ Ohh... ohh... ohooohh♥"
+    },
+    "336": {
+      "no": 336,
+      "cv_id": "R016",
+      "type": 15,
+      "language": "...Eh...? Ah... aah, aah, aah...♥ Hiih, ha-guaaahhhh...♥♥"
+    },
+    "337": {
+      "no": 337,
+      "cv_id": "R016",
+      "type": 16,
+      "language": "Haah, haah, mmm..."
+    },
+    "338": {
+      "no": 338,
+      "cv_id": "R016",
+      "type": 17,
+      "language": "Ugh, mmm♥ Hahee♥ Ah, uh, uh... Can't, can't hold back, ohhhh...♥♥"
+    },
+    "339": {
+      "no": 339,
+      "cv_id": "R016",
+      "type": 18,
+      "language": "Hi, ahii♥ Ugh, ah! Ha, hi, ah!"
+    },
+    "340": {
+      "no": 340,
+      "cv_id": "R016",
+      "type": 19,
+      "language": "Ah, ah, haah, ah, ah, hahgaaaah...♥♥"
+    },
+    "341": {
+      "no": 341,
+      "cv_id": "R017_01",
+      "type": 20,
+      "language": "That's right, I need to thank you for today...♥"
+    },
+    "342": {
+      "no": 342,
+      "cv_id": "R017_01",
+      "type": 21,
+      "language": "Nha, ahaa, aa, aah...♥"
+    },
+    "343": {
+      "no": 343,
+      "cv_id": "R017_01",
+      "type": 22,
+      "language": "Hehe...♥ My pussy is so wet too..."
+    },
+    "344": {
+      "no": 344,
+      "cv_id": "R018",
+      "type": 12,
+      "language": "Nkuu! Haah♥ Nn, nn♥ Hafuu...♥"
+    },
+    "345": {
+      "no": 345,
+      "cv_id": "R018",
+      "type": 13,
+      "language": "Ahaaah♥ Ah, ah, nn, nn…♥… Haaah♥"
+    },
+    "346": {
+      "no": 346,
+      "cv_id": "R018",
+      "type": 14,
+      "language": "Hic♥ Nn, ah, ah…♥ Nn, ah, ah…♥♥ Nnoo, ohhuu♥… Nnhooo♥"
+    },
+    "347": {
+      "no": 347,
+      "cv_id": "R018",
+      "type": 15,
+      "language": "Haa, haaah… Huh, haaaah… Nn…♥♥"
+    },
+    "348": {
+      "no": 348,
+      "cv_id": "R020",
+      "type": 12,
+      "language": "Ha... ha... ha.........."
+    },
+    "349": {
+      "no": 349,
+      "cv_id": "R020",
+      "type": 13,
+      "language": "Ha♥ Ha♥ Mmha...♥ Ah... nnhu♥ Mmnn...♥ Aaaa...♥"
+    },
+    "350": {
+      "no": 350,
+      "cv_id": "R020",
+      "type": 14,
+      "language": "Ah, ah, ah, ku, nn, nn♥ Ah...♥"
+    },
+    "351": {
+      "no": 351,
+      "cv_id": "R020",
+      "type": 15,
+      "language": "Ah, ahn, ha♥ Au, nnaaaa, aaaaa♥"
+    },
+    "352": {
+      "no": 352,
+      "cv_id": "R021",
+      "type": 12,
+      "language": "Ah... ahh...♥ Mmm... Master...♥"
+    },
+    "353": {
+      "no": 353,
+      "cv_id": "R021",
+      "type": 13,
+      "language": "Mmm♥ Hyaa♥ Ah...♥ Mmm...♥ Haa... haah...♥"
+    },
+    "354": {
+      "no": 354,
+      "cv_id": "R021",
+      "type": 14,
+      "language": "Ah...♥ Ah♥ Ah♥ ...Ahn♥ Aahhn♥ Th-there♥ Mmmhaa♥ Ah♥ Aaahh♥"
+    },
+    "355": {
+      "no": 355,
+      "cv_id": "R021",
+      "type": 15,
+      "language": "Ahn♥ Mmmhaa♥ Mmm♥ Ah♥ Aahhn♥ Ah♥ Ah, mmahhh♥ ...Haa... haah...♥"
+    },
+    "356": {
+      "no": 356,
+      "cv_id": "R023_01",
+      "type": 20,
+      "language": "Ugh... I really shouldn't be doing something lewd like this..."
+    },
+    "357": {
+      "no": 357,
+      "cv_id": "R023",
+      "type": 16,
+      "language": "Do you want your little dick to be stroked~ stroked~? ♥"
+    },
+    "358": {
+      "no": 358,
+      "cv_id": "R023",
+      "type": 17,
+      "language": "Squelch squelch, smack smack, rub rub ♥"
+    },
+    "359": {
+      "no": 359,
+      "cv_id": "R023",
+      "type": 18,
+      "language": "Stroke stroke, slide slide... squirt squirt squirt ♥♥"
+    },
+    "360": {
+      "no": 360,
+      "cv_id": "R023",
+      "type": 19,
+      "language": "Heave ho, scrub scrub, stroke stroke ♪ Squeeze squeeze, ahh ♥ ...Came, didn't you? ♥"
+    },
+    "361": {
+      "no": 361,
+      "cv_id": "R007_03",
+      "type": 20,
+      "language": "Ah, I'm so bored~..."
+    },
+    "362": {
+      "no": 362,
+      "cv_id": "R007_03",
+      "type": 21,
+      "language": "Haa... Mmmphooo!?♥♥ Oh, oh, moo, I'm gonna—haa, hi♥ Already, mmphooo♥ Oh, ohhh~♥"
+    },
+    "363": {
+      "no": 363,
+      "cv_id": "R020_01",
+      "type": 20,
+      "language": "Haah... ♥ ...Mmm♥ Ahh♥ Mmm♥ Nn, mm♥ Mmm♥ Ohh♥ Ooh♥ Ahh♥ Ahhh♥"
+    },
+    "364": {
+      "no": 364,
+      "cv_id": "R020_01",
+      "type": 21,
+      "language": "Ahh, ahh, hah♥ Ah, mmmmm♥ Mmm, fuuuun♥ Mmm♥ ...Ahh♥ Ahhhh♥"
+    },
+    "365": {
+      "no": 365,
+      "cv_id": "R020_01",
+      "type": 22,
+      "language": "Ahh...♥ Mmm♥"
+    },
+    "366": {
+      "no": 366,
+      "cv_id": "R020_01",
+      "type": 23,
+      "language": "Ahh...♥ Ahhh...♥ ...Mmm♥"
+    },
+    "367": {
+      "no": 367,
+      "cv_id": "R020",
+      "type": 16,
+      "language": "Ha...♥ Ha...♥"
+    },
+    "368": {
+      "no": 368,
+      "cv_id": "R020",
+      "type": 17,
+      "language": "Ahh♥ Ahh♥ It feels so good♥ Something this pleasurable... I could get addicted to it♥ ...Mmm♥"
+    },
+    "369": {
+      "no": 369,
+      "cv_id": "R020",
+      "type": 18,
+      "language": "Ah, ah, ah, uh, m, mm♥ Ah...♥"
+    },
+    "370": {
+      "no": 370,
+      "cv_id": "R020",
+      "type": 19,
+      "language": "Mm♥ Oh♥ Ohh♥ I'm coming again♥ I'm cumming♥ Ah♥ Ahhh♥"
+    },
+    "371": {
+      "no": 371,
+      "cv_id": "R020_02",
+      "type": 20,
+      "language": "Ah, mmm♥ Ahn, mmm…♥ Fuh, uah…♥ Ah, ah, ah, kuu, n, mmm♥ Ah…♥ I’m… cumming…♥"
+    },
+    "372": {
+      "no": 372,
+      "cv_id": "R020_02",
+      "type": 21,
+      "language": "Haaah…………ah, mmm…♥ Mmm♥ Ohh♥ Oohh♥ Mmm♥ Ahh♥ It’s… coming in…♥ N, kuhu… ahh…♥ Ah, ahn, haah♥ Au, nnaaaah, aaaaaah♥"
+    },
+    "373": {
+      "no": 373,
+      "cv_id": "R022_01",
+      "type": 20,
+      "language": "Haaah…♥ Mmh…♥ Ngh♥ Aah…♥ Wh-why all of a sudden…? Ah!?♥"
+    },
+    "374": {
+      "no": 374,
+      "cv_id": "R022_01",
+      "type": 21,
+      "language": "Ahhn♥ Ahhn♥ Mmh, mmnh…♥ Mmh♥ Mmnh♥ Aaaah♥ Ohh♥ Ooooh♥ O-fuu♥ Nnnh♥ Haaah♥"
+    },
+    "375": {
+      "no": 375,
+      "cv_id": "R022_01",
+      "type": 22,
+      "language": "Nhaaah♥ Aaah♥ Ohh♥ Nhoo♥ Ohhooooh♥ So good♥ Mmmmh♥ Ahh♥ Ahn♥ Hah♥ Aaaah…♥"
+    },
+    "376": {
+      "no": 376,
+      "cv_id": "R022_01",
+      "type": 23,
+      "language": "Aah!?♥ I-is that it?♥ Aah, ahhn♥"
+    },
+    "377": {
+      "no": 377,
+      "cv_id": "R022_02",
+      "type": 20,
+      "language": "Haaah...♥ Mmm...♥ Nghh♥ Haaah♥ Ahh...♥ Haaah...♥ Mmm♥ Haaah♥ Haaah♥ Ah—haaah♥"
+    },
+    "378": {
+      "no": 378,
+      "cv_id": "R022_02",
+      "type": 21,
+      "language": "Mmnnh♥ Ohh♥ Aaah♥ Mmh♥ Ohh♥ Ahh♥ Hh—kuhnn♥ Ahh, mnh, haaaahhhhh♥"
+    },
+    "379": {
+      "no": 379,
+      "cv_id": "R022",
+      "type": 12,
+      "language": "Haaahh… ♥ Ohhh ♥ Ouuuuh ♥ Nnnuhh ♥ Uuhh ♥ Nnmmuuuuhh ♥ Nngguuuhh ♥ Ohhhuhh ♥ Ghhkkk… ♥ Nmmuuuuhh… ♥ Nnnnnnnhhh ♥"
+    },
+    "380": {
+      "no": 380,
+      "cv_id": "R022",
+      "type": 13,
+      "language": "Nnnnhhh! Ohhhuhhh! Ohhh! Guuhhhfffhh!"
+    },
+    "381": {
+      "no": 381,
+      "cv_id": "R022",
+      "type": 14,
+      "language": "Nmmuhhh ♥ Chuup ♥ Aaehhh ♥ Nnppuuhh, nmmuhhh ♥ Ughhh ♥ Uuhhh ♥ Nnnnhhh ♥ Mmgguuuuuhhh ♥ Nnnggguuuhhh ♥"
+    },
+    "382": {
+      "no": 382,
+      "cv_id": "R014_02",
+      "type": 20,
+      "language": "Haaah… ❤ Haaah… ❤ Hiiiiiih! ❤ Hiiiih! ❤ Nii-san, y-you can’t… ❤ Auuuh, aaaaahhh! ❤"
+    },
+    "383": {
+      "no": 383,
+      "cv_id": "R014_02",
+      "type": 21,
+      "language": "Ahh!? ❤ Aahiiih ❤ Nnnnh! ❤ Nhhiiiiih! ❤ Auuuh, auuuuhh! ❤"
+    },
+    "384": {
+      "no": 384,
+      "cv_id": "R014_02",
+      "type": 22,
+      "language": "Uuuh… ❤ Haaaoooh!? ❤ Hiiiiiiiih!? ❤ Fuuuh! ❤ Ohhh! ❤ Nnghh! ❤ Ooooh!! ❤ Ohhh! ❤ Ohhh! ❤ Oghhh! ❤ D-don’t, I can’t take it! ❤ Ahhhiiiih! ❤ Fuuuh! ❤ Ohhh! ❤ Ohhh! ❤ Oooohhh~! ❤❤"
+    },
+    "385": {
+      "no": 385,
+      "cv_id": "R014_02",
+      "type": 23,
+      "language": "Uuuh… ❤ Hiiiiiiih! ❤ Ahhh!? ❤ Nii-san! ❤ Haaagh! ❤ Uuuh, nnnh, aaaaahhh~!! ❤❤"
+    },
+    "386": {
+      "no": 386,
+      "cv_id": "R021_01",
+      "type": 20,
+      "language": "Th-there♥ Aahhhhnn♥ Mmmnnn♥ Nnhhuuu~♥ Aaahhh♥"
+    },
+    "387": {
+      "no": 387,
+      "cv_id": "R021_01",
+      "type": 21,
+      "language": "Ahhn♥ Aahhhhnn♥ Mmmnnn!♥ Ah—Aaaahhhh!♥ Aaahh... ahh...♥ Nnnghh...♥"
+    },
+    "388": {
+      "no": 388,
+      "cv_id": "R021",
+      "type": 16,
+      "language": "Haa... haa... haaah..."
+    },
+    "389": {
+      "no": 389,
+      "cv_id": "R021",
+      "type": 17,
+      "language": "Nnh♥ Naaah♥ Master... nnh♥ naaah♥ Ahh♥ Aaahh♥ Ahn, ahn♥ Hah, aahh♥ Aaaahhh♥"
+    },
+    "390": {
+      "no": 390,
+      "cv_id": "R021",
+      "type": 18,
+      "language": "Aah, nnh♥ Kuu, nnyaah♥ Nnn♥ Nnh♥ Ahn♥ Aahh♥"
+    },
+    "391": {
+      "no": 391,
+      "cv_id": "R021",
+      "type": 19,
+      "language": "Nnh♥ Kuu, nnyaah♥ Aaahn♥ Master♥ If you keep being that intense... I-I’ll♥ Nnghh♥"
+    },
+    "392": {
+      "no": 392,
+      "cv_id": "R009_01",
+      "type": 20,
+      "language": "Curious about this outfit?\nTo avoid getting snagged by enemy attacks, I keep the fabric minimal...\nBut still, don’t you think it’s a bit too revealing...?"
+    },
+    "393": {
+      "no": 393,
+      "cv_id": "R009_01",
+      "type": 21,
+      "language": "Mmm♥ Should I charge extra for touching?♥\nJust kidding, I don’t actually dislike naughty things♥"
+    },
+    "394": {
+      "no": 394,
+      "cv_id": "R017_02",
+      "type": 20,
+      "language": "Haa, ngh…… a, ahh, nn, kuu, haaaah♥ Nha, ahaha, aaah, aaaah♥ Haa, nn……"
+    },
+    "395": {
+      "no": 395,
+      "cv_id": "R017_02",
+      "type": 21,
+      "language": "Hehehe……♥ Kusu, kusu…… dear Savior-kun…… hehehe……♥"
+    },
+    "396": {
+      "no": 396,
+      "cv_id": "R017_02",
+      "type": 22,
+      "language": "…nn, nnnuh♥ …haa, haa, nfuahhh♥ Ah, ahhaaah……♥♥ Nha, ahaha, ahh, aaahhh♥"
+    },
+    "397": {
+      "no": 397,
+      "cv_id": "R026",
+      "type": 1,
+      "language": "Good morning. You’re up early again today. How about some coffee?"
+    },
+    "398": {
+      "no": 398,
+      "cv_id": "R026",
+      "type": 2,
+      "language": "Welcome. Today’s recommendation is the sunflower blend tea. It’ll lift your spirits, so I’d love for you to have some if you’re feeling tired."
+    },
+    "399": {
+      "no": 399,
+      "cv_id": "R026",
+      "type": 3,
+      "language": "When I’m alone at night, my heart gets restless with loneliness and fear… so, um, may I come a little closer?"
+    },
+    "400": {
+      "no": 400,
+      "cv_id": "R026",
+      "type": 4,
+      "language": "Flowers are beautiful but also delicate. That’s why, when you care for them and pour your love into them, they bloom stronger than anyone else. …Maybe people are the same way."
+    },
+    "401": {
+      "no": 401,
+      "cv_id": "R026",
+      "type": 5,
+      "language": "At the café, I want to keep smiling. But sometimes, deep inside, I’m terrified of losing control of myself. …Even so, would you still accept me?"
+    },
+    "402": {
+      "no": 402,
+      "cv_id": "R026",
+      "type": 6,
+      "language": "W–when you suddenly get that close, I can’t help but feel embarrassed. But… if there aren’t any customers around… ♥"
+    },
+    "403": {
+      "no": 403,
+      "cv_id": "R026",
+      "type": 7,
+      "language": "Mmm… ♥ When you touch me like that, my body feels so warm… ♥ This is your fault, you know—take responsibility, okay?"
+    },
+    "404": {
+      "no": 404,
+      "cv_id": "R026",
+      "type": 8,
+      "language": "The café mornings are always hectic, but if you help out… it feels like it’ll become such a bright and beautiful day."
+    },
+    "405": {
+      "no": 405,
+      "cv_id": "R026",
+      "type": 9,
+      "language": "I love the café during lunchtime—it’s lively, with everyone gathered to enjoy flowers and coffee together. I hope you enjoy it too."
+    },
+    "406": {
+      "no": 406,
+      "cv_id": "R026",
+      "type": 10,
+      "language": "Being alone at night feels a bit scary to me, so… if you could stay by my side, I’d be really happy."
+    },
+    "407": {
+      "no": 407,
+      "cv_id": "R026",
+      "type": 11,
+      "language": "I’m Riana Kagamisaka, a student who runs the Flower Café. …From now on, I hope I can keep blooming by your side."
+    },
+    "408": {
+      "no": 408,
+      "cv_id": "R014",
+      "type": 16,
+      "language": "Haa...❤ Haa...❤"
+    },
+    "409": {
+      "no": 409,
+      "cv_id": "R014",
+      "type": 17,
+      "language": "Fuaa, fuaa...❤ ...Auuhh, big brother... I'm sorrryyy...❤"
+    },
+    "410": {
+      "no": 410,
+      "cv_id": "R014",
+      "type": 18,
+      "language": "Aahii, aahii... auuuuh!❤❤"
+    },
+    "411": {
+      "no": 411,
+      "cv_id": "R014",
+      "type": 19,
+      "language": "Nnghii!❤ Oh゙!❤ Oh゙!❤ Oghuuu!❤ Ahii, hii!❤ Fu゙uhh!❤ Oh゙!❤ Oh゙!❤ Ohhhuuu~!❤❤"
+    },
+    "412": {
+      "no": 412,
+      "cv_id": "R026_01",
+      "type": 20,
+      "language": "Ah, nnnhh, fuh, aah, ah, nnnhh, ahnnn♥ Ah, hah, ah, uwaaah, aaaah, huaaahhaaah, ah, nnnaaaah♥"
+    },
+    "413": {
+      "no": 413,
+      "cv_id": "R026_02",
+      "type": 20,
+      "language": "Jyu, jyu-jyu... jyubu jyubu-luuu♥ Huuu... nnnnhh...♥ Ah, nnnahhh♥"
+    },
+    "414": {
+      "no": 414,
+      "cv_id": "R026_02",
+      "type": 21,
+      "language": "Jubu, zu, zubu, jyuru, nghmuh♥ Nn, nnnhh, zubu, jyu, zubububu♥ Fuuh, uhh, ah, nnnhh...♥ Hah, ah, uwaaah..."
+    },
+    "415": {
+      "no": 415,
+      "cv_id": "R024",
+      "type": 1,
+      "language": "Good morning... The sunlight's too bright, and I missed the rest of my dream. I kinda wanna sleep a bit more..."
+    },
+    "416": {
+      "no": 416,
+      "cv_id": "R024",
+      "type": 2,
+      "language": "During class at the academy... it's like I'm being pulled right back into the dream world."
+    },
+    "417": {
+      "no": 417,
+      "cv_id": "R024",
+      "type": 3,
+      "language": "Hehe, nighttime is dream time... What kind of dream do you want me to have tonight?"
+    },
+    "418": {
+      "no": 418,
+      "cv_id": "R024",
+      "type": 4,
+      "language": "You're giving me that much attention? Ehehe, I'm so happy."
+    },
+    "419": {
+      "no": 419,
+      "cv_id": "R024",
+      "type": 5,
+      "language": "Hearing your voice makes me feel so calm... I’m getting sleepy... Hehe, you'll take responsibility, right?"
+    },
+    "420": {
+      "no": 420,
+      "cv_id": "R024",
+      "type": 6,
+      "language": "Ah... if you touch me like that…♥ I might end up dreaming about you…♥"
+    },
+    "421": {
+      "no": 421,
+      "cv_id": "R024",
+      "type": 7,
+      "language": "Ahh...♥ Y-you're being a little too bold, don't you think? This is reality, you know?"
+    },
+    "422": {
+      "no": 422,
+      "cv_id": "R024",
+      "type": 8,
+      "language": "Faaah... just a bit more sleep, please… with you."
+    },
+    "423": {
+      "no": 423,
+      "cv_id": "R024",
+      "type": 9,
+      "language": "Hey, studying can wait, can’t it? Let’s ditch together."
+    },
+    "424": {
+      "no": 424,
+      "cv_id": "R024",
+      "type": 10,
+      "language": "At night... the boundary between dream and reality starts to blur. When you touch me… I don’t think I’ll be able to hold back…"
+    },
+    "425": {
+      "no": 425,
+      "cv_id": "R024",
+      "type": 11,
+      "language": "I'm Yumemi Claire. I drift between dreams and reality... But if I’m with you, I think I’ll be able to move forward without getting lost."
+    },
+    "426": {
+      "no": 426,
+      "cv_id": "R024_01",
+      "type": 20,
+      "language": "Ah, aah, faaahh♥ Aaaaahhhhhhh♥♥ Hah, fuuh, haaah, ah, ah, ahhh…♥ Nnn, ah, ah, ah, nghh, n’aaahhhhhhh…♥♥ "
+    },
+    "427": {
+      "no": 427,
+      "cv_id": "R024_01",
+      "type": 21,
+      "language": "Hah, fuuh, haaah, nn-hyaaahhh, uuuh, nghoooooohhh, uuuh… fuhyaaaaahhh, aaaaahhhhhhh… kuuuuh♥ Fuoh, ooooh♥ N'aaaaaahhhhhhh~~~♥♥♥ I’m cumming, cumming, I’m cummiiinggggggg♥♥♥"
+    },
+    "428": {
+      "no": 428,
+      "cv_id": "R022",
+      "type": 16,
+      "language": "Haa...♥ Haa...♥"
+    },
+    "429": {
+      "no": 429,
+      "cv_id": "R022",
+      "type": 17,
+      "language": "Ahhn♥ Ahhn♥ Nnh, nnnhh...♥ Nnh♥ Nnnhh♥ Aaahh♥ Ohh♥ Ohhhh~♥ So... so good♥ Ahh♥ Aahfuuhhh~♥"
+    },
+    "430": {
+      "no": 430,
+      "cv_id": "R022",
+      "type": 18,
+      "language": "Nnh♥ Oofuuh~♥ Nnh♥ Haaa~♥ Nfuuh~♥ Nnh♥ Aafuuhn~♥ Ahh♥ Ahh♥ Kuuu~♥ Nn, nnh♥"
+    },
+    "431": {
+      "no": 431,
+      "cv_id": "R022",
+      "type": 19,
+      "language": "Nnh♥ Nn'aah~♥ Hahh♥ Haaa~♥ Ahh♥ Aaaahhhh~♥ Nhaaahhh~♥ Aaahh♥ Ahh♥ Ahnn♥ Hahh♥ Aaahh...♥"
+    },
+    "432": {
+      "no": 432,
+      "cv_id": "R026_03",
+      "type": 20,
+      "language": "Nngh, hhiih♥ Hah, hah, ahahaah, aaah♥ S-So good, it's so hot, it's coming, nnngh♥ Hyaa, aah, auuuh♥"
+    },
+    "433": {
+      "no": 433,
+      "cv_id": "R026_03",
+      "type": 21,
+      "language": "Haa… ah, nngh… mmh, fuaaah…♥ Hah, nyaaah♥ Hyah, hah, nhaaah♥ Aghu, ooh, ohoooh♥ Me too, I want to keep doing this forever… more, longer, I want it more… Aah, aah, aaaah♥ Hah, haah, ah, nn, nyaa, aaaaah…♥♥"
+    },
+    "434": {
+      "no": 434,
+      "cv_id": "R026_0301",
+      "type": 20,
+      "language": "Haa… nn… nngh♥ Nhyaaah, mmghoooooh♥ Haa haa… nngh… ah…♥ Hyahaaaohh♥ Haa haa… nngh… ah… aaah"
+    },
+    "435": {
+      "no": 435,
+      "cv_id": "R026_0302",
+      "type": 20,
+      "language": "Ah, nnngh, fuh, uah, ah, nnngh, ahn♥ Ah, hah, ah, uaaaah, aaaah, guaaaahhaaah, ah, nnaaah♥ Ah, fuh, kuuuhn, nnah, ah, aaah, aaah, hah, ah, ah, ah, kuuh, nn, nn, nna, hah, haah, aah, nn, kuuh, nnaa, uaaah, aaaah, hah, auh"
+    },
+    "436": {
+      "no": 436,
+      "cv_id": "R026_0302",
+      "type": 21,
+      "language": "Haa… ah, nnngh… mmh, fuaaah…… ah, haa… nhyaaaaah, mmghoooh, mm… fuhyaaaah, aaaahhh… kuuuuh, nn, hyaaaohhh, ooh, ooaahhh, aaaahaaaaahh… nnngh! hyaa…aaah…aaahh…ahh… uuh…! nnnnnngh"
+    },
+    "437": {
+      "no": 437,
+      "cv_id": "R021_02",
+      "type": 20,
+      "language": "Mmmmn… Master♥ Ahh… ahh-fuuu…♥ So good♥ It feels so good…♥ I-If you’re that rough with me, I’ll…♥ Mmmmn♥ Mmm♥ Fuh, uuah♥ Ah, nnn♥ Fuuu…♥"
+    },
+    "438": {
+      "no": 438,
+      "cv_id": "R021_02",
+      "type": 21,
+      "language": "…Mmm♥ Ahh… nffuu♥ Mmm♥ Ahh♥ Aahnn♥ Ah, ahh♥ Aaah♥"
+    },
+    "439": {
+      "no": 439,
+      "cv_id": "R025",
+      "type": 1,
+      "language": "You're awake...? Heh... your sleeping face was completely defenseless. I could’ve watched it a little longer."
+    },
+    "440": {
+      "no": 440,
+      "cv_id": "R025",
+      "type": 2,
+      "language": "The sunlight's getting a bit harsh... Would you mind if I hid in your shadow?"
+    },
+    "441": {
+      "no": 441,
+      "cv_id": "R025",
+      "type": 3,
+      "language": "…Night has a way of making people feel just a little lonely, doesn’t it…? You too, I imagine."
+    },
+    "442": {
+      "no": 442,
+      "cv_id": "R025",
+      "type": 4,
+      "language": "Hehe... Staring so intently—what is it? Is there something… on my face?"
+    },
+    "443": {
+      "no": 443,
+      "cv_id": "R025",
+      "type": 5,
+      "language": "Your hand's trembling a little… Hehe… Shall we let it wrap around me... just a bit deeper?"
+    },
+    "444": {
+      "no": 444,
+      "cv_id": "R025",
+      "type": 6,
+      "language": "Touching me so early in the morning… Aren’t you the forward one? Were you... continuing a dream?"
+    },
+    "445": {
+      "no": 445,
+      "cv_id": "R025",
+      "type": 7,
+      "language": "Ahh… every time you touch me… I feel like I’m going to melt… ♥ A little more…♥"
+    },
+    "446": {
+      "no": 446,
+      "cv_id": "R025",
+      "type": 8,
+      "language": "So eager to touch me first thing in the morning… My, what a greedy thing you are…♥"
+    },
+    "447": {
+      "no": 447,
+      "cv_id": "R025",
+      "type": 9,
+      "language": "Touching me like that in broad daylight… Hehe, your instincts are showing, aren’t they?"
+    },
+    "448": {
+      "no": 448,
+      "cv_id": "R025",
+      "type": 10,
+      "language": "Tell me… how far are you planning to fall tonight? Shall we… find out together?"
+    },
+    "449": {
+      "no": 449,
+      "cv_id": "R025",
+      "type": 11,
+      "language": "You chose me, didn’t you…? Hehe… Very well. I, Yuria Linda… offer you everything—my body, my heart… from this night on."
+    },
+    "450": {
+      "no": 450,
+      "cv_id": "R025_01",
+      "type": 20,
+      "language": "Ahh… ahhh…♥ …It’s… sliding in… you’re inside me now…♥ Mmhh, uuuh, it’s so hot… and hard… I can feel everything…♥♥ Nghaa, nn-ah, ahh…♥ It’s pushing in with a wet jyubu—aah, aaaah! Ah, ahh, aaahn…♥♥"
+    },
+    "451": {
+      "no": 451,
+      "cv_id": "R025_01",
+      "type": 21,
+      "language": "KyaaAAAAah, uuh, nnngghooOOoooh, uh…♥ FuuhyaaAAah, aaaaaahhh…♥ Nnnhh, ngh… kyaaaaah… ohh, ohh, oooooooh, aaaaAAAAAHhhh…… nngh! Kyaaa…♥"
+    },
+    "452": {
+      "no": 452,
+      "cv_id": "R025_02",
+      "type": 20,
+      "language": "Hahh, nghh, ahh…♥ Uhhn, khh, haa, haaah… I can’t… I can’t breathe right…♥ My mind… it’s totally blank…♥ Kuuuh, ahh, aaah♥ Haah, haaah, haaa, guh, uuuh, ahh, ahh—ahifuh♥ Fuah, aaah! Nn, fuh… ahhh…♥ Haah, auuuh… Hiih, ahhh…! Ahh, ahh, aaahn…♥♥"
+    },
+    "453": {
+      "no": 453,
+      "cv_id": "R025_02",
+      "type": 21,
+      "language": "Kyaah, aaaaah, nnghkwaaah, uhh, aaaaah…♥♥ Ahh, ahh…♥ Again…♥ So deep… inside…♥ Guh, uuh, ahh, ahifuh…♥ Fuah, aah! Nn, fuh… ahhh…♥ Hahh, auuh…♥ Nghyaaah, uhh, ngghoooh… fuuhyaaAAah, aaaaahhhh… kuuuuh, kyaah, aaah, nnghwaaah, uuuh, aaaaah…♥♥"
+    },
+    "454": {
+      "no": 454,
+      "cv_id": "R025_0201",
+      "type": 20,
+      "language": "Nnnngh, kuh, haa, haaah… jubu, zubu, zubuuu, jyuruu, nghmuu! Nn, nngh, zubuuu, jyu, zubububu! Jubu, zuzu, juchu, zubububububu, jyu-buru, ngh, guh, jyumuru! Jyu, zu… aahhh♥♥"
+    },
+    "455": {
+      "no": 455,
+      "cv_id": "R025_0201",
+      "type": 21,
+      "language": "Haah, haahh…♥ Jubu, zubu, zubuuu, jyuruu, nghmuu! Nn, nngh, zubuuu, jyu, zubububu! Jubu♥♥ zuzu, juchu, zububububu—kyaaaahhhoooh! Oh, ooooh aaahhh, aaaahhh aaaaahh ahhhh… nnnnngh! Kyaa… aaahhh… ahhh ahhhh… ahh…♥♥ Nnhh…! Nnnnnnnggh… uuuoooh… oooooooh… oooOOOOOOH…♥♥"
+    },
+    "456": {
+      "no": 456,
+      "cv_id": "R027_01",
+      "type": 20,
+      "language": "Hyah, ah, ahh♥ Nngh-hihaa♥ Ahii, hyah, hih, aheeeh♥ It’s going in, your cock, all squishy and wet, it’s starting, nghh♥ Nha, fuha, aheh♥ No, nooo, I can’t…♥ …Ahhuhuhu, nnohh, oooooh……♥♥ Aaeeh…nnh, nn♥ Eeeeh〜……♥"
+    },
+    "457": {
+      "no": 457,
+      "cv_id": "R027_01",
+      "type": 21,
+      "language": "Oh, oh, ooooh♥ I’m gonna cum, I’m cumming, I can’t take it anymore♥ I want to move… to serve you, Master… but I just can’t♥ Ah, ah, ah, I’m cumming♥ Being watched by you, Master… it’s so embarrassing and yet… ahhh ahhh AHHH～～～っ♥♥"
+    },
+    "458": {
+      "no": 458,
+      "cv_id": "R015",
+      "type": 16,
+      "language": "Is this... some kind of punishment again, like last time…?"
+    },
+    "459": {
+      "no": 459,
+      "cv_id": "R015",
+      "type": 17,
+      "language": "Ah, ahh… n-no, wait… nghh♥ It’s so big… so hard… that curve—it's hitting all the way up into my belly… Haa… fuhh… aahh♥ It’s pounding into me… deep, deep, like I’m getting wrecked with every thrust… Nnhh—ahhh, aaaaAAH, aaAAAAH♥♥"
+    },
+    "460": {
+      "no": 460,
+      "cv_id": "R015",
+      "type": 18,
+      "language": "Ah… ahh, it’s so good♥"
+    },
+    "461": {
+      "no": 461,
+      "cv_id": "R015",
+      "type": 19,
+      "language": "Aah—hhn, haah, haah… I’m cumming again… nngh♥ I wanna keep cumming, over and over♥ Gimme all your cum, every last drop, shove it in deep, stuff my womb full and knock me up♥♥ Haaah… ahhhAAAHHH♥♥"
+    },
+    "462": {
+      "no": 462,
+      "cv_id": "R010",
+      "type": 16,
+      "language": "Hah… haaah… ngh…!❤"
+    },
+    "463": {
+      "no": 463,
+      "cv_id": "R010",
+      "type": 17,
+      "language": "Nnhfuuuuh!❤ Nnuh, fuh… fuuhhh…!❤ Aahh… aaaahhhhhh~!❤"
+    },
+    "464": {
+      "no": 464,
+      "cv_id": "R010",
+      "type": 18,
+      "language": "Nnhfuuuh!❤ Nnaah, haah, ahh, aaahhhh~!❤ Nnuuh!❤ Nnhah, haaaaahnn!❤"
+    },
+    "465": {
+      "no": 465,
+      "cv_id": "R010",
+      "type": 19,
+      "language": "I'm cumming, I'm cumming!❤ My pussy's cumming!❤ Cumming, cumming, I'm cummiiing!❤ I’m cummiiiiiiiiiiing~!!❤❤"
+    },
+    "466": {
+      "no": 466,
+      "cv_id": "R022_03",
+      "type": 20,
+      "language": "Ughh…♥ Nnnguuu…! Nnph…uuuhhh… Uppuh♥ Nnnngh♥ Ohhuh! Ohh! Nnguuhh♥ Uhh♥ Uhh♥ Nnnh♥ Mmggghhh♥ Jururu♥ Mmh, uuhhmm♥ Nnphuu…♥ I… it’s so… tight…♥ Njuruuu…♥"
+    },
+    "467": {
+      "no": 467,
+      "cv_id": "R022_03",
+      "type": 21,
+      "language": "Nnguh, nnguhhh…♥ Nnnhh…♥ Nnph…♥ Uuhh…♥ I—I can’t breathe… Gafuuhh…♥ Uhh…♥ Uuuhh…♥ Haaah—♥ Nn-ooh♥ Haaah—♥ Umuuuh♥ Ughh…♥ S-So rough… Nnphuuu…♥ Njuruuu…♥ Nnguh, nnguh…♥ Ughh…♥ S-So rough… Nnphuuu…♥ Njuruuu…♥ Nnguh, nnguh…♥"
+    },
+    "468": {
+      "no": 468,
+      "cv_id": "R027_02",
+      "type": 20,
+      "language": "Nnnooo… oohh♥ Oh, fuuh, kuuuuuh♥ Ah, ahh, nn-aah… ahh♥ Nnhyaaah, hiiii~♥ Nnhiii♥ I’m cumming♥ I’m cummiiing♥"
+    },
+    "469": {
+      "no": 469,
+      "cv_id": "R027_02",
+      "type": 21,
+      "language": "Haaah, aahhh♥ M-Master… th-thank you so mu… fuuuhhh♥ Jubo-jubo, jyugo-jyugo, ahh, ahhh ahhh~♥♥"
+    },
+    "470": {
+      "no": 470,
+      "cv_id": "R027_0201",
+      "type": 20,
+      "language": "Aahyaaah, aaahhh♥ Nnaaah, aaahhh~♥♥ kuh, uuuh, kyuuh, nnnnngh♥ Kuhh, kuuuuuhhh…♥ Haaah, uuhh, no more, I can’t—I'm cumming—my pussy’s—cuummiiiing aaaahhhh…♥♥"
+    },
+    "471": {
+      "no": 471,
+      "cv_id": "R027_0201",
+      "type": 21,
+      "language": "Nnhaa, fuhaa, aheh♥ N-no, nooo I can't♥ Oh, ohhh, nnngh♥ O-offuh, pan pan—don’t keep going…♥ Ah, ahhh, oooooooOOOOOOOH~♥♥ I’m cuuumiiiiiing…♥♥"
+    },
+    "472": {
+      "no": 472,
+      "cv_id": "R021_03",
+      "type": 20,
+      "language": "Ahh♥ Ahh♥ Ah—ahhh♥ M-Master♥ N-no, please♥ Nnnnnnh♥ If you keep doing that… I-I’m gonna…♥ Nnfuuhhh♥ I’m cumming♥ I’m cumming…!♥ I-I’m gonna cum…♥ M-Master’s hand is making me cum♥ Ahh, nnaaAAAHHH~♥"
+    },
+    "473": {
+      "no": 473,
+      "cv_id": "R021_03",
+      "type": 21,
+      "language": "Hyauuuh♥ M-Master♥ T-that spot’s… too sensitive♥ Nnnnnnnngh♥ Haaah…♥ Ah, nnh…♥ Ahh♥ Ahh♥ AaaAAAAHHH~♥ Nnhaaaah♥ Ah, Master…♥"
+    },
+    "474": {
+      "no": 474,
+      "cv_id": "R021_0301",
+      "type": 20,
+      "language": "Chu, kuchu……………… chu-pah………… mchu… kuchu kuchu………… chuu…!…… mmchuuuuh… ahhh…♥ Master♥ Nnnhh…♥ Haa… haaahh…♥"
+    },
+    "475": {
+      "no": 475,
+      "cv_id": "R021_0302",
+      "type": 20,
+      "language": "Zuzuzu, zuchurururu, z-buchu, chururururu, guchu, jyu, jupah, zururururururu chuuuuu! Zuh, zuuuuuhh…! Zuuuuh! Ahh♥ Ahhh♥ Master, more♥ Please… more…"
+    },
+    "476": {
+      "no": 476,
+      "cv_id": "R029_01",
+      "type": 20,
+      "language": "Hah… hah… nn, ah, hah… nn, hah, haa… ah, ah…♥ Nnuh…♥ No, if you do that… Nnhahhh, aaahhh♥"
+    },
+    "477": {
+      "no": 477,
+      "cv_id": "R029_01",
+      "type": 21,
+      "language": "Ah, uh, nn♥ Hah, haa… zubo zubo, it’s so loud… hah, nn, ahii♥ So intense… ahh♥ It’s coming out, it’s coming, fuu…♥ Nnaaaahhh♥♥"
+    },
+    "478": {
+      "no": 478,
+      "cv_id": "R009_02",
+      "type": 20,
+      "language": "Haaah, nnnh, ahhaa, aaahhh♥ It feels so good…! It's all messy inside already!"
+    },
+    "479": {
+      "no": 479,
+      "cv_id": "R009_02",
+      "type": 21,
+      "language": "Nngh, chu, chubo, nnhuuu♥ My pussy’s soaking wet… I can’t… it’s gonna get stuck inside me♥♥"
+    },
+    "480": {
+      "no": 480,
+      "cv_id": "R009_0201",
+      "type": 20,
+      "language": "My pussy… my clit… it’s throbbing so hard—hyaaah♥ Even my asshole’s twitching… haah, nngh… my pussy, my womb, they’re both aching and pulsing… what is this, it’s too good… a-ahhhiiiii♥♥"
+    },
+    "481": {
+      "no": 481,
+      "cv_id": "R009_0201",
+      "type": 21,
+      "language": "Ah, ah, ahh… I want more♥ I wanna keep going with you… mmh, fuuuh… gimme more… I’m cumming toooo♥ Nnnghgh… nghh…!"
+    },
+    "482": {
+      "no": 482,
+      "cv_id": "R013",
+      "type": 17,
+      "language": "Your cock’s amazinggg❤ Auuuuh… I’m cumming and I can’t stopppp~!!❤ Ahhiiih, hiii, hiiiiiieeeeeee!!❤"
+    },
+    "483": {
+      "no": 483,
+      "cv_id": "R013",
+      "type": 19,
+      "language": "Nnhiiiii!!❤ Fuaah!❤ Ohh!❤ Nngh, oooh!❤ Ahi, hii, hiiiiiiiieeee!!❤"
+    },
+    "484": {
+      "no": 484,
+      "cv_id": "R028",
+      "type": 1,
+      "language": "Good morning, Master! So~ where should I start pampering you today? ♥"
+    },
+    "485": {
+      "no": 485,
+      "cv_id": "R028",
+      "type": 2,
+      "language": "It’s lunchtime~♪ Are you taking proper breaks? …Wanna come here for a little hug? ♥"
+    },
+    "486": {
+      "no": 486,
+      "cv_id": "R028",
+      "type": 3,
+      "language": "Hehe… nighttime is Asako’s special “healing time” ♥ I’m going to spoil you rotten ♥"
+    },
+    "487": {
+      "no": 487,
+      "cv_id": "R028",
+      "type": 4,
+      "language": "Heehee… what’s wrong? You’ve been staring at my face nonstop…♪"
+    },
+    "488": {
+      "no": 488,
+      "cv_id": "R028",
+      "type": 5,
+      "language": "Hey, Master~? I think Asako’s getting hungry… won’t you give me something? ♥"
+    },
+    "489": {
+      "no": 489,
+      "cv_id": "R028",
+      "type": 6,
+      "language": "Eek!? N-not there… ♥ I told you not to touch there… ♥"
+    },
+    "490": {
+      "no": 490,
+      "cv_id": "R028",
+      "type": 7,
+      "language": "Ah… geez, you dummy… ♥ If you keep touching me like that… I won’t be able to hold back… ♥"
+    },
+    "491": {
+      "no": 491,
+      "cv_id": "R028",
+      "type": 8,
+      "language": "Coming to see me first thing in the morning… you’re really cute, Master~♪"
+    },
+    "492": {
+      "no": 492,
+      "cv_id": "R028",
+      "type": 9,
+      "language": "I’ll be cheering you on all afternoon too♪ You can do it—let’s go!"
+    },
+    "493": {
+      "no": 493,
+      "cv_id": "R028",
+      "type": 10,
+      "language": "Good work today, Master. You really did your best… come here, I’ll pat your head ♥"
+    },
+    "494": {
+      "no": 494,
+      "cv_id": "R028",
+      "type": 11,
+      "language": "Yoo-hoo~♪ I’m Asako from the Alcatran Academy’s Integrated Support Division♪ Healing, support—leave it all to me! Nice to meet you♥"
+    },
+    "495": {
+      "no": 495,
+      "cv_id": "R028_0001",
+      "type": 20,
+      "language": "Haaah… fuuhh… Asako… loves Master… really, really… smooch auuh♥ …so much I can’t even say it out loud…♥"
+    },
+    "496": {
+      "no": 496,
+      "cv_id": "R028_0001",
+      "type": 21,
+      "language": "Nnhhaaah, aaahhh♥ My boobs… my nipples… it feels so good… my pussy too… everything’s just so good♥ You're pounding me so deep, so hard… it’s hitting so deep inside♥"
+    },
+    "497": {
+      "no": 497,
+      "cv_id": "R028_02",
+      "type": 20,
+      "language": "A-ahh, ahii, haah, haah… Master… aah, aah… it’s so amazing, ngh… it feels too good♥"
+    },
+    "498": {
+      "no": 498,
+      "cv_id": "R028_02",
+      "type": 21,
+      "language": "A-Ahiih♥ Haah… hiiyaah♥ You're thrusting up into me… ngh♥ It's hot… all sticky and soaked…♥ Haah, nngh, ahhiii♥ So good… ahn~♥ It’s spurting, gushing inside… fuuuh♥ Aaaaahhh♥♥"
+    },
+    "499": {
+      "no": 499,
+      "cv_id": "R028_0002",
+      "type": 20,
+      "language": "…Because… because Master’s most blissful face… that shy, adorable reaction… it’s all mine—Asami’s, and only mine… so…♥ Ahh, hyahaah~♥"
+    },
+    "500": {
+      "no": 500,
+      "cv_id": "R028_0002",
+      "type": 21,
+      "language": "That’s why… please, Master… give it to me, will you? Let me have all of you… every bit of you, please…?♥ I’ll give you all of me too… everything, just for you…♪ Fuahh, aaahh…♥ Nngh… ah, aauh…"
+    },
+    "501": {
+      "no": 501,
+      "cv_id": "R028_0002",
+      "type": 22,
+      "language": "Haaah… aah, nnnhh… uuh, fuaaaah… aah, haaah…♥ Ahnn, ahhh, ahh, fuuh, kuuuhn~♥ Nnaaahhh, aaaAAAAHHH~♥"
+    },
+    "502": {
+      "no": 502,
+      "cv_id": "R029",
+      "type": 1,
+      "language": "Good morning. You're up early again… Don't push yourself too hard, okay? Mornings are for taking care of yourself, too."
+    },
+    "503": {
+      "no": 503,
+      "cv_id": "R029",
+      "type": 2,
+      "language": "It's lunchtime. Did you eat properly? The afternoon’s still long—you’ll need energy, you know."
+    },
+    "504": {
+      "no": 504,
+      "cv_id": "R029",
+      "type": 3,
+      "language": "It’s already this late… Thanks for all your hard work today. Mind if I stay with you for just a bit…?"
+    },
+    "505": {
+      "no": 505,
+      "cv_id": "R029",
+      "type": 4,
+      "language": "Ehehe, when I’m on stage… I just naturally start smiling. That’s the “me” at work!♪"
+    },
+    "506": {
+      "no": 506,
+      "cv_id": "R029",
+      "type": 5,
+      "language": "I like having time to myself too… but I don’t mind when you’re around. Strange, isn’t it?"
+    },
+    "507": {
+      "no": 507,
+      "cv_id": "R029",
+      "type": 6,
+      "language": "Fufu, since you came all the way to see me… here’s a special Himari Smile♥—just for you. Keep it a secret, okay?"
+    },
+    "508": {
+      "no": 508,
+      "cv_id": "R029",
+      "type": 7,
+      "language": "Kyah…♥ S-So close…♥ I’m fine when I’m on stage, but this kind of thing… I need a bit of mental prep, you know…"
+    },
+    "509": {
+      "no": 509,
+      "cv_id": "R029",
+      "type": 8,
+      "language": "Okay then~♪ This is Harunaga Himari, heading out with full energy today too! Your support—I got it loud and clear!"
+    },
+    "510": {
+      "no": 510,
+      "cv_id": "R029",
+      "type": 9,
+      "language": "Running into you during a break… kind of makes me blush. But seeing your face really cheered me up!"
+    },
+    "511": {
+      "no": 511,
+      "cv_id": "R029",
+      "type": 10,
+      "language": "What did you think of today’s live? I wanna hear just a few words from you."
+    },
+    "512": {
+      "no": 512,
+      "cv_id": "R029",
+      "type": 11,
+      "language": "I’m Harunaga Himari. From now on, I’ll be singing and fighting by your side… I promise I’ll be someone you can count on!"
+    },
+    "513": {
+      "no": 513,
+      "cv_id": "R028_01",
+      "type": 20,
+      "language": "Ah, haaah, nnh, hah, haaah… a-aah…♥ Nnngh…♥ Kuuh, M-Master…♥ Nooo, not like that… if you do that to me… a-ahiii~♥ Nooo…♥"
+    },
+    "514": {
+      "no": 514,
+      "cv_id": "R028_01",
+      "type": 21,
+      "language": "Ahh…♥ Nnnh♥ …Uuahh♥ Ah♥ Nnnhh…♥ Ahnn♥ …Aaah♥ Ahh♥ Haa♥ …Kuuhn♥ Nnaah♥ Ahh♥ …Aaah♥ Aaahhhh…♥ Haa♥ Ahh♥ Ahh…♥ Ahh♥"
+    },
+    "515": {
+      "no": 515,
+      "cv_id": "R028_0101",
+      "type": 20,
+      "language": "Nnhoooh, ooooohhh♥ Ah, aguuuuh♥ Ah♥ Ahhh♥ M-Master…♥ I’m making such weird noises…♥♥ N-no… I can’t… I don’t wanna cum yet… but I’m gonna…♥"
+    },
+    "516": {
+      "no": 516,
+      "cv_id": "R028_0101",
+      "type": 21,
+      "language": "Nngh, ohh, oofuhh♥ Ohh, oooohnn… giggle I—I can’t stop making these weird noises anymore… ahyah, ahahaaah, hyaah~ It’s spurting, gushing out all over… fuuuuh♥"
+    },
+    "517": {
+      "no": 517,
+      "cv_id": "R030",
+      "type": 1,
+      "language": "Good morning, 〇〇-kun… Mmm… I'm not really a morning person. Won’t you stay in bed with me just a little longer?"
+    },
+    "518": {
+      "no": 518,
+      "cv_id": "R030",
+      "type": 2,
+      "language": "Ah, 〇〇-kun. Hello. I was just continuing an experiment. But… now that you're here… maybe I'll take a break."
+    },
+    "519": {
+      "no": 519,
+      "cv_id": "R030",
+      "type": 3,
+      "language": "Good evening, 〇〇-kun. It's quiet tonight. Good for research. …But right now… I just want to hear your voice."
+    },
+    "520": {
+      "no": 520,
+      "cv_id": "R030",
+      "type": 4,
+      "language": "Mm… did you call me? My hands are full right now… can you wait just a bit?"
+    },
+    "521": {
+      "no": 521,
+      "cv_id": "R030",
+      "type": 5,
+      "language": "T-too close… This pounding in my chest… how do I stop it…? I don’t know…"
+    },
+    "522": {
+      "no": 522,
+      "cv_id": "R030",
+      "type": 6,
+      "language": "Nn… w-wait… Whispering that close to my ear… you know I’m sensitive there…"
+    },
+    "523": {
+      "no": 523,
+      "cv_id": "R030",
+      "type": 7,
+      "language": "Don’t… If you touch me like that… my body might… react…"
+    },
+    "524": {
+      "no": 524,
+      "cv_id": "R030",
+      "type": 8,
+      "language": "I’ll record this, okay? Because… I’m scared of forgetting."
+    },
+    "525": {
+      "no": 525,
+      "cv_id": "R030",
+      "type": 9,
+      "language": "I just came up with a new hypothesis. I want to tell you first, 〇〇-kun."
+    },
+    "526": {
+      "no": 526,
+      "cv_id": "R030",
+      "type": 10,
+      "language": "Nn… let’s sleep together… okay?"
+    },
+    "527": {
+      "no": 527,
+      "cv_id": "R030",
+      "type": 11,
+      "language": "I’m Shizuku Senka. I think I can be useful… when it comes to knowledge. …For everything else, I want you to teach me."
+    },
+    "528": {
+      "no": 528,
+      "cv_id": "R030_01",
+      "type": 20,
+      "language": "Ah… mm… haa… yeah… mm… mm… mm… kuh… haa haa…"
+    },
+    "529": {
+      "no": 529,
+      "cv_id": "R030_01",
+      "type": 21,
+      "language": "Haaah♥ ah♥ nnaaah♥ ha♥ haaaah♥ aah♥ ahn♥ uuh…♥ mmmmmng…♥ uoooh…♥ oooooooh…♥ ooooh♥"
+    },
+    "530": {
+      "no": 530,
+      "cv_id": "R030_02",
+      "type": 20,
+      "language": "Mmm…♥ ah…♥ mm…♥ haa…♥ yeah…♥ mm…♥ mm…♥ kuh…♥ haa haa…♥ mm…♥"
+    },
+    "531": {
+      "no": 531,
+      "cv_id": "R030_02",
+      "type": 21,
+      "language": "Hah♥ ah♥ waaah♥ aaaaah♥ hah♥ ahh♥ nnaaah♥ aaaaaah♥ nhyaaah♥ uh♥ nguoooh♥ uh…♥ fuhyaaah♥ aaaaaah…♥ kuuh♥ mm♥ hyaaaoooh♥ oh♥ ooaaah♥"
+    },
+    "532": {
+      "no": 532,
+      "cv_id": "R030_0201",
+      "type": 20,
+      "language": "Nnngh…♥ Nn…♥ Nghh…♥ Haa, haa…♥ Nnngh…♥ Ahh…♥ Aaah♥"
+    },
+    "533": {
+      "no": 533,
+      "cv_id": "R030_0201",
+      "type": 21,
+      "language": "Uwaaahh♥ Aaaahhh♥ Hahh♥ Ahhn♥ Naaahhh♥ Ohh♥ Ohh, ohh ahhh♥ Aah, ahhh ahhhh♥ ♥"
+    },
+    "534": {
+      "no": 534,
+      "cv_id": "R024",
+      "type": 18,
+      "language": "Haaah…♥ Ah, nnngh…♥ Uhh, fuaaaah…♥ Ah, haaah…♥ Nn, kufuh…♥ Nnngh…♥ Ahh…♥ Nn…♥"
+    },
+    "535": {
+      "no": 535,
+      "cv_id": "R024",
+      "type": 16,
+      "language": "...Snooze... snooze... suuu... nnh, mm... kuuuh..."
+    },
+    "536": {
+      "no": 536,
+      "cv_id": "R012",
+      "type": 16,
+      "language": "U-Um… a-are we really… going to do it…?"
+    },
+    "537": {
+      "no": 537,
+      "cv_id": "R012",
+      "type": 17,
+      "language": "Ohh♥ Oooaahhh♥ Aaahh ahhh aaaaahhh♥ ♥ Nnnh♥ Hyaaah…♥ Aaah…♥ Aaahh ahh…♥"
+    },
+    "538": {
+      "no": 538,
+      "cv_id": "R027",
+      "type": 16,
+      "language": "Hah, hah… For me of all people… how careless am I…!"
+    },
+    "539": {
+      "no": 539,
+      "cv_id": "R027",
+      "type": 17,
+      "language": "Hah, uuh, no, I can’t, I’m going to come, my pussy, I’m c-cominggg…♥♥"
+    },
+    "540": {
+      "no": 540,
+      "cv_id": "R025",
+      "type": 16,
+      "language": "It’s embarrassing, but…"
+    },
+    "541": {
+      "no": 541,
+      "cv_id": "R025",
+      "type": 17,
+      "language": "Uu♥ Nngoooohhh♥ Uhh…♥ Fuhyaaahhh♥ Aaaaahhh…♥"
+    },
+    "542": {
+      "no": 542,
+      "cv_id": "R017",
+      "type": 16,
+      "language": "As expected of you, Savior… ♥"
+    },
+    "543": {
+      "no": 543,
+      "cv_id": "R017",
+      "type": 17,
+      "language": "Haa, haa♥ I can’t hold it back, I’m coming, I want to come—ah, ahaaah… ♥♥"
+    },
+    "544": {
+      "no": 544,
+      "cv_id": "R026",
+      "type": 16,
+      "language": "…Could it be, right here…?"
+    },
+    "545": {
+      "no": 545,
+      "cv_id": "R026",
+      "type": 18,
+      "language": "Ah, hah, ah, uwaaah, aaahhh, kuaaah haaah, ah, nyaaahhh♥"
+    },
+    "546": {
+      "no": 546,
+      "cv_id": "R027_03",
+      "type": 20,
+      "language": "Kuh, ugh, nghh… nnngh♥ Ku—kuuuhhh…♥ Haa, uuh, I’m coming, my pussy, I’m c-cominggg…♥♥"
+    },
+    "547": {
+      "no": 547,
+      "cv_id": "R027_03",
+      "type": 22,
+      "language": "Hya, ah, ah♥ Nghihah♥ Ahih, hya, hih, aheeh♥ I-it’s starting again, all squishy and wet…♥ Nha, fuha, aheh♥ N-no, nooo♥ O-oh, nn♥ Oof, pounding, don’t keep going like that…♥"
+    },
+    "548": {
+      "no": 548,
+      "cv_id": "R019",
+      "type": 16,
+      "language": "Do you want to… put it in here…?"
+    },
+    "549": {
+      "no": 549,
+      "cv_id": "R019",
+      "type": 18,
+      "language": "Just like that… ♥ Harder… ♥ Nn… ♥ Nnnh… ♥ Hah… kuh… ♥"
+    },
+    "550": {
+      "no": 550,
+      "cv_id": "R031",
+      "type": 1,
+      "language": "Good morning! When I work up a sweat during morning practice, it somehow makes the whole day start off feeling great. …You should run with me too!"
+    },
+    "551": {
+      "no": 551,
+      "cv_id": "R031",
+      "type": 2,
+      "language": "Did you eat lunch? I had three rice balls! Gotta refuel and keep doing our best!"
+    },
+    "552": {
+      "no": 552,
+      "cv_id": "R031",
+      "type": 3,
+      "language": "When the day ends, I feel relieved and kind of want to be spoiled a little… …Would you stay beside me for a bit?"
+    },
+    "553": {
+      "no": 553,
+      "cv_id": "R031",
+      "type": 4,
+      "language": "W-whoa, why did you touch me all of a sudden!? Could it be… some kind of new training!?"
+    },
+    "554": {
+      "no": 554,
+      "cv_id": "R031",
+      "type": 5,
+      "language": "Hey… just for now, don’t look at me as the captain. Look at me as just myself. I want to be honest and lean on you…"
+    },
+    "555": {
+      "no": 555,
+      "cv_id": "R031",
+      "type": 6,
+      "language": "H-hey… even through my uniform, my heart starts pounding when you do that…!"
+    },
+    "556": {
+      "no": 556,
+      "cv_id": "R031",
+      "type": 7,
+      "language": "When you touch me… my heart races even more than during a game… I can’t focus."
+    },
+    "557": {
+      "no": 557,
+      "cv_id": "R031",
+      "type": 8,
+      "language": "When I move at full power from the morning, I get tired pretty quickly. …But if you’re cheering me on, maybe I can push myself a bit more."
+    },
+    "558": {
+      "no": 558,
+      "cv_id": "R031",
+      "type": 9,
+      "language": "Lying down on the field after practice is the best! Let’s keep chatting like this while looking up at the blue sky."
+    },
+    "559": {
+      "no": 559,
+      "cv_id": "R031",
+      "type": 10,
+      "language": "At night I get really tired… and I kind of want a lap pillow. Since it’s a reward, can I ask for one?"
+    },
+    "560": {
+      "no": 560,
+      "cv_id": "R031",
+      "type": 11,
+      "language": "Girls’ Academy Baseball Team Captain, Naruse Sumika! If I’m with you, I feel like we can win any game!"
+    },
+    "561": {
+      "no": 561,
+      "cv_id": "R031_01",
+      "type": 20,
+      "language": "Haa… ♥ Ah, nngh… ♥ U-fuaaah… ♥ Ah, haa… ♥ Nn, kufu… ♥"
+    },
+    "562": {
+      "no": 562,
+      "cv_id": "R031_01",
+      "type": 21,
+      "language": "Nnhyaaahhh♥ Uu♥ Nngooohhh♥ Uu…♥ Fuhyaaaahhh♥ Aaaaahhh…♥ Kuuuh♥ Nn♥ Nnnnngh…♥ Uuoooh…♥ Ooooooh…♥ Oooohhh♥"
+    },
+    "563": {
+      "no": 563,
+      "cv_id": "R031_02",
+      "type": 20,
+      "language": "Hau… don’t look at me like that… even a captain needs to rest properly sometimes, or I’ll burn out~…"
+    },
+    "564": {
+      "no": 564,
+      "cv_id": "R031_02",
+      "type": 21,
+      "language": "Ah, fuaa, aaahn♥ Fua, aa…♥ Haa, nn… ah, ah… nnu… as I thought, it’s amazing♥"
+    },
+    "565": {
+      "no": 565,
+      "cv_id": "R031_0201",
+      "type": 20,
+      "language": "Aaahhh♥ Ha♥ Haaahhh♥ Ahh♥ Ahn♥ Hah♥ Ah♥ Uwaaah♥ Aaahhh♥ Hah♥ Ahh♥ Naaahhh♥ Aaahhhh♥"
+    },
+    "566": {
+      "no": 566,
+      "cv_id": "R031_0201",
+      "type": 21,
+      "language": "Aaah…♥ Aaahh…♥ Ah…♥ Uu…♥ ♥ Nnnnngh…♥ Uuoooh…♥ Ooooooh…♥ Oooohhh♥"
+    },
+    "567": {
+      "no": 567,
+      "cv_id": "R028",
+      "type": 16,
+      "language": "Nn, kufu…♥ Nnngh…♥ Ahh…♥ Nn…♥ Haa…♥"
+    },
+    "568": {
+      "no": 568,
+      "cv_id": "R028",
+      "type": 17,
+      "language": "Nn, kufu…♥ Nnngh…♥ Ahh…♥ Nn…♥ Haa…♥"
+    },
+    "569": {
+      "no": 569,
+      "cv_id": "R028",
+      "type": 18,
+      "language": "Kuuuh♥ Nn♥ Hyaaahh ooooh♥ Ohh♥ Oooaahhh♥ Aaahhh aaaaahhh♥"
+    },
+    "570": {
+      "no": 570,
+      "cv_id": "R029",
+      "type": 16,
+      "language": "dummy"
+    },
+    "571": {
+      "no": 571,
+      "cv_id": "R029",
+      "type": 17,
+      "language": "Ah… ahfuu♥ Haaah♥ I can’t talk anymore♥ Fuaaah, aaahhh!♥ Nn… aaahhh♥♥"
+    },
+    "572": {
+      "no": 572,
+      "cv_id": "R029",
+      "type": 19,
+      "language": "Ah, ah… you’re my place to belong… that’s why… haaah♥ that’s whyyy…♥♥"
+    },
+    "573": {
+      "no": 573,
+      "cv_id": "R029_02",
+      "type": 20,
+      "language": "Nn, ah♥ Haa…♥ Aaah♥ Ahn♥ Ah, ahfuu♥ Haaah♥ I can’t… nn… aaahhh♥♥"
+    },
+    "574": {
+      "no": 574,
+      "cv_id": "R029_02",
+      "type": 21,
+      "language": "Haa, haa… nn♥ Nnku♥ Ahg… inside me… it feels like I’m melting…♥ Hih—haa, aaahhh~~~♥♥"
+    },
+    "575": {
+      "no": 575,
+      "cv_id": "R029_0201",
+      "type": 20,
+      "language": "dummy"
+    },
+    "576": {
+      "no": 576,
+      "cv_id": "R029_0201",
+      "type": 21,
+      "language": "Ah, uhaaah♥ Ah, ahn♥ So amazing, hih, hii♥ No, I can’t, I can’t anymore, I want to come, I want to comeee…♥♥"
+    },
+    "577": {
+      "no": 577,
+      "cv_id": "R029_0201",
+      "type": 23,
+      "language": "I’m coming♥ It feels so good, ah, ah… my body feels like it’s going to burst… so good♥♥ Aaahhh♥ Aaahhh♥ Nnha, au♥"
+    },
+    "578": {
+      "no": 578,
+      "cv_id": "R034",
+      "type": 1,
+      "language": "Good morning. Which data should we start analyzing today?"
+    },
+    "579": {
+      "no": 579,
+      "cv_id": "R034",
+      "type": 2,
+      "language": "It’s already noon… did you eat properly today?"
+    },
+    "580": {
+      "no": 580,
+      "cv_id": "R034",
+      "type": 3,
+      "language": "It`s you… I’m glad I got to see you before closing my eyes."
+    },
+    "581": {
+      "no": 581,
+      "cv_id": "R034",
+      "type": 4,
+      "language": "…I want to keep the data recorded accurately so don’t interrupt me. …Sorry, that was a lie."
+    },
+    "582": {
+      "no": 582,
+      "cv_id": "R034",
+      "type": 5,
+      "language": "You’re too close… I-I can’t focus on recording. Please… step back a little."
+    },
+    "583": {
+      "no": 583,
+      "cv_id": "R034",
+      "type": 6,
+      "language": "Ah… where I’m sensitive…? …Try for yourself like just now,…"
+    },
+    "584": {
+      "no": 584,
+      "cv_id": "R034",
+      "type": 7,
+      "language": "…Nn… haa… The only time I end up like this… is when you touch me…"
+    },
+    "585": {
+      "no": 585,
+      "cv_id": "R034",
+      "type": 8,
+      "language": "Mm… that was quick, what’s wrong?"
+    },
+    "586": {
+      "no": 586,
+      "cv_id": "R034",
+      "type": 9,
+      "language": "An anomaly detected. …Your body temperature is high, ○○. Tell me the reason."
+    },
+    "587": {
+      "no": 587,
+      "cv_id": "R034",
+      "type": 10,
+      "language": "…I couldn’t sleep. I was thinking about you. …It’s a secret so don`t tell anyone."
+    },
+    "588": {
+      "no": 588,
+      "cv_id": "R034",
+      "type": 11,
+      "language": "Tsukuyomi Honoka. My role is to record everything. Including you."
+    },
+    "589": {
+      "no": 589,
+      "cv_id": "R006",
+      "type": 16,
+      "language": "Amu♥ slurp♥ gulp gulp♥ your penis is twitching and throbbing♥ nmuuu♥ kiss, slurp♥"
+    },
+    "590": {
+      "no": 590,
+      "cv_id": "R006",
+      "type": 17,
+      "language": "Ubu♥ u-uh, gulp♥ slurp♥ nmuuu♥ ngunmuu♥ gulp gulp♥ mmuuu♥"
+    },
+    "591": {
+      "no": 591,
+      "cv_id": "R009",
+      "type": 16,
+      "language": "Nnhaaaah♥ Aaahhh♥ I’m coming, ahh, I’m coming… ah, fuaah♥"
+    },
+    "592": {
+      "no": 592,
+      "cv_id": "R009",
+      "type": 17,
+      "language": "Nn, bu, haa… more, more, I want to feel even better… haa, ngh… ah, ahiii…♥♥"
+    },
+    "593": {
+      "no": 593,
+      "cv_id": "R028_03",
+      "type": 20,
+      "language": "Haa, haa… nn… ahfuu♥ It feels so go—so ama—ahhii…♥♥ Nnhaaaah♥♥"
+    },
+    "594": {
+      "no": 594,
+      "cv_id": "R028_03",
+      "type": 21,
+      "language": "Ahya, ahaaah♥ Hya, chu, amu, nn♥ Hah… chu, nn, ah, chu, nmmuu…♥♥"
+    },
+    "595": {
+      "no": 595,
+      "cv_id": "R032",
+      "type": 1,
+      "language": "A photo right after waking up… hehe, want to see?"
+    },
+    "596": {
+      "no": 596,
+      "cv_id": "R032",
+      "type": 2,
+      "language": "It’s already noon. If you haven’t eaten yet, I’ll cook with you. Tell me what you want to eat."
+    },
+    "597": {
+      "no": 597,
+      "cv_id": "R032",
+      "type": 3,
+      "language": "Hey, want to go take some nightscape photos?"
+    },
+    "598": {
+      "no": 598,
+      "cv_id": "R032",
+      "type": 4,
+      "language": "If you’re tired, rest. Your efficiency will drop otherwise. …It’s not like I’m worried or anything."
+    },
+    "599": {
+      "no": 599,
+      "cv_id": "R032",
+      "type": 5,
+      "language": "Isn’t this distance a bit strange? If it’s not, then it’s fine."
+    },
+    "600": {
+      "no": 600,
+      "cv_id": "R032",
+      "type": 6,
+      "language": "Nn… don’t say my face is red…"
+    },
+    "601": {
+      "no": 601,
+      "cv_id": "R032",
+      "type": 7,
+      "language": "Haa… this kind of face… I don’t want anyone but you to see it…"
+    },
+    "602": {
+      "no": 602,
+      "cv_id": "R032",
+      "type": 8,
+      "language": "Are you keeping up properly? If you’re pushing yourself, say so."
+    },
+    "603": {
+      "no": 603,
+      "cv_id": "R032",
+      "type": 9,
+      "language": "Aren’t you a bit sweaty? Are you okay?"
+    },
+    "604": {
+      "no": 604,
+      "cv_id": "R032",
+      "type": 10,
+      "language": "Can’t sleep? Then let’s just stay up until morning."
+    },
+    "605": {
+      "no": 605,
+      "cv_id": "R032",
+      "type": 11,
+      "language": "Minazuki Suzuka. I like taking photos. Taking pictures of you is what I like most. I guess I hadn’t said that yet."
+    },
+    "606": {
+      "no": 606,
+      "cv_id": "R032_02",
+      "type": 20,
+      "language": "Haa…♥ Ah, nngh…♥"
+    },
+    "607": {
+      "no": 607,
+      "cv_id": "R032_02",
+      "type": 21,
+      "language": "Unn…♥ Nnngh…♥ Nn…♥ Kuu…♥ Haa, haa…♥ Nnngh…♥ Ah…♥ Aaah♥"
+    },
+    "608": {
+      "no": 608,
+      "cv_id": "R032_0201",
+      "type": 20,
+      "language": "Haaahhh♥ Ah♥ Naaahhh♥ Hah♥ Haaahhh♥ Aaah♥ Ahn♥ Hah♥"
+    },
+    "609": {
+      "no": 609,
+      "cv_id": "R032_0201",
+      "type": 21,
+      "language": "Hyaaaahh ooooh♥ Oh♥ Oooaahhh♥ Aaahhhh♥♥ Nn♥ Hyaa…♥ Aaah…♥ Aaahh…♥ Ah…♥"
+    },
+    "610": {
+      "no": 610,
+      "cv_id": "R033_01",
+      "type": 20,
+      "language": "Ah♥ Hah♥ Ah♥ Uwaaah♥ Aaahhh♥ Kuaaahhh♥ Haaahhh♥ Ah♥ Naaahhh♥ Hah♥ Haaahhh♥ Aaah♥"
+    },
+    "611": {
+      "no": 611,
+      "cv_id": "R033_01",
+      "type": 21,
+      "language": "Aaahhhh♥♥ Nn♥ Hyaa…♥ Aaah…♥ Aaahh…♥ Ah…♥ Uu…♥♥ Nnnnngh…♥ Uuoooh…♥ Ooooooh…♥ Oooohhh♥"
+    },
+    "612": {
+      "no": 612,
+      "cv_id": "R035",
+      "type": 1,
+      "language": "Good morning. Seeing your face makes me feel I can do my very best again today."
+    },
+    "613": {
+      "no": 613,
+      "cv_id": "R035",
+      "type": 2,
+      "language": "It is already noon, you know? Have you properly taken your meal?"
+    },
+    "614": {
+      "no": 614,
+      "cv_id": "R035",
+      "type": 3,
+      "language": "Hehe… having someone to say ‘good night’ to is truly a wonderful thing, isn’t it?"
+    },
+    "615": {
+      "no": 615,
+      "cv_id": "R035",
+      "type": 4,
+      "language": "My, oh my! You startled me!"
+    },
+    "616": {
+      "no": 616,
+      "cv_id": "R035",
+      "type": 5,
+      "language": "…I-I am not quite sure what I ought to say in moments like this… but I do not dislike it."
+    },
+    "617": {
+      "no": 617,
+      "cv_id": "R035",
+      "type": 6,
+      "language": "Well… I was thinking of you, and before I knew it, morning had come."
+    },
+    "618": {
+      "no": 618,
+      "cv_id": "R035",
+      "type": 7,
+      "language": "Nn… this is my first time doing something like this…"
+    },
+    "619": {
+      "no": 619,
+      "cv_id": "R035",
+      "type": 8,
+      "language": "t is still rather dark… um… would it be acceptable if we held hands?"
+    },
+    "620": {
+      "no": 620,
+      "cv_id": "R035",
+      "type": 9,
+      "language": "Now then, let us both do our best this afternoon as well."
+    },
+    "621": {
+      "no": 621,
+      "cv_id": "R035",
+      "type": 10,
+      "language": "The day has come to an end. You have worked hard."
+    },
+    "622": {
+      "no": 622,
+      "cv_id": "R035",
+      "type": 11,
+      "language": "I am Rika Kiryuuin. Please do teach me many things."
+    },
+    "623": {
+      "no": 623,
+      "cv_id": "R035_01",
+      "type": 20,
+      "language": "Ah♥ Hah♥ Ah♥ Uwaaah♥ Aaahhh♥ Kuaaahhh♥ Haaahhh♥ Ah♥ Naaahhh♥ Hah♥ Haaahhh♥ Aaah♥"
+    },
+    "624": {
+      "no": 624,
+      "cv_id": "R035_01",
+      "type": 21,
+      "language": "Aaahhhh♥♥ Nn♥ Hyaa…♥ Aaah…♥ Aaahh…♥ Ah…♥ Uu…♥♥ Nnnnngh…♥ Uuoooh…♥ Ooooooh…♥ Oooohhh♥"
+    },
+    "625": {
+      "no": 625,
+      "cv_id": "R037",
+      "type": 1,
+      "language": "Good morning~. I’m happy to see you again today."
+    },
+    "626": {
+      "no": 626,
+      "cv_id": "R037",
+      "type": 2,
+      "language": "Let’s have lunch together~! Hehe, I’m in the mood for pancakes today!"
+    },
+    "627": {
+      "no": 627,
+      "cv_id": "R037",
+      "type": 3,
+      "language": "Good night. …Hey, we’ll see each other again tomorrow, right? I’d like a promise."
+    },
+    "628": {
+      "no": 628,
+      "cv_id": "R037",
+      "type": 4,
+      "language": "Geez, don’t just show up out of nowhere~. …Though, I was happy to see you."
+    },
+    "629": {
+      "no": 629,
+      "cv_id": "R037",
+      "type": 5,
+      "language": "...I don’t intend to make a face like this for anyone but you. Remember that, okay?"
+    },
+    "630": {
+      "no": 630,
+      "cv_id": "R037",
+      "type": 6,
+      "language": "Hey, one more time. …No?"
+    },
+    "631": {
+      "no": 631,
+      "cv_id": "R037",
+      "type": 7,
+      "language": "...There. A little more… will you touch me?"
+    },
+    "632": {
+      "no": 632,
+      "cv_id": "R037",
+      "type": 8,
+      "language": "Hey, don’t get too friendly with other girls. …I’m not joking."
+    },
+    "633": {
+      "no": 633,
+      "cv_id": "R037",
+      "type": 9,
+      "language": "Let’s stay together this afternoon too~. Pretty please?"
+    },
+    "634": {
+      "no": 634,
+      "cv_id": "R037",
+      "type": 10,
+      "language": "Ending my day together with you... there’s nothing that makes me happier."
+    },
+    "635": {
+      "no": 635,
+      "cv_id": "R037",
+      "type": 11,
+      "language": "I’m Yuri Hinasaki. I want to know more about you than anyone else does. Don’t forget that, okay?"
+    },
+    "636": {
+      "no": 636,
+      "cv_id": "R037_02",
+      "type": 20,
+      "language": "With that girl… you were awfully close to her, weren’t you…?"
+    },
+    "637": {
+      "no": 637,
+      "cv_id": "R037_02",
+      "type": 21,
+      "language": "So tonight… just for tonight… don’t look at any other girls, and keep your eyes on me… okay?"
+    },
+    "638": {
+      "no": 638,
+      "cv_id": "R032_01",
+      "type": 20,
+      "language": "Ah♥ Hah♥ Ah♥ Uwaaah♥ Aaahhh♥ Kuaaahhh♥ Haaahhh♥ Ah♥ Naaahhh♥ Hah♥ Haaahhh♥ Aaah♥"
+    },
+    "639": {
+      "no": 639,
+      "cv_id": "R032_01",
+      "type": 21,
+      "language": "Aaahhhh♥♥ Nn♥ Hyaa…♥ Aaah…♥ Aaahh…♥ Ah…♥ Uu…♥♥ Nnnnngh…♥ Uuoooh…♥ Ooooooh…♥ Oooohhh♥"
+    },
+    "640": {
+      "no": 640,
+      "cv_id": "R030_03",
+      "type": 20,
+      "language": "I-it’s coming♥ Semen… your seed… so much, spurting again and again♥ Every time it gushes out, I come too…♥♥"
+    },
+    "641": {
+      "no": 641,
+      "cv_id": "R030_03",
+      "type": 21,
+      "language": "Nn… inside me… all thick and overflowing… hih, haa, aaahhh~~~♥♥"
+    },
+    "642": {
+      "no": 642,
+      "cv_id": "R033_02",
+      "type": 20,
+      "language": "Hehe, welcome. I’ve been waiting for you, you know?"
+    },
+    "643": {
+      "no": 643,
+      "cv_id": "R033_02",
+      "type": 21,
+      "language": "Ahaha… yeah, that’s true. We haven’t really had the chance to see each other lately…"
+    },
+    "644": {
+      "no": 644,
+      "cv_id": "R033_0201",
+      "type": 20,
+      "language": "Ah♥ Naaahhh♥ Hah♥ Haaahhh♥ Aaah♥ Ahn♥ Hah♥ Ah♥ Uwaaah♥ Aaahhh♥ Hah♥ Ahh♥ Naaahhh♥ Aaahhhh♥"
+    },
+    "645": {
+      "no": 645,
+      "cv_id": "R033_0201",
+      "type": 21,
+      "language": "Fuooh, oooh♥ Nnhaaahhhhhh～～～♥♥♥ I’m coming, I’m coming, I’m cooooming～～♥♥♥"
+    },
+    "646": {
+      "no": 646,
+      "cv_id": "R015_02",
+      "type": 20,
+      "language": "Fuaaah♥ Ah, ah… nnooooh♥ Ku, nn… it’s amazing… ahih♥"
+    },
+    "647": {
+      "no": 647,
+      "cv_id": "R015_02",
+      "type": 21,
+      "language": "Hah, haaah♥ Oh, fu, ofu♥ Ogogo♥ Hah, haa, haa… waittt♥ I said wait, haaahhh…♥♥"
+    },
+    "648": {
+      "no": 648,
+      "cv_id": "R037_0101",
+      "type": 20,
+      "language": "Haa, haa… nn… ahfuu♥ I-I’m… I’m coming too, I’m c-coming, fuuuh…♥♥"
+    },
+    "649": {
+      "no": 649,
+      "cv_id": "R037_0101",
+      "type": 21,
+      "language": "Ah, ahih♥ Hah, hii♥ I’m being thrust upward, nn…♥♥"
+    },
+    "650": {
+      "no": 650,
+      "cv_id": "R037_01",
+      "type": 20,
+      "language": "Fuaah, aaah…♥ Nn… ah, ahh…♥ Ohooh♥ Hah, fu, hah, nnkuu♥"
+    },
+    "651": {
+      "no": 651,
+      "cv_id": "R037_01",
+      "type": 21,
+      "language": "Ah, ahfuu♥ Nnhaaah♥ No, I can’t anymore, I’m c-coming♥"
+    },
+    "652": {
+      "no": 652,
+      "cv_id": "R033",
+      "type": 1,
+      "language": "Good morning. I’m happy I can tell you this again today like this."
+    },
+    "653": {
+      "no": 653,
+      "cv_id": "R033",
+      "type": 2,
+      "language": "It’s lunchtime. Hey, want to go to the cafeteria today?"
+    },
+    "654": {
+      "no": 654,
+      "cv_id": "R033",
+      "type": 3,
+      "language": "I’m glad I got to see you before closing my eyes… let me say good night to you again tomorrow too."
+    },
+    "655": {
+      "no": 655,
+      "cv_id": "R033",
+      "type": 4,
+      "language": "There’s something I want to tell you… but give me just a little more time."
+    },
+    "656": {
+      "no": 656,
+      "cv_id": "R033",
+      "type": 5,
+      "language": "Wait… I’m not ready yet."
+    },
+    "657": {
+      "no": 657,
+      "cv_id": "R033",
+      "type": 6,
+      "language": "…I’m not sure I can keep my voice down."
+    },
+    "658": {
+      "no": 658,
+      "cv_id": "R033",
+      "type": 7,
+      "language": "You’re the only one I let get this close… you know it, right?"
+    },
+    "659": {
+      "no": 659,
+      "cv_id": "R033",
+      "type": 8,
+      "language": "No need to rush. Let’s go at your pace."
+    },
+    "660": {
+      "no": 660,
+      "cv_id": "R033",
+      "type": 9,
+      "language": "Aren’t you tired? I can tell when you’re pushing yourself."
+    },
+    "661": {
+      "no": 661,
+      "cv_id": "R033",
+      "type": 10,
+      "language": "…Hey, don’t go anywhere. Not just tonight."
+    },
+    "662": {
+      "no": 662,
+      "cv_id": "R033",
+      "type": 11,
+      "language": "Minori Tamaki. I have so many things I want to tell you… so please, let me stay by your side."
+    },
+    "663": {
+      "no": 663,
+      "cv_id": "R035_01",
+      "type": 19,
+      "language": ""
+    }
+  }
+}

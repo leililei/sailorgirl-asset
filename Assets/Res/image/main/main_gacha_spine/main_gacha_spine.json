@@ -1,0 +1,383 @@
+{
+"skeleton": { "hash": "/wah/3jRGKQ", "spine": "4.0.64", "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "dizuo", "parent": "root", "y": 2.45, "color": "ff4800ff" },
+	{ "name": "yuan1", "parent": "root", "x": 32.96, "y": 17.5, "color": "ffffffff" },
+	{ "name": "yuan2", "parent": "root", "x": -29.47, "y": 11.21, "color": "ffffffff" },
+	{ "name": "yuan3", "parent": "root", "x": 15.58, "y": -4.45, "color": "ffffffff" },
+	{ "name": "yuan4", "parent": "root", "x": -43.01, "y": -9.6, "color": "ffffffff" },
+	{ "name": "yuan5", "parent": "root", "x": -13.74, "y": -37.24, "color": "ffffffff" },
+	{ "name": "huoyan", "parent": "root", "x": -4.1, "y": 0.02, "color": "0dff00ff" }
+],
+"slots": [
+	{ "name": "res/dizuo", "bone": "dizuo" },
+	{ "name": "res/huoyan01", "bone": "huoyan" },
+	{ "name": "res/yuan1", "bone": "yuan1" },
+	{ "name": "res/yuan4", "bone": "yuan4" },
+	{ "name": "res/yuan5", "bone": "yuan5" },
+	{ "name": "res/yuan2", "bone": "yuan2" },
+	{ "name": "res/yuan3", "bone": "yuan3" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"res/dizuo": {
+				"res/dizuo": { "width": 157, "height": 119 }
+			},
+			"res/huoyan01": {
+				"res/huoyan01": { "width": 52, "height": 84 },
+				"res/huoyan02": { "width": 52, "height": 84 },
+				"res/huoyan03": { "width": 52, "height": 84 },
+				"res/huoyan04": { "width": 52, "height": 84 },
+				"res/huoyan05": { "width": 52, "height": 84 },
+				"res/huoyan06": { "width": 52, "height": 84 },
+				"res/huoyan07": { "width": 52, "height": 84 },
+				"res/huoyan08": { "width": 52, "height": 84 },
+				"res/huoyan09": { "width": 52, "height": 84 },
+				"res/huoyan10": { "width": 52, "height": 84 },
+				"res/huoyan11": { "width": 52, "height": 84 },
+				"res/huoyan12": { "width": 52, "height": 84 },
+				"res/huoyan13": { "width": 52, "height": 84 },
+				"res/huoyan14": { "width": 52, "height": 84 },
+				"res/huoyan15": { "width": 52, "height": 84 },
+				"res/huoyan16": { "width": 52, "height": 84 },
+				"res/huoyan17": { "width": 52, "height": 84 },
+				"res/huoyan18": { "width": 52, "height": 84 },
+				"res/huoyan19": { "width": 52, "height": 84 }
+			},
+			"res/yuan1": {
+				"res/yuan": { "width": 15, "height": 15 }
+			},
+			"res/yuan2": {
+				"res/yuan": { "scaleX": 0.5, "scaleY": 0.5, "width": 15, "height": 15 }
+			},
+			"res/yuan3": {
+				"res/yuan": { "scaleX": 0.7, "scaleY": 0.7, "width": 15, "height": 15 }
+			},
+			"res/yuan4": {
+				"res/yuan": { "width": 15, "height": 15 }
+			},
+			"res/yuan5": {
+				"res/yuan": { "scaleX": 0.5, "scaleY": 0.5, "width": 15, "height": 15 }
+			}
+		}
+	}
+],
+"animations": {
+	"idle": {
+		"slots": {
+			"res/dizuo": {
+				"attachment": [
+					{ "name": "res/dizuo" },
+					{ "time": 2.5333, "name": "res/dizuo" }
+				]
+			},
+			"res/huoyan01": {
+				"attachment": [
+					{ "name": "res/huoyan03" },
+					{ "time": 0.0667, "name": "res/huoyan04" },
+					{ "time": 0.1333, "name": "res/huoyan05" },
+					{ "time": 0.2, "name": "res/huoyan06" },
+					{ "time": 0.2667, "name": "res/huoyan07" },
+					{ "time": 0.3333, "name": "res/huoyan08" },
+					{ "time": 0.4, "name": "res/huoyan09" },
+					{ "time": 0.4667, "name": "res/huoyan10" },
+					{ "time": 0.5333, "name": "res/huoyan11" },
+					{ "time": 0.6, "name": "res/huoyan12" },
+					{ "time": 0.6667, "name": "res/huoyan13" },
+					{ "time": 0.7333, "name": "res/huoyan14" },
+					{ "time": 0.8, "name": "res/huoyan15" },
+					{ "time": 0.8667, "name": "res/huoyan16" },
+					{ "time": 0.9333, "name": "res/huoyan17" },
+					{ "time": 1, "name": "res/huoyan18" },
+					{ "time": 1.0667, "name": "res/huoyan19" },
+					{ "time": 1.1333, "name": "res/huoyan01" },
+					{ "time": 1.2, "name": "res/huoyan02" },
+					{ "time": 1.2667, "name": "res/huoyan03" },
+					{ "time": 1.3333, "name": "res/huoyan04" },
+					{ "time": 1.4, "name": "res/huoyan05" },
+					{ "time": 1.4667, "name": "res/huoyan06" },
+					{ "time": 1.5333, "name": "res/huoyan07" },
+					{ "time": 1.6, "name": "res/huoyan08" },
+					{ "time": 1.6667, "name": "res/huoyan09" },
+					{ "time": 1.7333, "name": "res/huoyan10" },
+					{ "time": 1.8, "name": "res/huoyan11" },
+					{ "time": 1.8667, "name": "res/huoyan12" },
+					{ "time": 1.9333, "name": "res/huoyan13" },
+					{ "time": 2, "name": "res/huoyan14" },
+					{ "time": 2.0667, "name": "res/huoyan15" },
+					{ "time": 2.1333, "name": "res/huoyan16" },
+					{ "time": 2.2, "name": "res/huoyan17" },
+					{ "time": 2.2667, "name": "res/huoyan18" },
+					{ "time": 2.3333, "name": "res/huoyan19" },
+					{ "time": 2.4, "name": "res/huoyan01" },
+					{ "time": 2.4667, "name": "res/huoyan02" },
+					{ "time": 2.5333, "name": "res/huoyan03" }
+				]
+			},
+			"res/yuan1": {
+				"attachment": [
+					{ "name": "res/yuan" },
+					{ "time": 2.5333, "name": "res/yuan" }
+				]
+			},
+			"res/yuan2": {
+				"attachment": [
+					{ "name": "res/yuan" },
+					{ "time": 2.5333, "name": "res/yuan" }
+				]
+			},
+			"res/yuan3": {
+				"attachment": [
+					{ "name": "res/yuan" },
+					{ "time": 2.5333, "name": "res/yuan" }
+				]
+			},
+			"res/yuan4": {
+				"attachment": [
+					{ "name": "res/yuan" },
+					{ "time": 2.5333, "name": "res/yuan" }
+				]
+			},
+			"res/yuan5": {
+				"attachment": [
+					{ "name": "res/yuan" },
+					{ "time": 2.5333, "name": "res/yuan" }
+				]
+			}
+		},
+		"bones": {
+			"yuan1": {
+				"translate": [
+					{
+						"curve": [ 0.289, 0, 0.578, -84.2, 0.289, 0, 0.578, -68.5 ]
+					},
+					{
+						"time": 0.8667,
+						"x": -84.2,
+						"y": -68.5,
+						"curve": [ 0.922, -84.2, 0.978, -82.4, 0.922, -68.5, 0.978, -67.3 ]
+					},
+					{ "time": 1.0333, "x": -82.4, "y": -67.3, "curve": "stepped" },
+					{
+						"time": 1.3333,
+						"x": -82.4,
+						"y": -67.3,
+						"curve": [ 1.6, -82.4, 1.867, 0, 1.6, -67.3, 1.867, 0 ]
+					},
+					{ "time": 2.1333, "curve": "stepped" },
+					{ "time": 2.5333 }
+				],
+				"scale": [
+					{
+						"curve": [ 0.167, 1, 0.333, 1.2, 0.167, 1, 0.333, 1.2 ]
+					},
+					{
+						"time": 0.5,
+						"x": 1.2,
+						"y": 1.2,
+						"curve": [ 0.678, 1.2, 0.856, 1, 0.678, 1.2, 0.856, 1 ]
+					},
+					{ "time": 1.0333, "curve": "stepped" },
+					{
+						"time": 1.3333,
+						"curve": [ 1.467, 1, 1.6, 0.8, 1.467, 1, 1.6, 0.8 ]
+					},
+					{
+						"time": 1.7333,
+						"x": 0.8,
+						"y": 0.8,
+						"curve": [ 1.867, 0.8, 2, 1, 1.867, 0.8, 2, 1 ]
+					},
+					{ "time": 2.1333, "curve": "stepped" },
+					{ "time": 2.5333 }
+				]
+			},
+			"yuan2": {
+				"translate": [
+					{},
+					{ "time": 0.2, "x": -7.82, "y": 9.85 },
+					{ "time": 0.5, "x": 25.78, "y": -22.93 },
+					{ "time": 0.8667, "x": 61.7, "y": -67.49 },
+					{ "time": 1.0333, "x": 60.25, "y": -64.88, "curve": "stepped" },
+					{ "time": 1.3333, "x": 60.25, "y": -64.88 },
+					{ "time": 1.5333, "x": 42.14, "y": -52.14 },
+					{ "time": 1.7333, "x": 24.62, "y": -33.6 },
+					{ "time": 1.9333, "x": 9.41, "y": -16.8 },
+					{ "time": 2.1333, "curve": "stepped" },
+					{ "time": 2.5333 }
+				],
+				"scale": [
+					{},
+					{ "time": 0.5, "x": 0.5, "y": 0.5 },
+					{ "time": 1.0333, "curve": "stepped" },
+					{ "time": 1.3333 },
+					{ "time": 1.7333, "x": 1.4, "y": 1.4 },
+					{ "time": 2.1333, "curve": "stepped" },
+					{ "time": 2.5333 }
+				]
+			},
+			"yuan3": {
+				"translate": [
+					{},
+					{ "time": 0.8667, "x": -64.94, "y": 14.88 },
+					{ "time": 1.0333, "x": -57.45, "y": 13.17, "curve": "stepped" },
+					{ "time": 1.3333, "x": -57.45, "y": 13.17 },
+					{ "time": 1.9333, "x": 52.92, "y": -21.53 },
+					{ "time": 2.1333, "curve": "stepped" },
+					{ "time": 2.5333 }
+				],
+				"scale": [
+					{},
+					{ "time": 0.8667, "x": 0.8, "y": 0.8 },
+					{ "time": 1.0333, "x": 0.9, "y": 0.9, "curve": "stepped" },
+					{ "time": 1.3333, "x": 0.9, "y": 0.9 },
+					{ "time": 1.7, "x": 0.6, "y": 0.6 },
+					{ "time": 2.1333, "curve": "stepped" },
+					{ "time": 2.5333 }
+				]
+			},
+			"yuan4": {
+				"translate": [
+					{
+						"curve": [ 0.067, 0, 0.133, -21.26, 0.067, 0, 0.133, -27.02 ]
+					},
+					{
+						"time": 0.2,
+						"x": -21.26,
+						"y": -27.02,
+						"curve": [ 0.256, -21.26, 0.311, 4.36, 0.256, -27.02, 0.311, -15.73 ]
+					},
+					{
+						"time": 0.3667,
+						"x": 15.72,
+						"y": -9.36,
+						"curve": [ 0.422, 27.09, 0.478, 37.15, 0.422, -2.99, 0.478, 3.51 ]
+					},
+					{
+						"time": 0.5333,
+						"x": 46.94,
+						"y": 11.19,
+						"curve": [ 0.589, 56.72, 0.644, 66.94, 0.589, 18.87, 0.644, 29.28 ]
+					},
+					{
+						"time": 0.7,
+						"x": 74.43,
+						"y": 36.72,
+						"curve": [ 0.756, 81.92, 0.811, 91.88, 0.756, 44.16, 0.811, 55.85 ]
+					},
+					{
+						"time": 0.8667,
+						"x": 91.88,
+						"y": 55.85,
+						"curve": [ 0.922, 91.88, 0.978, 87.56, 0.922, 55.85, 0.978, 51.89 ]
+					},
+					{ "time": 1.0333, "x": 87.56, "y": 51.89, "curve": "stepped" },
+					{
+						"time": 1.3333,
+						"x": 87.56,
+						"y": 51.89,
+						"curve": [ 1.4, 87.56, 1.467, 72.32, 1.4, 51.89, 1.467, 46.58 ]
+					},
+					{
+						"time": 1.5333,
+						"x": 64.12,
+						"y": 42.68,
+						"curve": [ 1.6, 55.92, 1.667, 46.22, 1.6, 38.78, 1.667, 33.27 ]
+					},
+					{
+						"time": 1.7333,
+						"x": 38.37,
+						"y": 28.47,
+						"curve": [ 1.8, 30.52, 1.867, 23.42, 1.8, 23.66, 1.867, 18.62 ]
+					},
+					{
+						"time": 1.9333,
+						"x": 17.03,
+						"y": 13.87,
+						"curve": [ 2, 10.63, 2.067, 0, 2, 9.13, 2.067, 0 ]
+					},
+					{ "time": 2.1333, "curve": "stepped" },
+					{ "time": 2.5333 }
+				],
+				"scale": [
+					{
+						"curve": [ 0.178, 1, 0.356, 0.6, 0.178, 1, 0.356, 0.6 ]
+					},
+					{
+						"time": 0.5333,
+						"x": 0.6,
+						"y": 0.6,
+						"curve": [ 0.7, 0.6, 0.867, 0.8, 0.7, 0.6, 0.867, 0.8 ]
+					},
+					{ "time": 1.0333, "x": 0.8, "y": 0.8, "curve": "stepped" },
+					{
+						"time": 1.3333,
+						"x": 0.8,
+						"y": 0.8,
+						"curve": [ 1.467, 0.8, 1.6, 1.1, 1.467, 0.8, 1.6, 1.1 ]
+					},
+					{
+						"time": 1.7333,
+						"x": 1.1,
+						"y": 1.1,
+						"curve": [ 1.867, 1.1, 2, 1, 1.867, 1.1, 2, 1 ]
+					},
+					{ "time": 2.1333, "curve": "stepped" },
+					{ "time": 2.5333 }
+				]
+			},
+			"yuan5": {
+				"translate": [
+					{},
+					{ "time": 0.8667, "x": 59.05, "y": 43.08 },
+					{ "time": 1.0333, "x": 56.87, "y": 40.9, "curve": "stepped" },
+					{ "time": 1.3333, "x": 56.87, "y": 40.9 },
+					{ "time": 1.9333, "x": -15.61, "y": -16.44 },
+					{ "time": 2.1333, "curve": "stepped" },
+					{ "time": 2.5333 }
+				],
+				"scale": [
+					{},
+					{ "time": 0.4333, "x": 1.2, "y": 1.2 },
+					{ "time": 1.0333, "x": 0.9, "y": 0.9, "curve": "stepped" },
+					{ "time": 1.3333, "x": 0.9, "y": 0.9 },
+					{ "time": 1.7333, "x": 0.7, "y": 0.7 },
+					{ "time": 1.9333, "x": 1.1, "y": 1.1 },
+					{ "time": 2.1333, "curve": "stepped" },
+					{ "time": 2.5333 }
+				]
+			}
+		},
+		"drawOrder": [
+			{},
+			{
+				"time": 0.2,
+				"offsets": [
+					{ "slot": "res/yuan4", "offset": -3 },
+					{ "slot": "res/yuan2", "offset": -4 }
+				]
+			},
+			{
+				"time": 1.0333,
+				"offsets": [
+					{ "slot": "res/yuan1", "offset": -1 },
+					{ "slot": "res/yuan5", "offset": -4 },
+					{ "slot": "res/yuan3", "offset": -4 }
+				]
+			},
+			{
+				"time": 1.9333,
+				"offsets": [
+					{ "slot": "res/yuan1", "offset": -2 },
+					{ "slot": "res/yuan5", "offset": 2 }
+				]
+			},
+			{ "time": 2.1333 },
+			{ "time": 2.5333 }
+		]
+	}
+}
+}

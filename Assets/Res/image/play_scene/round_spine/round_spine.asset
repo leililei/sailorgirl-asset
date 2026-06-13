@@ -1,0 +1,108 @@
+{
+"skeleton": { "hash": "cKyz4fFkGfw", "spine": "4.0.64", "images": "./res/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "d", "parent": "root" },
+	{ "name": "guang", "parent": "root" },
+	{ "name": "bone", "parent": "root", "scaleX": 1.5, "scaleY": 1.5 },
+	{ "name": "bone2", "parent": "root", "x": 4.67, "y": -26.7 }
+],
+"slots": [
+	{ "name": "d1", "bone": "d" },
+	{ "name": "guang", "bone": "guang" },
+	{ "name": "levelup_1", "bone": "bone" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"d1": {
+				"d1": { "width": 1021, "height": 73 }
+			},
+			"guang": {
+				"guang": { "x": 0.5, "y": 0.5, "width": 294, "height": 146 }
+			},
+			"levelup_1": {
+				"levelup_1": { "width": 350, "height": 350 },
+				"levelup_2": { "width": 350, "height": 350 },
+				"levelup_3": { "width": 350, "height": 350 },
+				"levelup_4": { "width": 350, "height": 350 },
+				"levelup_5": { "width": 350, "height": 350 },
+				"levelup_6": { "width": 350, "height": 350 },
+				"levelup_7": { "width": 350, "height": 350 },
+				"levelup_8": { "width": 350, "height": 350 },
+				"levelup_9": { "width": 350, "height": 350 }
+			}
+		}
+	}
+],
+"events": {
+	"start": {}
+},
+"animations": {
+	"round_spine": {
+		"slots": {
+			"d1": {
+				"rgba": [
+					{ "color": "ffffff00", "curve": "stepped" },
+					{ "time": 0.2, "color": "ffffff00" },
+					{ "time": 0.3667, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.0667, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.2, "name": "d1" },
+					{ "time": 1.0667, "name": "d1" }
+				]
+			},
+			"guang": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.1333, "color": "ffffffff" },
+					{ "time": 0.2667, "color": "ffffffac" },
+					{ "time": 0.3667, "color": "ffffff00", "curve": "stepped" },
+					{ "time": 1.0667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "guang" },
+					{ "time": 1.0667, "name": "guang" }
+				]
+			},
+			"levelup_1": {
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.2333, "name": "levelup_1" },
+					{ "time": 0.2667, "name": "levelup_2" },
+					{ "time": 0.3, "name": "levelup_3" },
+					{ "time": 0.3333, "name": "levelup_4" },
+					{ "time": 0.3667, "name": "levelup_5" },
+					{ "time": 0.4, "name": "levelup_6" },
+					{ "time": 0.4333, "name": "levelup_7" },
+					{ "time": 0.4667, "name": "levelup_8" },
+					{ "time": 0.5, "name": "levelup_9" },
+					{ "time": 0.5333, "name": null },
+					{ "time": 1.0667, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"guang": {
+				"translate": [
+					{ "x": -420.59 },
+					{ "time": 0.1333 },
+					{ "time": 0.2667, "x": 101.66, "curve": "stepped" },
+					{ "time": 1.0667, "x": 101.66 }
+				],
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.1333 },
+					{ "time": 0.2667, "x": 0.5 }
+				]
+			}
+		},
+		"events": [
+			{ "time": 0.4333, "name": "start" }
+		]
+	}
+}
+}

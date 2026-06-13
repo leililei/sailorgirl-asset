@@ -1,0 +1,47 @@
+{
+"skeleton": { "hash": "BD/1zJsRLU4", "spine": "4.0.64", "images": "./res/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bone3", "parent": "root" }
+],
+"slots": [
+	{ "name": "lp_1", "bone": "bone3", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"lp_1": {
+				"lp_1": { "width": 232, "height": 114 },
+				"lp_2": { "width": 232, "height": 114 },
+				"lp_3": { "width": 232, "height": 114 },
+				"lp_4": { "width": 232, "height": 114 },
+				"lp_5": { "width": 232, "height": 114 },
+				"lp_6": { "width": 232, "height": 114 },
+				"lp_7": { "width": 232, "height": 114 },
+				"lp_8": { "width": 232, "height": 114 },
+				"lp_9": { "path": "lp_8", "width": 232, "height": 114 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"lp_1": {
+				"attachment": [
+					{ "name": "lp_1" },
+					{ "time": 0.0667, "name": "lp_2" },
+					{ "time": 0.1333, "name": "lp_3" },
+					{ "time": 0.2, "name": "lp_4" },
+					{ "time": 0.2667, "name": "lp_5" },
+					{ "time": 0.3333, "name": "lp_6" },
+					{ "time": 0.4, "name": "lp_7" },
+					{ "time": 0.4667, "name": "lp_8" },
+					{ "time": 0.5333, "name": "lp_9" }
+				]
+			}
+		}
+	}
+}
+}

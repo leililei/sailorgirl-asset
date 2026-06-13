@@ -1,0 +1,12 @@
+main_base_spine.png
+size:168,168
+filter:Linear,Linear
+res/bai
+bounds:2,64,78,102
+res/k1
+bounds:2,8,54,78
+rotate:90
+res/k2
+bounds:82,82,60,84
+res/k3
+bounds:82,2,54,78
